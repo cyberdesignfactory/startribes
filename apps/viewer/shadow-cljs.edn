@@ -17,8 +17,11 @@
 
  :dev-http
  {8280 "resources/public"
-  8290 "target/browser-test"}
-
+  8290 "target/browser-test"
+  8080 ["public" "classpath:public"]
+  ;; 8080 "public"
+  }
+ 
  :builds
  {:app
   {:target     :browser
@@ -28,7 +31,7 @@
    {:app {:init-fn viewer.core/init}}
    :devtools
    {
-   ;; :preloads [day8.re-frame-10x.preload.react-18]
+    ;; :preloads [day8.re-frame-10x.preload.react-18]
     }
    :dev
    {:compiler-options
@@ -38,4 +41,19 @@
    :release
    {:build-options
     {:ns-aliases
-     {day8.re-frame.tracing day8.re-frame.tracing-stubs}}}}}}
+     {day8.re-frame.tracing day8.re-frame.tracing-stubs}}}}
+
+
+  :portfolio {:target :portfolio
+              :ns-regexp "-scenes$"
+              :output-dir "public/portfolio"
+              :asset-path "/portfolio"
+
+              :portfolio/options
+              {:portfolio/css-path "/portfolio/styles/portfolio.css"}
+
+              }
+
+
+
+  }}
