@@ -13,3 +13,4 @@ amplify/
 .lein-failures
 .nrepl-port
 .cpcache/
+/cljs-runtime/
