@@ -3,22 +3,22 @@ portfolio.reagent._STAR_decorator_STAR_ = null;
 portfolio.reagent.set_decorator_BANG_ = (function portfolio$reagent$set_decorator_BANG_(decorator){
 return (portfolio.reagent._STAR_decorator_STAR_ = decorator);
 });
-portfolio.reagent.component_impl = new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Symbol("portfolio.adapter","render-component","portfolio.adapter/render-component",-433053335,null),(function (p__33072,el){
-var map__33073 = p__33072;
-var map__33073__$1 = cljs.core.__destructure_map(map__33073);
-var component = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__33073__$1,new cljs.core.Keyword(null,"component","component",1555936782));
-var temp__5823__auto___33075 = (function (){var G__33074 = el;
-if((G__33074 == null)){
+portfolio.reagent.component_impl = new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Symbol("portfolio.adapter","render-component","portfolio.adapter/render-component",-433053335,null),(function (p__33199,el){
+var map__33200 = p__33199;
+var map__33200__$1 = cljs.core.__destructure_map(map__33200);
+var component = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__33200__$1,new cljs.core.Keyword(null,"component","component",1555936782));
+var temp__5823__auto___33207 = (function (){var G__33201 = el;
+if((G__33201 == null)){
 return null;
 } else {
-return G__33074.unmount;
+return G__33201.unmount;
 }
 })();
-if(cljs.core.truth_(temp__5823__auto___33075)){
-var f_33076 = temp__5823__auto___33075;
+if(cljs.core.truth_(temp__5823__auto___33207)){
+var f_33208 = temp__5823__auto___33207;
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2("reagent",el.unmountLib)){
 } else {
-(f_33076.cljs$core$IFn$_invoke$arity$0 ? f_33076.cljs$core$IFn$_invoke$arity$0() : f_33076.call(null, ));
+(f_33208.cljs$core$IFn$_invoke$arity$0 ? f_33208.cljs$core$IFn$_invoke$arity$0() : f_33208.call(null, ));
 }
 } else {
 }

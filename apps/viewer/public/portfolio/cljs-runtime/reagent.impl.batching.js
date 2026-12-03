@@ -36,27 +36,35 @@ return reagent.impl.batching.fake_raf;
 reagent.impl.batching.compare_mount_order = (function reagent$impl$batching$compare_mount_order(c1,c2){
 return (c1.cljsMountOrder - c2.cljsMountOrder);
 });
+if((typeof reagent !== 'undefined') && (typeof reagent.impl !== 'undefined') && (typeof reagent.impl.batching !== 'undefined') && (typeof reagent.impl.batching.react_flush !== 'undefined')){
+} else {
+reagent.impl.batching.react_flush = (function reagent$impl$batching$noop(f){
+return (f.cljs$core$IFn$_invoke$arity$0 ? f.cljs$core$IFn$_invoke$arity$0() : f.call(null, ));
+});
+}
 reagent.impl.batching.run_queue = (function reagent$impl$batching$run_queue(a){
 a.sort(reagent.impl.batching.compare_mount_order);
 
+return reagent.impl.batching.react_flush((function (){
 var n__5593__auto__ = a.length;
 var i = (0);
 while(true){
 if((i < n__5593__auto__)){
-var c_32144 = (a[i]);
-if(c_32144.cljsIsDirty === true){
-c_32144.forceUpdate();
+var c_32139 = (a[i]);
+if(c_32139.cljsIsDirty === true){
+c_32139.forceUpdate();
 } else {
 }
 
-var G__32146 = (i + (1));
-i = G__32146;
+var G__32140 = (i + (1));
+i = G__32140;
 continue;
 } else {
 return null;
 }
 break;
 }
+}));
 });
 if((typeof reagent !== 'undefined') && (typeof reagent.impl !== 'undefined') && (typeof reagent.impl.batching !== 'undefined') && (typeof reagent.impl.batching.ratom_flush !== 'undefined')){
 } else {
@@ -69,11 +77,11 @@ var n__5593__auto__ = fs.length;
 var i = (0);
 while(true){
 if((i < n__5593__auto__)){
-var fexpr__32131_32151 = (fs[i]);
-(fexpr__32131_32151.cljs$core$IFn$_invoke$arity$0 ? fexpr__32131_32151.cljs$core$IFn$_invoke$arity$0() : fexpr__32131_32151.call(null, ));
+var fexpr__32129_32141 = (fs[i]);
+(fexpr__32129_32141.cljs$core$IFn$_invoke$arity$0 ? fexpr__32129_32141.cljs$core$IFn$_invoke$arity$0() : fexpr__32129_32141.call(null, ));
 
-var G__32153 = (i + (1));
-i = G__32153;
+var G__32142 = (i + (1));
+i = G__32142;
 continue;
 } else {
 return null;
@@ -131,10 +139,10 @@ return null;
 } else {
 (self__.scheduled_QMARK_ = true);
 
-var G__32132 = (function (){
+var G__32130 = (function (){
 return this$.run_queues();
 });
-return (reagent.impl.batching.next_tick.cljs$core$IFn$_invoke$arity$1 ? reagent.impl.batching.next_tick.cljs$core$IFn$_invoke$arity$1(G__32132) : reagent.impl.batching.next_tick.call(null, G__32132));
+return (reagent.impl.batching.next_tick.cljs$core$IFn$_invoke$arity$1 ? reagent.impl.batching.next_tick.cljs$core$IFn$_invoke$arity$1(G__32130) : reagent.impl.batching.next_tick.call(null, G__32130));
 }
 }));
 
@@ -227,10 +235,7 @@ reagent.impl.batching.__GT_RenderQueue = (function reagent$impl$batching$__GT_Re
 return (new reagent.impl.batching.RenderQueue(scheduled_QMARK_));
 });
 
-if((typeof reagent !== 'undefined') && (typeof reagent.impl !== 'undefined') && (typeof reagent.impl.batching !== 'undefined') && (typeof reagent.impl.batching.render_queue !== 'undefined')){
-} else {
 reagent.impl.batching.render_queue = reagent.impl.batching.__GT_RenderQueue(false);
-}
 reagent.impl.batching.flush = (function reagent$impl$batching$flush(){
 return reagent.impl.batching.render_queue.flush_queues();
 });

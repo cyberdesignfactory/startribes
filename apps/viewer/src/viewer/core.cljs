@@ -91,24 +91,24 @@
        (re-frame/dispatch [::events/game-cycle t])))
    10))
 
-(defn- key-inspector-inner []
-  (let [[held-keys set-held-keys!] (react/useState #{})]
-    (react/useEffect
-     (fn []
-       (kb/listen-keys!
-        {:on-down (fn [^js e]
-                    (when-not (.-repeat e)
-                      (set-held-keys! #(conj % (.-key e)))))
-         :on-up   (fn [^js e]
-                    (set-held-keys! #(disj % (.-key e))))}))
-     #js [])
+;; (defn- key-inspector-inner []
+;;   (let [[held-keys set-held-keys!] (react/useState #{})]
+;;     (react/useEffect
+;;      (fn []
+;;        (kb/listen-keys!
+;;         {:on-down (fn [^js e]
+;;                     (when-not (.-repeat e)
+;;                       (set-held-keys! #(conj % (.-key e)))))
+;;          :on-up   (fn [^js e]
+;;                     (set-held-keys! #(disj % (.-key e))))}))
+;;      #js [])
 
-    [:div
-     [:h4 "Active Keys:"]
-     [:pre (pr-str held-keys)]]))
+;;     [:div
+;;      [:h4 "Active Keys:"]
+;;      [:pre (pr-str held-keys)]]))
 
-(defn key-inspector []
-  [:f> key-inspector-inner])
+;; (defn key-inspector []
+;;   [:f> key-inspector-inner])
 
 
 ;; (defn key-inspector []
@@ -154,21 +154,21 @@
 
 
 
-(defn- shortcut-listener-inner []
-  (let [[last-event set-last-event!] (react/useState nil)]
-    (react/useEffect
-     (fn []
-       (kb/listen-keys!
-        {:on-down (fn [^js e]
-                    (set-last-event! (str "Down: " (.-key e))))
-         :on-up   (fn [^js e]
-                    (set-last-event! (str "Up: " (.-key e))))}))
-     #js [])
+;; (defn- shortcut-listener-inner []
+;;   (let [[last-event set-last-event!] (react/useState nil)]
+;;     (react/useEffect
+;;      (fn []
+;;        (kb/listen-keys!
+;;         {:on-down (fn [^js e]
+;;                     (set-last-event! (str "Down: " (.-key e))))
+;;          :on-up   (fn [^js e]
+;;                     (set-last-event! (str "Up: " (.-key e))))}))
+;;      #js [])
 
-    [:p (or last-event "Press any key...")]))
+;;     [:p (or last-event "Press any key...")]))
 
-(defn shortcut-listener []
-  [:f> shortcut-listener-inner])
+;; (defn shortcut-listener []
+;;   [:f> shortcut-listener-inner])
 
 
 #_(defn app []

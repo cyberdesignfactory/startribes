@@ -3,11 +3,33 @@ reagent.impl.input.these_inputs_have_selection_api = new cljs.core.PersistentHas
 reagent.impl.input.has_selection_api_QMARK_ = (function reagent$impl$input$has_selection_api_QMARK_(input_type){
 return cljs.core.contains_QMARK_(reagent.impl.input.these_inputs_have_selection_api,input_type);
 });
-reagent.impl.input.input_node_set_value = (function reagent$impl$input$input_node_set_value(node,rendered_value,dom_value,component,p__32836){
-var map__32837 = p__32836;
-var map__32837__$1 = cljs.core.__destructure_map(map__32837);
-var on_write = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__32837__$1,new cljs.core.Keyword(null,"on-write","on-write",31519475));
-if((!((((node === document.activeElement)) && (((reagent.impl.input.has_selection_api_QMARK_(node.type)) && (((typeof rendered_value === 'string') && (typeof dom_value === 'string'))))))))){
+reagent.impl.input._STAR_force_set_dom_value_STAR_ = false;
+reagent.impl.input.get_true_active_element = (function reagent$impl$input$get_true_active_element(){
+var active_element = document.activeElement;
+while(true){
+var temp__5821__auto__ = active_element.shadowRoot;
+if(cljs.core.truth_(temp__5821__auto__)){
+var shadow_root = temp__5821__auto__;
+var G__32848 = shadow_root.activeElement;
+active_element = G__32848;
+continue;
+} else {
+return active_element;
+}
+break;
+}
+});
+reagent.impl.input.input_node_set_value = (function reagent$impl$input$input_node_set_value(node,rendered_value,dom_value,component,p__32835){
+var map__32840 = p__32835;
+var map__32840__$1 = cljs.core.__destructure_map(map__32840);
+var on_write = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__32840__$1,new cljs.core.Keyword(null,"on-write","on-write",31519475));
+if(cljs.core.truth_((function (){var or__5002__auto__ = (!((((node === reagent.impl.input.get_true_active_element())) && (((reagent.impl.input.has_selection_api_QMARK_(node.type)) && (((typeof rendered_value === 'string') && (typeof dom_value === 'string'))))))));
+if(or__5002__auto__){
+return or__5002__auto__;
+} else {
+return reagent.impl.input._STAR_force_set_dom_value_STAR_;
+}
+})())){
 (component.cljsDOMValue = rendered_value);
 
 (node.value = rendered_value);
@@ -21,8 +43,13 @@ return null;
 var node_value = node.value;
 if(cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(node_value,dom_value)){
 return reagent.impl.batching.do_after_render((function (){
-return (reagent.impl.input.input_component_set_value.cljs$core$IFn$_invoke$arity$1 ? reagent.impl.input.input_component_set_value.cljs$core$IFn$_invoke$arity$1(component) : reagent.impl.input.input_component_set_value.call(null, component));
-}));
+var _STAR_force_set_dom_value_STAR__orig_val__32841 = reagent.impl.input._STAR_force_set_dom_value_STAR_;
+var _STAR_force_set_dom_value_STAR__temp_val__32842 = true;
+(reagent.impl.input._STAR_force_set_dom_value_STAR_ = _STAR_force_set_dom_value_STAR__temp_val__32842);
+
+try{return (reagent.impl.input.input_component_set_value.cljs$core$IFn$_invoke$arity$1 ? reagent.impl.input.input_component_set_value.cljs$core$IFn$_invoke$arity$1(component) : reagent.impl.input.input_component_set_value.call(null, component));
+}finally {(reagent.impl.input._STAR_force_set_dom_value_STAR_ = _STAR_force_set_dom_value_STAR__orig_val__32841);
+}}));
 } else {
 var existing_offset_from_end = (cljs.core.count(node_value) - node.selectionStart);
 var new_cursor_offset = (cljs.core.count(rendered_value) - existing_offset_from_end);
@@ -123,8 +150,8 @@ delete jsprops["value"];
 
 (jsprops.defaultValue = value);
 
-(jsprops.onChange = (function (p1__32845_SHARP_){
-return reagent.impl.input.input_handle_change(this$,on_change,p1__32845_SHARP_);
+(jsprops.onChange = (function (p1__32844_SHARP_){
+return reagent.impl.input.input_handle_change(this$,on_change,p1__32844_SHARP_);
 }));
 
 return (jsprops.ref = this$.reagentRefFn);

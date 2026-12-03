@@ -27,7 +27,7 @@ return reagent$impl$protocols$Compiler$get_id$dyn_32097(this$);
 }
 });
 
-var reagent$impl$protocols$Compiler$parse_tag$dyn_32098 = (function (this$,tag_name,tag_value){
+var reagent$impl$protocols$Compiler$parse_tag$dyn_32101 = (function (this$,tag_name,tag_value){
 var x__5350__auto__ = (((this$ == null))?null:this$);
 var m__5351__auto__ = (reagent.impl.protocols.parse_tag[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -45,7 +45,7 @@ reagent.impl.protocols.parse_tag = (function reagent$impl$protocols$parse_tag(th
 if((((!((this$ == null)))) && ((!((this$.reagent$impl$protocols$Compiler$parse_tag$arity$3 == null)))))){
 return this$.reagent$impl$protocols$Compiler$parse_tag$arity$3(this$,tag_name,tag_value);
 } else {
-return reagent$impl$protocols$Compiler$parse_tag$dyn_32098(this$,tag_name,tag_value);
+return reagent$impl$protocols$Compiler$parse_tag$dyn_32101(this$,tag_name,tag_value);
 }
 });
 
@@ -71,7 +71,7 @@ return reagent$impl$protocols$Compiler$as_element$dyn_32102(this$,x);
 }
 });
 
-var reagent$impl$protocols$Compiler$make_element$dyn_32103 = (function (this$,argv,component,jsprops,first_child){
+var reagent$impl$protocols$Compiler$make_element$dyn_32106 = (function (this$,argv,component,jsprops,first_child){
 var x__5350__auto__ = (((this$ == null))?null:this$);
 var m__5351__auto__ = (reagent.impl.protocols.make_element[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -89,7 +89,7 @@ reagent.impl.protocols.make_element = (function reagent$impl$protocols$make_elem
 if((((!((this$ == null)))) && ((!((this$.reagent$impl$protocols$Compiler$make_element$arity$5 == null)))))){
 return this$.reagent$impl$protocols$Compiler$make_element$arity$5(this$,argv,component,jsprops,first_child);
 } else {
-return reagent$impl$protocols$Compiler$make_element$dyn_32103(this$,argv,component,jsprops,first_child);
+return reagent$impl$protocols$Compiler$make_element$dyn_32106(this$,argv,component,jsprops,first_child);
 }
 });
 
