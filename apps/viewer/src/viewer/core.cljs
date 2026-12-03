@@ -1,5 +1,6 @@
 (ns viewer.core
   (:require
+   ["react" :as react]
    [reagent.dom :as rdom]
    [reagent.core :as r]
    [re-frame.core :as re-frame]
@@ -90,26 +91,45 @@
        (re-frame/dispatch [::events/game-cycle t])))
    10))
 
+(defn- key-inspector-inner []
+  (let [[held-keys set-held-keys!] (react/useState #{})]
+    (react/useEffect
+     (fn []
+       (kb/listen-keys!
+        {:on-down (fn [^js e]
+                    (when-not (.-repeat e)
+                      (set-held-keys! #(conj % (.-key e)))))
+         :on-up   (fn [^js e]
+                    (set-held-keys! #(disj % (.-key e))))}))
+     #js [])
 
-(defn key-inspector []
-  (r/with-let [held-keys (r/atom #{})
-               unlisten  (kb/track-held-keys! held-keys)]
     [:div
      [:h4 "Active Keys:"]
-     [:pre (pr-str @held-keys)]]
-    (finally
-      (unlisten))))
+     [:pre (pr-str held-keys)]]))
 
 (defn key-inspector []
-  (r/with-let [held-keys (r/atom #{})
-               unlisten  (kb/track-held-keys! held-keys)]  ;; <-- 1. Bound here
-    [:div
-     [:h4 "Active Keys:"]
-     [:pre (pr-str @held-keys)]]
-    (finally
-      (unlisten))))                                         ;; <-- 2. Inside r/with-let!
+  [:f> key-inspector-inner])
 
-(defn shortcut-listener []
+
+;; (defn key-inspector []
+;;   (r/with-let [held-keys (r/atom #{})
+;;                unlisten  (kb/track-held-keys! held-keys)]
+;;     [:div
+;;      [:h4 "Active Keys:"]
+;;      [:pre (pr-str @held-keys)]]
+;;     (finally
+;;       (unlisten))))
+
+;; (defn key-inspector []
+;;   (r/with-let [held-keys (r/atom #{})
+;;                unlisten  (kb/track-held-keys! held-keys)]  ;; <-- 1. Bound here
+;;     [:div
+;;      [:h4 "Active Keys:"]
+;;      [:pre (pr-str @held-keys)]]
+;;     (finally
+;;       (unlisten))))                                         ;; <-- 2. Inside r/with-let!
+
+#_(defn shortcut-listener []
   (r/with-let [last-event (r/atom nil)
                unlisten   (kb/listen-keys!
                            {:on-down #(reset! last-event (str "Down: " (.-key %)))
@@ -117,6 +137,38 @@
     [:p (or @last-event "Press any key...")]
     (finally
       (unlisten))))
+
+;; (defn shortcut-listener-inner []
+;;   ;; (let [last-event (r/use-state nil)] ;; or (react/useState nil)
+;;   (let [last-event (react/useState nil)] ;; or (react/useState nil)
+;;     (react/useEffect
+;;      (fn []
+;;        (kb/listen-keys!
+;;         {:on-down #(reset! last-event (str "Down: " (.-key %)))
+;;          :on-up   #(reset! last-event (str "Up: " (.-key %)))}))
+;;      #js [])
+;;     [:p (or @last-event "Press any key...")]))
+
+;; (defn shortcut-listener []
+;;   [:f> shortcut-listener-inner])
+
+
+
+(defn- shortcut-listener-inner []
+  (let [[last-event set-last-event!] (react/useState nil)]
+    (react/useEffect
+     (fn []
+       (kb/listen-keys!
+        {:on-down (fn [^js e]
+                    (set-last-event! (str "Down: " (.-key e))))
+         :on-up   (fn [^js e]
+                    (set-last-event! (str "Up: " (.-key e))))}))
+     #js [])
+
+    [:p (or last-event "Press any key...")]))
+
+(defn shortcut-listener []
+  [:f> shortcut-listener-inner])
 
 
 #_(defn app []

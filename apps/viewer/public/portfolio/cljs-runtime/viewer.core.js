@@ -1,4 +1,5 @@
 goog.provide('viewer.core');
+var module$node_modules$react$index=shadow.js.require("module$node_modules$react$index", {});
 viewer.core.dev_setup = (function viewer$core$dev_setup(){
 if(viewer.config.debug_QMARK_){
 return cljs.core.println.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["dev mode"], 0));
@@ -50,120 +51,57 @@ var t = (new Date()).getTime();
 return re_frame.core.dispatch(new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword("viewer.events","game-cycle","viewer.events/game-cycle",1280325604),t], null));
 }),(10));
 });
-viewer.core.key_inspector = (function viewer$core$key_inspector(){
-var with_let44911 = reagent.ratom.with_let_values(new cljs.core.Keyword(null,"with-let44911","with-let44911",34148344));
-var temp__5827__auto___44922 = reagent.ratom._STAR_ratom_context_STAR_;
-if((temp__5827__auto___44922 == null)){
+viewer.core.key_inspector_inner = (function viewer$core$key_inspector_inner(){
+var vec__33852 = module$node_modules$react$index.useState(cljs.core.PersistentHashSet.EMPTY);
+var held_keys = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__33852,(0),null);
+var set_held_keys_BANG_ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__33852,(1),null);
+module$node_modules$react$index.useEffect((function (){
+return viewer.keyboard.listen_keys_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"on-down","on-down",2037743467),(function (e){
+if(cljs.core.truth_(e.repeat)){
+return null;
 } else {
-var c__32133__auto___44923 = temp__5827__auto___44922;
-if((with_let44911.generation === c__32133__auto___44923.ratomGeneration)){
-if(reagent.debug.has_console){
-((reagent.debug.tracking)?reagent.debug.track_console:console).error(["Warning: The same with-let is being used more ","than once in the same reactive context."].join(''));
-} else {
-}
-} else {
-}
-
-(with_let44911.generation = c__32133__auto___44923.ratomGeneration);
-}
-
-var init44912 = (with_let44911.length === (0));
-var held_keys = ((((init44912) || (cljs.core.not(with_let44911.hasOwnProperty((0))))))?(with_let44911[(0)] = reagent.core.atom.cljs$core$IFn$_invoke$arity$1(cljs.core.PersistentHashSet.EMPTY)):(with_let44911[(0)]));
-var unlisten = ((((init44912) || (cljs.core.not(with_let44911.hasOwnProperty((1))))))?(with_let44911[(1)] = viewer.keyboard.track_held_keys_BANG_.cljs$core$IFn$_invoke$arity$1(held_keys)):(with_let44911[(1)]));
-var res44913 = new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"div","div",1057191632),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"h4","h4",2004862993),"Active Keys:"], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"pre","pre",2118456869),cljs.core.pr_str.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.deref(held_keys)], 0))], null)], null);
-var destroy__32132__auto___44924 = (function (){
-return (unlisten.cljs$core$IFn$_invoke$arity$0 ? unlisten.cljs$core$IFn$_invoke$arity$0() : unlisten.call(null, ));
+var G__33855 = (function (p1__33850_SHARP_){
+return cljs.core.conj.cljs$core$IFn$_invoke$arity$2(p1__33850_SHARP_,e.key);
 });
-if(reagent.ratom.reactive_QMARK_()){
-if((with_let44911.destroy == null)){
-(with_let44911.destroy = destroy__32132__auto___44924);
-} else {
+return (set_held_keys_BANG_.cljs$core$IFn$_invoke$arity$1 ? set_held_keys_BANG_.cljs$core$IFn$_invoke$arity$1(G__33855) : set_held_keys_BANG_.call(null, G__33855));
 }
-} else {
-destroy__32132__auto___44924();
-}
+}),new cljs.core.Keyword(null,"on-up","on-up",-127496699),(function (e){
+var G__33856 = (function (p1__33851_SHARP_){
+return cljs.core.disj.cljs$core$IFn$_invoke$arity$2(p1__33851_SHARP_,e.key);
+});
+return (set_held_keys_BANG_.cljs$core$IFn$_invoke$arity$1 ? set_held_keys_BANG_.cljs$core$IFn$_invoke$arity$1(G__33856) : set_held_keys_BANG_.call(null, G__33856));
+})], null));
+}),[]);
 
-return res44913;
+return new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"div","div",1057191632),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"h4","h4",2004862993),"Active Keys:"], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"pre","pre",2118456869),cljs.core.pr_str.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([held_keys], 0))], null)], null);
 });
 viewer.core.key_inspector = (function viewer$core$key_inspector(){
-var with_let44914 = reagent.ratom.with_let_values(new cljs.core.Keyword(null,"with-let44914","with-let44914",-1075571973));
-var temp__5827__auto___44926 = reagent.ratom._STAR_ratom_context_STAR_;
-if((temp__5827__auto___44926 == null)){
-} else {
-var c__32133__auto___44929 = temp__5827__auto___44926;
-if((with_let44914.generation === c__32133__auto___44929.ratomGeneration)){
-if(reagent.debug.has_console){
-((reagent.debug.tracking)?reagent.debug.track_console:console).error(["Warning: The same with-let is being used more ","than once in the same reactive context."].join(''));
-} else {
-}
-} else {
-}
-
-(with_let44914.generation = c__32133__auto___44929.ratomGeneration);
-}
-
-var init44915 = (with_let44914.length === (0));
-var held_keys = ((((init44915) || (cljs.core.not(with_let44914.hasOwnProperty((0))))))?(with_let44914[(0)] = reagent.core.atom.cljs$core$IFn$_invoke$arity$1(cljs.core.PersistentHashSet.EMPTY)):(with_let44914[(0)]));
-var unlisten = ((((init44915) || (cljs.core.not(with_let44914.hasOwnProperty((1))))))?(with_let44914[(1)] = viewer.keyboard.track_held_keys_BANG_.cljs$core$IFn$_invoke$arity$1(held_keys)):(with_let44914[(1)]));
-var res44916 = new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"div","div",1057191632),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"h4","h4",2004862993),"Active Keys:"], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"pre","pre",2118456869),cljs.core.pr_str.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.deref(held_keys)], 0))], null)], null);
-var destroy__32132__auto___44933 = (function (){
-return (unlisten.cljs$core$IFn$_invoke$arity$0 ? unlisten.cljs$core$IFn$_invoke$arity$0() : unlisten.call(null, ));
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"f>","f>",1484564198),viewer.core.key_inspector_inner], null);
 });
-if(reagent.ratom.reactive_QMARK_()){
-if((with_let44914.destroy == null)){
-(with_let44914.destroy = destroy__32132__auto___44933);
-} else {
-}
-} else {
-destroy__32132__auto___44933();
-}
+viewer.core.shortcut_listener_inner = (function viewer$core$shortcut_listener_inner(){
+var vec__33859 = module$node_modules$react$index.useState(null);
+var last_event = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__33859,(0),null);
+var set_last_event_BANG_ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__33859,(1),null);
+module$node_modules$react$index.useEffect((function (){
+return viewer.keyboard.listen_keys_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"on-down","on-down",2037743467),(function (e){
+var G__33862 = ["Down: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(e.key)].join('');
+return (set_last_event_BANG_.cljs$core$IFn$_invoke$arity$1 ? set_last_event_BANG_.cljs$core$IFn$_invoke$arity$1(G__33862) : set_last_event_BANG_.call(null, G__33862));
+}),new cljs.core.Keyword(null,"on-up","on-up",-127496699),(function (e){
+var G__33863 = ["Up: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(e.key)].join('');
+return (set_last_event_BANG_.cljs$core$IFn$_invoke$arity$1 ? set_last_event_BANG_.cljs$core$IFn$_invoke$arity$1(G__33863) : set_last_event_BANG_.call(null, G__33863));
+})], null));
+}),[]);
 
-return res44916;
-});
-viewer.core.shortcut_listener = (function viewer$core$shortcut_listener(){
-var with_let44919 = reagent.ratom.with_let_values(new cljs.core.Keyword(null,"with-let44919","with-let44919",20213542));
-var temp__5827__auto___44934 = reagent.ratom._STAR_ratom_context_STAR_;
-if((temp__5827__auto___44934 == null)){
-} else {
-var c__32133__auto___44935 = temp__5827__auto___44934;
-if((with_let44919.generation === c__32133__auto___44935.ratomGeneration)){
-if(reagent.debug.has_console){
-((reagent.debug.tracking)?reagent.debug.track_console:console).error(["Warning: The same with-let is being used more ","than once in the same reactive context."].join(''));
-} else {
-}
-} else {
-}
-
-(with_let44919.generation = c__32133__auto___44935.ratomGeneration);
-}
-
-var init44920 = (with_let44919.length === (0));
-var last_event = ((((init44920) || (cljs.core.not(with_let44919.hasOwnProperty((0))))))?(with_let44919[(0)] = reagent.core.atom.cljs$core$IFn$_invoke$arity$1(null)):(with_let44919[(0)]));
-var unlisten = ((((init44920) || (cljs.core.not(with_let44919.hasOwnProperty((1))))))?(with_let44919[(1)] = viewer.keyboard.listen_keys_BANG_.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"on-down","on-down",2037743467),(function (p1__44917_SHARP_){
-return cljs.core.reset_BANG_(last_event,["Down: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(p1__44917_SHARP_.key)].join(''));
-}),new cljs.core.Keyword(null,"on-up","on-up",-127496699),(function (p1__44918_SHARP_){
-return cljs.core.reset_BANG_(last_event,["Up: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(p1__44918_SHARP_.key)].join(''));
-})], null))):(with_let44919[(1)]));
-var res44921 = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"p","p",151049309),(function (){var or__5002__auto__ = cljs.core.deref(last_event);
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"p","p",151049309),(function (){var or__5002__auto__ = last_event;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
 } else {
 return "Press any key...";
 }
 })()], null);
-var destroy__32132__auto___44936 = (function (){
-return (unlisten.cljs$core$IFn$_invoke$arity$0 ? unlisten.cljs$core$IFn$_invoke$arity$0() : unlisten.call(null, ));
 });
-if(reagent.ratom.reactive_QMARK_()){
-if((with_let44919.destroy == null)){
-(with_let44919.destroy = destroy__32132__auto___44936);
-} else {
-}
-} else {
-destroy__32132__auto___44936();
-}
-
-return res44921;
+viewer.core.shortcut_listener = (function viewer$core$shortcut_listener(){
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"f>","f>",1484564198),viewer.core.shortcut_listener_inner], null);
 });
 
 //# sourceMappingURL=viewer.core.js.map
