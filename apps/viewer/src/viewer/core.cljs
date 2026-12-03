@@ -1,9 +1,11 @@
 (ns viewer.core
   (:require
    [reagent.dom :as rdom]
+   [reagent.core :as r]
    [re-frame.core :as re-frame]
    [re-pressed.core :as rp]
    [breaking-point.core :as bp]
+   [viewer.keyboard :as kb]
    [viewer.events :as events]
    [viewer.views :as views]
    [viewer.config :as config]))
@@ -88,3 +90,36 @@
        (re-frame/dispatch [::events/game-cycle t])))
    10))
 
+
+(defn key-inspector []
+  (r/with-let [held-keys (r/atom #{})
+               unlisten  (kb/track-held-keys! held-keys)]
+    [:div
+     [:h4 "Active Keys:"]
+     [:pre (pr-str @held-keys)]]
+    (finally
+      (unlisten))))
+
+(defn key-inspector []
+  (r/with-let [held-keys (r/atom #{})
+               unlisten  (kb/track-held-keys! held-keys)]  ;; <-- 1. Bound here
+    [:div
+     [:h4 "Active Keys:"]
+     [:pre (pr-str @held-keys)]]
+    (finally
+      (unlisten))))                                         ;; <-- 2. Inside r/with-let!
+
+(defn shortcut-listener []
+  (r/with-let [last-event (r/atom nil)
+               unlisten   (kb/listen-keys!
+                           {:on-down #(reset! last-event (str "Down: " (.-key %)))
+                            :on-up   #(reset! last-event (str "Up: " (.-key %)))})]
+    [:p (or @last-event "Press any key...")]
+    (finally
+      (unlisten))))
+
+
+#_(defn app []
+  [:div
+   [:h2 "My App"]
+   [key-inspector]])
