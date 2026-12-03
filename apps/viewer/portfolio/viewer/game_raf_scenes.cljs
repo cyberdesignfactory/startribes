@@ -1,0 +1,53 @@
+(ns viewer.game-raf-scenes
+  (:require [portfolio.reagent :refer-macros [defscene]]
+            [reagent.core :as r]
+            [viewer.keyboard :as kb]
+            [viewer.game-loop :as loop]))
+
+(let [speed      300.0 ;; pixels per second
+      game-state (r/atom {:x 100.0 :y 100.0 :fps 0})
+      kb-ref     (atom nil)
+      stop-loop! (atom nil)
+      tick!      (fn [dt]
+                   (let [held (some-> @kb-ref :held-keys deref)
+                         dist (* speed dt)]
+                     (swap! game-state
+                            (fn [{:keys [x y] :as state}]
+                              (-> state
+                                  (assoc :fps (if (pos? dt) (Math/round (/ 1.0 dt)) 0))
+                                  (assoc :x (cond-> x
+                                              (contains? held "ArrowLeft")  (- dist)
+                                              (contains? held "ArrowRight") (+ dist)))
+                                  (assoc :y (cond-> y
+                                              (contains? held "ArrowUp")    (- dist)
+                                              (contains? held "ArrowDown")  (+ dist))))))))]
+  (defscene smooth-player-movement
+    :params game-state
+    :on-mount (fn [_]
+                (when-let [stop @stop-loop!] (stop))
+                (when-let [{:keys [dispose!]} @kb-ref] (dispose!))
+                (reset! game-state {:x 100.0 :y 100.0 :fps 0})
+                (reset! kb-ref (kb/create-held-keys))
+                (reset! stop-loop! (loop/start-raf-loop! tick!)))
+    :on-unmount (fn [_]
+                  (when-let [stop @stop-loop!]
+                    (stop)
+                    (reset! stop-loop! nil))
+                  (when-let [{:keys [dispose!]} @kb-ref]
+                    (dispose!)
+                    (reset! kb-ref nil)))
+    [state]
+    (let [{:keys [x y fps]} @state]
+      [:div
+       [:p "Arrow keys to move | FPS: " fps]
+       [:div {:style {:position "relative"
+                      :width "300px"
+                      :height "200px"
+                      :border "1px solid #ccc"
+                      :overflow "hidden"}}
+        [:div {:style {:position "absolute"
+                       ;; Use GPU translate3d instead of top/left for smoother animation
+                       :transform (str "translate3d(" x "px, " y "px, 0)")
+                       :width "20px"
+                       :height "20px"
+                       :background "dodgerblue"}}]]])))
