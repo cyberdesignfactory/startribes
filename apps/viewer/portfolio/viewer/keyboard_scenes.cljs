@@ -10,6 +10,7 @@
       [:pre (pr-str @held-keys)]])])
 
 (defscene st-controls
+  :title "ST Controls"
   [kb/with-held-keys
    (fn [held-keys]
 
