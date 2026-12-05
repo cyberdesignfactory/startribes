@@ -7,7 +7,26 @@
             ))
 
 (let [speed      300.0 ;; pixels per second
-      game-state (r/atom {:x 100.0 :y 100.0 :fps 0})
+      ;; game-state (r/atom {:x 100.0 :y 100.0 :fps 0})
+      game-state (r/atom {:fps 0
+                          :universe (-> {}
+                                        (assoc-in [:tribes :y]
+
+                                                  {:colour 0xffaa33
+                                                   :strategy :passive  ;; FOR NOW
+                                                   :production {:primary :y
+                                                                :secondary-1 :ry
+                                                                :secondary-2 :yg
+                                                                :surplus-1 :r
+                                                                :surplus-2 :g}})
+                                        (assoc-in [:tribes :y :ships :y-1]
+                                                  {
+                                                   :pos
+                                                   {
+                                                    :x 0
+                                                    :y 0
+                                                    }})
+                                        )})
       kb-ref     (atom nil)
       stop-loop! (atom nil)
       tick!      (fn [dt]
@@ -17,10 +36,12 @@
                             (fn [{:keys [x y] :as state}]
                               (-> state
                                   (assoc :fps (if (pos? dt) (Math/round (/ 1.0 dt)) 0))
-                                  (assoc :x (cond-> x
+                                  (assoc-in [:universe :tribes :y :ships :y-1 :pos :x]
+                                            (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :x])
                                               (contains? held "ArrowLeft")  (- dist)
                                               (contains? held "ArrowRight") (+ dist)))
-                                  (assoc :y (cond-> y
+                                  (assoc-in [:universe :tribes :y :ships :y-1 :pos :y]
+                                            (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :y])
                                               (contains? held "ArrowUp")    (- dist)
                                               (contains? held "ArrowDown")  (+ dist))))))))]
   (defscene ship-movement
@@ -28,7 +49,29 @@
     :on-mount (fn [_]
                 (when-let [stop @stop-loop!] (stop))
                 (when-let [{:keys [dispose!]} @kb-ref] (dispose!))
-                (reset! game-state {:x 100.0 :y 100.0 :fps 0})
+                ;; (reset! game-state {:x 100.0 :y 100.0 :fps 0})
+                (reset! game-state
+                        {:fps 0
+                         :universe (-> {}
+                                       (assoc-in [:tribes :y]
+
+                                                 {:colour 0xffaa33
+                                                  :strategy :passive  ;; FOR NOW
+                                                  :production {:primary :y
+                                                               :secondary-1 :ry
+                                                               :secondary-2 :yg
+                                                               :surplus-1 :r
+                                                               :surplus-2 :g}})
+                                       (assoc-in [:tribes :y :ships :y-1]
+                                                 {
+                                                  :pos
+                                                  {
+                                                   :x 0
+                                                   :y 0
+                                                   }})
+                                       )})
+
+
                 (reset! kb-ref (kb/create-held-keys))
                 (reset! stop-loop! (loop/start-raf-loop! tick!)))
     :on-unmount (fn [_]
@@ -42,24 +85,7 @@
     (let [{:keys [x y fps]} @state]
 
 
-      [pixi-universe {:universe (-> {}
-                                    (assoc-in [:tribes :y]
-
-                                              {:colour 0xffaa33
-                                               :strategy :passive  ;; FOR NOW
-                                               :production {:primary :y
-                                                            :secondary-1 :ry
-                                                            :secondary-2 :yg
-                                                            :surplus-1 :r
-                                                            :surplus-2 :g}})
-                                    (assoc-in [:tribes :y :ships :y-1]
-                                              {
-                                               :pos
-                                               {
-                                                :x x
-                                                :y y
-                                                }})
-                                    )}]
+      [pixi-universe {:universe (:universe @game-state)}]
 
 
       #_[:div
