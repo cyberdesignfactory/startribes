@@ -4,16 +4,25 @@
             [viewer.keyboard :as kb]
             [viewer.game-loop :as loop]
             [components.pixi.universe :refer [pixi-universe]]
+            [game.features.ship-flight :as ship-flight]
             ))
 
 (defn game [world {:keys [thrust rudder]} dt]
   (-> world
 
-      (update-in [:tribes :y :ships :y-1 :pos :y]
+      #_(update-in [:tribes :y :ships :y-1 :pos :y]
                  #(- % (* 10.0 thrust)))
 
-      (update-in [:tribes :y :ships :y-1 :pos :x]
+      #_(update-in [:tribes :y :ships :y-1 :pos :x]
                  #(+ % (* 10.0 rudder)))
+
+      (assoc-in [:tribes :y :ships :y-1 :thrust]
+                thrust)
+
+      (assoc-in [:tribes :y :ships :y-1 :rudder]
+                rudder)
+
+      (ship-flight/ship-flight-feature 10)
 
       )
   )
