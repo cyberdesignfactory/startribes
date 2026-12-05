@@ -15,15 +15,6 @@
       (update-in [:tribes :y :ships :y-1 :pos :x]
                  #(+ % (* 10.0 rudder)))
 
-      #_(assoc-in [:universe :tribes :y :ships :y-1 :pos :x]
-                (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :x])
-                  (contains? held "ArrowLeft")  (- dist)
-                  (contains? held "ArrowRight") (+ dist)))
-      #_(assoc-in [:universe :tribes :y :ships :y-1 :pos :y]
-                (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :y])
-                  (contains? held "ArrowUp")    (- dist)
-                  (contains? held "ArrowDown")  (+ dist)))
-
       )
   )
 
@@ -79,19 +70,7 @@
                    ]
                (-> state
                    (assoc :fps (if (pos? dt) (Math/round (/ 1.0 dt)) 0))
-
                    (update :universe game controls dt)
-
-
-                   #_(assoc-in [:universe :tribes :y :ships :y-1 :pos :x]
-                               (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :x])
-                                 (contains? held "ArrowLeft")  (- dist)
-                                 (contains? held "ArrowRight") (+ dist)))
-                   #_(assoc-in [:universe :tribes :y :ships :y-1 :pos :y]
-                               (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :y])
-                                 (contains? held "ArrowUp")    (- dist)
-                                 (contains? held "ArrowDown")  (+ dist)))
-
 
                    ))))))]
 
