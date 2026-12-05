@@ -33,11 +33,11 @@ return null;
 }
 }
 });
-portfolio.ui.canvas.zoom.prepare_zoom_button = (function portfolio$ui$canvas$zoom$prepare_zoom_button(tool,state,p__46219){
-var map__46220 = p__46219;
-var map__46220__$1 = cljs.core.__destructure_map(map__46220);
-var pane_options = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46220__$1,new cljs.core.Keyword(null,"pane-options","pane-options",-1713668629));
-var pane_id = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46220__$1,new cljs.core.Keyword(null,"pane-id","pane-id",28980857));
+portfolio.ui.canvas.zoom.prepare_zoom_button = (function portfolio$ui$canvas$zoom$prepare_zoom_button(tool,state,p__46800){
+var map__46801 = p__46800;
+var map__46801__$1 = cljs.core.__destructure_map(map__46801);
+var pane_options = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46801__$1,new cljs.core.Keyword(null,"pane-options","pane-options",-1713668629));
+var pane_id = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46801__$1,new cljs.core.Keyword(null,"pane-id","pane-id",28980857));
 var level = (function (){var or__5002__auto__ = new cljs.core.Keyword("zoom","level","zoom/level",1294076441).cljs$core$IFn$_invoke$arity$1(pane_options);
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
@@ -93,15 +93,15 @@ phosphor.icons.load_icon_BANG_(new cljs.core.Keyword("phosphor.regular","arrow-c
 
 return new cljs.core.Keyword("phosphor.regular","arrow-counter-clockwise","phosphor.regular/arrow-counter-clockwise",1082501168);
 })()
-,new cljs.core.Keyword(null,"prepare-canvas","prepare-canvas",1340591613),new cljs.core.Var(function(){return portfolio.ui.canvas.zoom.reset_canvas_zoom;},new cljs.core.Symbol("portfolio.ui.canvas.zoom","reset-canvas-zoom","portfolio.ui.canvas.zoom/reset-canvas-zoom",-86361211,null),cljs.core.PersistentHashMap.fromArrays([new cljs.core.Keyword(null,"ns","ns",441598760),new cljs.core.Keyword(null,"name","name",1843675177),new cljs.core.Keyword(null,"file","file",-1269645878),new cljs.core.Keyword(null,"end-column","end-column",1425389514),new cljs.core.Keyword(null,"column","column",2078222095),new cljs.core.Keyword(null,"line","line",212345235),new cljs.core.Keyword(null,"end-line","end-line",1837326455),new cljs.core.Keyword(null,"arglists","arglists",1661989754),new cljs.core.Keyword(null,"doc","doc",1913296891),new cljs.core.Keyword(null,"test","test",577538877)],[new cljs.core.Symbol(null,"portfolio.ui.canvas.zoom","portfolio.ui.canvas.zoom",1797413362,null),new cljs.core.Symbol(null,"reset-canvas-zoom","reset-canvas-zoom",1640045512,null),"portfolio/ui/canvas/zoom.cljs",24,1,8,8,cljs.core.list(new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"_","_",-1201019570,null),new cljs.core.Symbol(null,"el","el",22330409,null),new cljs.core.Symbol(null,"opt","opt",845825158,null)], null)),null,(cljs.core.truth_(portfolio.ui.canvas.zoom.reset_canvas_zoom)?portfolio.ui.canvas.zoom.reset_canvas_zoom.cljs$lang$test:null)])),new cljs.core.Keyword(null,"get-actions","get-actions",396936459),(function (tool,state,p__46320){
-var map__46321 = p__46320;
-var map__46321__$1 = cljs.core.__destructure_map(map__46321);
-var pane_id = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46321__$1,new cljs.core.Keyword(null,"pane-id","pane-id",28980857));
+,new cljs.core.Keyword(null,"prepare-canvas","prepare-canvas",1340591613),new cljs.core.Var(function(){return portfolio.ui.canvas.zoom.reset_canvas_zoom;},new cljs.core.Symbol("portfolio.ui.canvas.zoom","reset-canvas-zoom","portfolio.ui.canvas.zoom/reset-canvas-zoom",-86361211,null),cljs.core.PersistentHashMap.fromArrays([new cljs.core.Keyword(null,"ns","ns",441598760),new cljs.core.Keyword(null,"name","name",1843675177),new cljs.core.Keyword(null,"file","file",-1269645878),new cljs.core.Keyword(null,"end-column","end-column",1425389514),new cljs.core.Keyword(null,"column","column",2078222095),new cljs.core.Keyword(null,"line","line",212345235),new cljs.core.Keyword(null,"end-line","end-line",1837326455),new cljs.core.Keyword(null,"arglists","arglists",1661989754),new cljs.core.Keyword(null,"doc","doc",1913296891),new cljs.core.Keyword(null,"test","test",577538877)],[new cljs.core.Symbol(null,"portfolio.ui.canvas.zoom","portfolio.ui.canvas.zoom",1797413362,null),new cljs.core.Symbol(null,"reset-canvas-zoom","reset-canvas-zoom",1640045512,null),"portfolio/ui/canvas/zoom.cljs",24,1,8,8,cljs.core.list(new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"_","_",-1201019570,null),new cljs.core.Symbol(null,"el","el",22330409,null),new cljs.core.Symbol(null,"opt","opt",845825158,null)], null)),null,(cljs.core.truth_(portfolio.ui.canvas.zoom.reset_canvas_zoom)?portfolio.ui.canvas.zoom.reset_canvas_zoom.cljs$lang$test:null)])),new cljs.core.Keyword(null,"get-actions","get-actions",396936459),(function (tool,state,p__46819){
+var map__46820 = p__46819;
+var map__46820__$1 = cljs.core.__destructure_map(map__46820);
+var pane_id = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46820__$1,new cljs.core.Keyword(null,"pane-id","pane-id",28980857));
 return portfolio.ui.canvas.addons.get_clear_actions(state,tool,pane_id);
-}),new cljs.core.Keyword(null,"show?","show?",1543842127),(function (_,___$1,p__46326){
-var map__46330 = p__46326;
-var map__46330__$1 = cljs.core.__destructure_map(map__46330);
-var pane_options = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46330__$1,new cljs.core.Keyword(null,"pane-options","pane-options",-1713668629));
+}),new cljs.core.Keyword(null,"show?","show?",1543842127),(function (_,___$1,p__46829){
+var map__46830 = p__46829;
+var map__46830__$1 = cljs.core.__destructure_map(map__46830);
+var pane_options = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46830__$1,new cljs.core.Keyword(null,"pane-options","pane-options",-1713668629));
 var and__5000__auto__ = new cljs.core.Keyword("zoom","level","zoom/level",1294076441).cljs$core$IFn$_invoke$arity$1(pane_options);
 if(cljs.core.truth_(and__5000__auto__)){
 return cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2((1),new cljs.core.Keyword("zoom","level","zoom/level",1294076441).cljs$core$IFn$_invoke$arity$1(pane_options));
@@ -111,8 +111,8 @@ return and__5000__auto__;
 })], null));
 });
 portfolio.ui.canvas.zoom.prepare_button_group = (function portfolio$ui$canvas$zoom$prepare_button_group(tool,state,opt){
-return cljs.core.with_meta(new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"buttons","buttons",-1953831197),cljs.core.keep.cljs$core$IFn$_invoke$arity$2((function (p1__46331_SHARP_){
-return portfolio.ui.canvas.protocols.prepare_toolbar_button(p1__46331_SHARP_,state,opt);
+return cljs.core.with_meta(new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"buttons","buttons",-1953831197),cljs.core.keep.cljs$core$IFn$_invoke$arity$2((function (p1__46834_SHARP_){
+return portfolio.ui.canvas.protocols.prepare_toolbar_button(p1__46834_SHARP_,state,opt);
 }),new cljs.core.Keyword(null,"buttons","buttons",-1953831197).cljs$core$IFn$_invoke$arity$1(tool))], null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Symbol("portfolio.ui.canvas.protocols","render-toolbar-button","portfolio.ui.canvas.protocols/render-toolbar-button",214419771,null),new cljs.core.Var(function(){return portfolio.ui.components.canvas_toolbar_buttons.ButtonGroup;},new cljs.core.Symbol("portfolio.ui.components.canvas-toolbar-buttons","ButtonGroup","portfolio.ui.components.canvas-toolbar-buttons/ButtonGroup",-873134790,null),cljs.core.PersistentHashMap.fromArrays([new cljs.core.Keyword(null,"ns","ns",441598760),new cljs.core.Keyword(null,"name","name",1843675177),new cljs.core.Keyword(null,"file","file",-1269645878),new cljs.core.Keyword(null,"end-column","end-column",1425389514),new cljs.core.Keyword(null,"column","column",2078222095),new cljs.core.Keyword(null,"line","line",212345235),new cljs.core.Keyword(null,"end-line","end-line",1837326455),new cljs.core.Keyword(null,"arglists","arglists",1661989754),new cljs.core.Keyword(null,"doc","doc",1913296891),new cljs.core.Keyword(null,"test","test",577538877)],[new cljs.core.Symbol(null,"portfolio.ui.components.canvas-toolbar-buttons","portfolio.ui.components.canvas-toolbar-buttons",840330419,null),new cljs.core.Symbol(null,"ButtonGroup","ButtonGroup",-309978472,null),"portfolio/ui/components/canvas_toolbar_buttons.cljs",28,1,33,33,cljs.core.List.EMPTY,"",(cljs.core.truth_(portfolio.ui.components.canvas_toolbar_buttons.ButtonGroup)?portfolio.ui.components.canvas_toolbar_buttons.ButtonGroup.cljs$lang$test:null)]))], null));
 });
 portfolio.ui.canvas.zoom.create_zoom_tool = (function portfolio$ui$canvas$zoom$create_zoom_tool(config){

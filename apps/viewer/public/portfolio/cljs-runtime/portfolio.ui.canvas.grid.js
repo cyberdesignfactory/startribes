@@ -1,11 +1,11 @@
 goog.provide('portfolio.ui.canvas.grid');
-portfolio.ui.canvas.grid.prepare_canvas = (function portfolio$ui$canvas$grid$prepare_canvas(_data,el,p__46145){
-var map__46147 = p__46145;
-var map__46147__$1 = cljs.core.__destructure_map(map__46147);
-var opt = map__46147__$1;
-var offset = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46147__$1,new cljs.core.Keyword("grid","offset","grid/offset",289189693));
-var size = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46147__$1,new cljs.core.Keyword("grid","size","grid/size",1053670865));
-var group_size = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46147__$1,new cljs.core.Keyword("grid","group-size","grid/group-size",-624518492));
+portfolio.ui.canvas.grid.prepare_canvas = (function portfolio$ui$canvas$grid$prepare_canvas(_data,el,p__46815){
+var map__46816 = p__46815;
+var map__46816__$1 = cljs.core.__destructure_map(map__46816);
+var opt = map__46816__$1;
+var offset = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46816__$1,new cljs.core.Keyword("grid","offset","grid/offset",289189693));
+var size = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46816__$1,new cljs.core.Keyword("grid","size","grid/size",1053670865));
+var group_size = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46816__$1,new cljs.core.Keyword("grid","group-size","grid/group-size",-624518492));
 var body_style = portfolio.ui.components.canvas.get_iframe(el).style;
 var zoom = (function (){var or__5002__auto__ = new cljs.core.Keyword("zoom","level","zoom/level",1294076441).cljs$core$IFn$_invoke$arity$1(opt);
 if(cljs.core.truth_(or__5002__auto__)){
@@ -16,11 +16,11 @@ return (1);
 })();
 if(((typeof size === 'number') && (cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2((0),size)))){
 var real_size = (zoom * size);
-var vec__46170 = new cljs.core.Keyword("viewport","padding","viewport/padding",-1583726021).cljs$core$IFn$_invoke$arity$1(opt);
-var t = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46170,(0),null);
-var _ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46170,(1),null);
-var ___$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46170,(2),null);
-var l = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46170,(3),null);
+var vec__46821 = new cljs.core.Keyword("viewport","padding","viewport/padding",-1583726021).cljs$core$IFn$_invoke$arity$1(opt);
+var t = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46821,(0),null);
+var _ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46821,(1),null);
+var ___$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46821,(2),null);
+var l = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46821,(3),null);
 (body_style.backgroundSize = (function (){var big = ((function (){var or__5002__auto__ = group_size;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;

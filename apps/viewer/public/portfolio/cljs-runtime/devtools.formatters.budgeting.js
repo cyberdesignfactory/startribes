@@ -5,24 +5,24 @@ devtools.formatters.budgeting.add_over_budget_value_BANG_ = (function devtools$f
 if(cljs.core.volatile_QMARK_(devtools.formatters.budgeting.over_budget_values)){
 return cljs.core.vreset_BANG_(devtools.formatters.budgeting.over_budget_values,cljs.core.conj.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(devtools.formatters.budgeting.over_budget_values),value));
 } else {
-var o__32309__auto__ = devtools.formatters.budgeting.over_budget_values;
-return (o__32309__auto__["add"]).call(o__32309__auto__,value);
+var o__32294__auto__ = devtools.formatters.budgeting.over_budget_values;
+return (o__32294__auto__["add"]).call(o__32294__auto__,value);
 }
 });
 devtools.formatters.budgeting.delete_over_budget_value_BANG_ = (function devtools$formatters$budgeting$delete_over_budget_value_BANG_(value){
 if(cljs.core.volatile_QMARK_(devtools.formatters.budgeting.over_budget_values)){
 return cljs.core.vreset_BANG_(devtools.formatters.budgeting.over_budget_values,cljs.core.disj.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(devtools.formatters.budgeting.over_budget_values),value));
 } else {
-var o__32309__auto__ = devtools.formatters.budgeting.over_budget_values;
-return (o__32309__auto__["delete"]).call(o__32309__auto__,value);
+var o__32294__auto__ = devtools.formatters.budgeting.over_budget_values;
+return (o__32294__auto__["delete"]).call(o__32294__auto__,value);
 }
 });
 devtools.formatters.budgeting.has_over_budget_value_QMARK_ = (function devtools$formatters$budgeting$has_over_budget_value_QMARK_(value){
 if(cljs.core.volatile_QMARK_(devtools.formatters.budgeting.over_budget_values)){
 return cljs.core.contains_QMARK_(cljs.core.deref(devtools.formatters.budgeting.over_budget_values),value);
 } else {
-var o__32309__auto__ = devtools.formatters.budgeting.over_budget_values;
-return (o__32309__auto__["has"]).call(o__32309__auto__,value);
+var o__32294__auto__ = devtools.formatters.budgeting.over_budget_values;
+return (o__32294__auto__["has"]).call(o__32294__auto__,value);
 }
 });
 devtools.formatters.budgeting.object_reference_QMARK_ = (function devtools$formatters$budgeting$object_reference_QMARK_(json_ml){
@@ -55,16 +55,16 @@ throw (new Error("Assert failed: (not (neg? depth-budget))"));
 var data = cljs.core.second(object_reference);
 var _ = ((cljs.core.object_QMARK_(data))?null:(function(){throw (new Error("Assert failed: (object? data)"))})());
 var config = (data["config"]);
-var G__35605 = data;
-var target__32316__auto__ = G__35605;
-if(cljs.core.truth_(target__32316__auto__)){
+var G__35310 = data;
+var target__32307__auto__ = G__35310;
+if(cljs.core.truth_(target__32307__auto__)){
 } else {
-throw (new Error(["Assert failed: ",["unable to locate object path ",null," in ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__35605)].join(''),"\n","target__32316__auto__"].join('')));
+throw (new Error(["Assert failed: ",["unable to locate object path ",null," in ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__35310)].join(''),"\n","target__32307__auto__"].join('')));
 }
 
-(target__32316__auto__["config"] = devtools.formatters.state.set_depth_budget(config,depth_budget));
+(target__32307__auto__["config"] = devtools.formatters.state.set_depth_budget(config,depth_budget));
 
-return G__35605;
+return G__35310;
 });
 devtools.formatters.budgeting.distribute_budget_BANG_ = (function devtools$formatters$budgeting$distribute_budget_BANG_(json_ml,depth_budget){
 if((!((depth_budget < (0))))){
@@ -73,57 +73,57 @@ throw (new Error("Assert failed: (not (neg? depth-budget))"));
 }
 
 if(cljs.core.array_QMARK_(json_ml)){
-var new_depth_budget_35635 = (depth_budget - (1));
+var new_depth_budget_35371 = (depth_budget - (1));
 if(devtools.formatters.budgeting.object_reference_QMARK_(json_ml)){
-devtools.formatters.budgeting.transfer_remaining_depth_budget_BANG_(json_ml,new_depth_budget_35635);
+devtools.formatters.budgeting.transfer_remaining_depth_budget_BANG_(json_ml,new_depth_budget_35371);
 } else {
-var seq__35614_35636 = cljs.core.seq(json_ml);
-var chunk__35615_35637 = null;
-var count__35616_35638 = (0);
-var i__35617_35639 = (0);
+var seq__35315_35372 = cljs.core.seq(json_ml);
+var chunk__35316_35373 = null;
+var count__35317_35374 = (0);
+var i__35318_35375 = (0);
 while(true){
-if((i__35617_35639 < count__35616_35638)){
-var item_35640 = chunk__35615_35637.cljs$core$IIndexed$_nth$arity$2(null, i__35617_35639);
-(devtools.formatters.budgeting.distribute_budget_BANG_.cljs$core$IFn$_invoke$arity$2 ? devtools.formatters.budgeting.distribute_budget_BANG_.cljs$core$IFn$_invoke$arity$2(item_35640,new_depth_budget_35635) : devtools.formatters.budgeting.distribute_budget_BANG_.call(null, item_35640,new_depth_budget_35635));
+if((i__35318_35375 < count__35317_35374)){
+var item_35376 = chunk__35316_35373.cljs$core$IIndexed$_nth$arity$2(null, i__35318_35375);
+(devtools.formatters.budgeting.distribute_budget_BANG_.cljs$core$IFn$_invoke$arity$2 ? devtools.formatters.budgeting.distribute_budget_BANG_.cljs$core$IFn$_invoke$arity$2(item_35376,new_depth_budget_35371) : devtools.formatters.budgeting.distribute_budget_BANG_.call(null, item_35376,new_depth_budget_35371));
 
 
-var G__35641 = seq__35614_35636;
-var G__35642 = chunk__35615_35637;
-var G__35643 = count__35616_35638;
-var G__35644 = (i__35617_35639 + (1));
-seq__35614_35636 = G__35641;
-chunk__35615_35637 = G__35642;
-count__35616_35638 = G__35643;
-i__35617_35639 = G__35644;
+var G__35377 = seq__35315_35372;
+var G__35378 = chunk__35316_35373;
+var G__35379 = count__35317_35374;
+var G__35380 = (i__35318_35375 + (1));
+seq__35315_35372 = G__35377;
+chunk__35316_35373 = G__35378;
+count__35317_35374 = G__35379;
+i__35318_35375 = G__35380;
 continue;
 } else {
-var temp__5823__auto___35645 = cljs.core.seq(seq__35614_35636);
-if(temp__5823__auto___35645){
-var seq__35614_35646__$1 = temp__5823__auto___35645;
-if(cljs.core.chunked_seq_QMARK_(seq__35614_35646__$1)){
-var c__5525__auto___35647 = cljs.core.chunk_first(seq__35614_35646__$1);
-var G__35648 = cljs.core.chunk_rest(seq__35614_35646__$1);
-var G__35649 = c__5525__auto___35647;
-var G__35650 = cljs.core.count(c__5525__auto___35647);
-var G__35651 = (0);
-seq__35614_35636 = G__35648;
-chunk__35615_35637 = G__35649;
-count__35616_35638 = G__35650;
-i__35617_35639 = G__35651;
+var temp__5823__auto___35382 = cljs.core.seq(seq__35315_35372);
+if(temp__5823__auto___35382){
+var seq__35315_35384__$1 = temp__5823__auto___35382;
+if(cljs.core.chunked_seq_QMARK_(seq__35315_35384__$1)){
+var c__5525__auto___35385 = cljs.core.chunk_first(seq__35315_35384__$1);
+var G__35386 = cljs.core.chunk_rest(seq__35315_35384__$1);
+var G__35387 = c__5525__auto___35385;
+var G__35388 = cljs.core.count(c__5525__auto___35385);
+var G__35389 = (0);
+seq__35315_35372 = G__35386;
+chunk__35316_35373 = G__35387;
+count__35317_35374 = G__35388;
+i__35318_35375 = G__35389;
 continue;
 } else {
-var item_35652 = cljs.core.first(seq__35614_35646__$1);
-(devtools.formatters.budgeting.distribute_budget_BANG_.cljs$core$IFn$_invoke$arity$2 ? devtools.formatters.budgeting.distribute_budget_BANG_.cljs$core$IFn$_invoke$arity$2(item_35652,new_depth_budget_35635) : devtools.formatters.budgeting.distribute_budget_BANG_.call(null, item_35652,new_depth_budget_35635));
+var item_35390 = cljs.core.first(seq__35315_35384__$1);
+(devtools.formatters.budgeting.distribute_budget_BANG_.cljs$core$IFn$_invoke$arity$2 ? devtools.formatters.budgeting.distribute_budget_BANG_.cljs$core$IFn$_invoke$arity$2(item_35390,new_depth_budget_35371) : devtools.formatters.budgeting.distribute_budget_BANG_.call(null, item_35390,new_depth_budget_35371));
 
 
-var G__35653 = cljs.core.next(seq__35614_35646__$1);
-var G__35654 = null;
-var G__35655 = (0);
-var G__35656 = (0);
-seq__35614_35636 = G__35653;
-chunk__35615_35637 = G__35654;
-count__35616_35638 = G__35655;
-i__35617_35639 = G__35656;
+var G__35393 = cljs.core.next(seq__35315_35384__$1);
+var G__35394 = null;
+var G__35395 = (0);
+var G__35396 = (0);
+seq__35315_35372 = G__35393;
+chunk__35316_35373 = G__35394;
+count__35317_35374 = G__35395;
+i__35318_35375 = G__35396;
 continue;
 }
 } else {

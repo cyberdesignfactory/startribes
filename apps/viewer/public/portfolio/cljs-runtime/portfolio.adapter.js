@@ -5,7 +5,7 @@ goog.provide('portfolio.adapter');
  */
 portfolio.adapter.IComponentLibrary = function(){};
 
-var portfolio$adapter$IComponentLibrary$render_component$dyn_45427 = (function (component,el){
+var portfolio$adapter$IComponentLibrary$render_component$dyn_41678 = (function (component,el){
 var x__5350__auto__ = (((component == null))?null:component);
 var m__5351__auto__ = (portfolio.adapter.render_component[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -28,7 +28,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$2 ? meta_impl__5352_
 if((((!((component == null)))) && ((!((component.portfolio$adapter$IComponentLibrary$render_component$arity$2 == null)))))){
 return component.portfolio$adapter$IComponentLibrary$render_component$arity$2(component,el);
 } else {
-return portfolio$adapter$IComponentLibrary$render_component$dyn_45427(component,el);
+return portfolio$adapter$IComponentLibrary$render_component$dyn_41678(component,el);
 }
 }
 });

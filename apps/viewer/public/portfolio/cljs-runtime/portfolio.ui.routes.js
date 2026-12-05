@@ -3,8 +3,8 @@ portfolio.ui.routes.get_location = (function portfolio$ui$routes$get_location(lo
 return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(location,new cljs.core.Keyword(null,"query-params","query-params",900640534),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"id","id",-1388402092),new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(item)], null));
 });
 portfolio.ui.routes.get_url = (function portfolio$ui$routes$get_url(var_args){
-var G__42266 = arguments.length;
-switch (G__42266) {
+var G__42792 = arguments.length;
+switch (G__42792) {
 case 1:
 return portfolio.ui.routes.get_url.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -39,13 +39,13 @@ portfolio.ui.routes.get_addon_url = (function portfolio$ui$routes$get_addon_url(
 return portfolio.ui.router.get_url(cljs.core.assoc_in(location,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"query-params","query-params",900640534),new cljs.core.Keyword(null,"addon","addon",931813532)], null),new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(addon)));
 });
 portfolio.ui.routes.get_id = (function portfolio$ui$routes$get_id(location){
-var G__42284 = location;
-var G__42284__$1 = (((G__42284 == null))?null:new cljs.core.Keyword(null,"query-params","query-params",900640534).cljs$core$IFn$_invoke$arity$1(G__42284));
-var G__42284__$2 = (((G__42284__$1 == null))?null:new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(G__42284__$1));
-if((G__42284__$2 == null)){
+var G__42794 = location;
+var G__42794__$1 = (((G__42794 == null))?null:new cljs.core.Keyword(null,"query-params","query-params",900640534).cljs$core$IFn$_invoke$arity$1(G__42794));
+var G__42794__$2 = (((G__42794__$1 == null))?null:new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(G__42794__$1));
+if((G__42794__$2 == null)){
 return null;
 } else {
-return cljs.core.keyword.cljs$core$IFn$_invoke$arity$1(G__42284__$2);
+return cljs.core.keyword.cljs$core$IFn$_invoke$arity$1(G__42794__$2);
 }
 });
 portfolio.ui.routes.get_document_id = (function portfolio$ui$routes$get_document_id(location){

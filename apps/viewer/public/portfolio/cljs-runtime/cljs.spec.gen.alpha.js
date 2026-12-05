@@ -54,14 +54,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
 }),null));
 cljs.spec.gen.alpha.quick_check = (function cljs$spec$gen$alpha$quick_check(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___38861 = arguments.length;
-var i__5727__auto___38863 = (0);
+var len__5726__auto___38673 = arguments.length;
+var i__5727__auto___38674 = (0);
 while(true){
-if((i__5727__auto___38863 < len__5726__auto___38861)){
-args__5732__auto__.push((arguments[i__5727__auto___38863]));
+if((i__5727__auto___38674 < len__5726__auto___38673)){
+args__5732__auto__.push((arguments[i__5727__auto___38674]));
 
-var G__38864 = (i__5727__auto___38863 + (1));
-i__5727__auto___38863 = G__38864;
+var G__38675 = (i__5727__auto___38674 + (1));
+i__5727__auto___38674 = G__38675;
 continue;
 } else {
 }
@@ -79,9 +79,9 @@ return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(cljs.spec.g
 (cljs.spec.gen.alpha.quick_check.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.quick_check.cljs$lang$applyTo = (function (seq38249){
+(cljs.spec.gen.alpha.quick_check.cljs$lang$applyTo = (function (seq38226){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38249));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38226));
 }));
 
 cljs.spec.gen.alpha.for_all_STAR__ref = (new cljs.spec.gen.alpha.LazyVar((function (){
@@ -96,14 +96,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.for_all_STAR_ = (function cljs$spec$gen$alpha$for_all_STAR_(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___38873 = arguments.length;
-var i__5727__auto___38875 = (0);
+var len__5726__auto___38676 = arguments.length;
+var i__5727__auto___38677 = (0);
 while(true){
-if((i__5727__auto___38875 < len__5726__auto___38873)){
-args__5732__auto__.push((arguments[i__5727__auto___38875]));
+if((i__5727__auto___38677 < len__5726__auto___38676)){
+args__5732__auto__.push((arguments[i__5727__auto___38677]));
 
-var G__38876 = (i__5727__auto___38875 + (1));
-i__5727__auto___38875 = G__38876;
+var G__38678 = (i__5727__auto___38677 + (1));
+i__5727__auto___38677 = G__38678;
 continue;
 } else {
 }
@@ -121,26 +121,26 @@ return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(cljs.spec.g
 (cljs.spec.gen.alpha.for_all_STAR_.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.for_all_STAR_.cljs$lang$applyTo = (function (seq38272){
+(cljs.spec.gen.alpha.for_all_STAR_.cljs$lang$applyTo = (function (seq38232){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38272));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38232));
 }));
 
-var g_QMARK__38890 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g_QMARK__38680 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.generator_QMARK_ !== 'undefined')){
 return clojure.test.check.generators.generator_QMARK_;
 } else {
 throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.core.Symbol("clojure.test.check.generators","generator?","clojure.test.check.generators/generator?",-1378210460,null))," does not exist, ",cljs.core.namespace(new cljs.core.Symbol("clojure.test.check.generators","generator?","clojure.test.check.generators/generator?",-1378210460,null))," never required"].join('')));
 }
 }),null));
-var g_38891 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g_38681 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.generate !== 'undefined')){
 return clojure.test.check.generators.generate;
 } else {
 throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.core.Symbol("clojure.test.check.generators","generate","clojure.test.check.generators/generate",-690390711,null))," does not exist, ",cljs.core.namespace(new cljs.core.Symbol("clojure.test.check.generators","generate","clojure.test.check.generators/generate",-690390711,null))," never required"].join('')));
 }
 }),null));
-var mkg_38892 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var mkg_38682 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.__GT_Generator !== 'undefined')){
 return clojure.test.check.generators.__GT_Generator;
 } else {
@@ -148,29 +148,29 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
 }
 }),null));
 cljs.spec.gen.alpha.generator_QMARK_ = (function cljs$spec$gen$alpha$generator_QMARK_(x){
-var fexpr__38295 = cljs.core.deref(g_QMARK__38890);
-return (fexpr__38295.cljs$core$IFn$_invoke$arity$1 ? fexpr__38295.cljs$core$IFn$_invoke$arity$1(x) : fexpr__38295.call(null, x));
+var fexpr__38269 = cljs.core.deref(g_QMARK__38680);
+return (fexpr__38269.cljs$core$IFn$_invoke$arity$1 ? fexpr__38269.cljs$core$IFn$_invoke$arity$1(x) : fexpr__38269.call(null, x));
 });
 
 cljs.spec.gen.alpha.generator = (function cljs$spec$gen$alpha$generator(gfn){
-var fexpr__38297 = cljs.core.deref(mkg_38892);
-return (fexpr__38297.cljs$core$IFn$_invoke$arity$1 ? fexpr__38297.cljs$core$IFn$_invoke$arity$1(gfn) : fexpr__38297.call(null, gfn));
+var fexpr__38276 = cljs.core.deref(mkg_38682);
+return (fexpr__38276.cljs$core$IFn$_invoke$arity$1 ? fexpr__38276.cljs$core$IFn$_invoke$arity$1(gfn) : fexpr__38276.call(null, gfn));
 });
 
 /**
  * Generate a single value using generator.
  */
 cljs.spec.gen.alpha.generate = (function cljs$spec$gen$alpha$generate(generator){
-var fexpr__38308 = cljs.core.deref(g_38891);
-return (fexpr__38308.cljs$core$IFn$_invoke$arity$1 ? fexpr__38308.cljs$core$IFn$_invoke$arity$1(generator) : fexpr__38308.call(null, generator));
+var fexpr__38289 = cljs.core.deref(g_38681);
+return (fexpr__38289.cljs$core$IFn$_invoke$arity$1 ? fexpr__38289.cljs$core$IFn$_invoke$arity$1(generator) : fexpr__38289.call(null, generator));
 });
 cljs.spec.gen.alpha.delay_impl = (function cljs$spec$gen$alpha$delay_impl(gfnd){
 return cljs.spec.gen.alpha.generator((function (rnd,size){
-var fexpr__38309 = new cljs.core.Keyword(null,"gen","gen",142575302).cljs$core$IFn$_invoke$arity$1(cljs.core.deref(gfnd));
-return (fexpr__38309.cljs$core$IFn$_invoke$arity$2 ? fexpr__38309.cljs$core$IFn$_invoke$arity$2(rnd,size) : fexpr__38309.call(null, rnd,size));
+var fexpr__38294 = new cljs.core.Keyword(null,"gen","gen",142575302).cljs$core$IFn$_invoke$arity$1(cljs.core.deref(gfnd));
+return (fexpr__38294.cljs$core$IFn$_invoke$arity$2 ? fexpr__38294.cljs$core$IFn$_invoke$arity$2(rnd,size) : fexpr__38294.call(null, rnd,size));
 }));
 });
-var g__13277__auto___38947 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38683 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.hash_map !== 'undefined')){
 return clojure.test.check.generators.hash_map;
 } else {
@@ -182,14 +182,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.hash_map = (function cljs$spec$gen$alpha$hash_map(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___38954 = arguments.length;
-var i__5727__auto___38956 = (0);
+var len__5726__auto___38684 = arguments.length;
+var i__5727__auto___38685 = (0);
 while(true){
-if((i__5727__auto___38956 < len__5726__auto___38954)){
-args__5732__auto__.push((arguments[i__5727__auto___38956]));
+if((i__5727__auto___38685 < len__5726__auto___38684)){
+args__5732__auto__.push((arguments[i__5727__auto___38685]));
 
-var G__38968 = (i__5727__auto___38956 + (1));
-i__5727__auto___38956 = G__38968;
+var G__38686 = (i__5727__auto___38685 + (1));
+i__5727__auto___38685 = G__38686;
 continue;
 } else {
 }
@@ -201,19 +201,19 @@ return cljs.spec.gen.alpha.hash_map.cljs$core$IFn$_invoke$arity$variadic(argseq_
 });
 
 (cljs.spec.gen.alpha.hash_map.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38947),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38683),args);
 }));
 
 (cljs.spec.gen.alpha.hash_map.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.hash_map.cljs$lang$applyTo = (function (seq38343){
+(cljs.spec.gen.alpha.hash_map.cljs$lang$applyTo = (function (seq38297){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38343));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38297));
 }));
 
 
-var g__13277__auto___38981 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38687 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.list !== 'undefined')){
 return clojure.test.check.generators.list;
 } else {
@@ -225,14 +225,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.list = (function cljs$spec$gen$alpha$list(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___38983 = arguments.length;
-var i__5727__auto___38985 = (0);
+var len__5726__auto___38688 = arguments.length;
+var i__5727__auto___38689 = (0);
 while(true){
-if((i__5727__auto___38985 < len__5726__auto___38983)){
-args__5732__auto__.push((arguments[i__5727__auto___38985]));
+if((i__5727__auto___38689 < len__5726__auto___38688)){
+args__5732__auto__.push((arguments[i__5727__auto___38689]));
 
-var G__38986 = (i__5727__auto___38985 + (1));
-i__5727__auto___38985 = G__38986;
+var G__38690 = (i__5727__auto___38689 + (1));
+i__5727__auto___38689 = G__38690;
 continue;
 } else {
 }
@@ -244,19 +244,19 @@ return cljs.spec.gen.alpha.list.cljs$core$IFn$_invoke$arity$variadic(argseq__573
 });
 
 (cljs.spec.gen.alpha.list.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38981),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38687),args);
 }));
 
 (cljs.spec.gen.alpha.list.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.list.cljs$lang$applyTo = (function (seq38362){
+(cljs.spec.gen.alpha.list.cljs$lang$applyTo = (function (seq38300){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38362));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38300));
 }));
 
 
-var g__13277__auto___38987 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38691 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.map !== 'undefined')){
 return clojure.test.check.generators.map;
 } else {
@@ -268,14 +268,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.map = (function cljs$spec$gen$alpha$map(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___38988 = arguments.length;
-var i__5727__auto___38989 = (0);
+var len__5726__auto___38692 = arguments.length;
+var i__5727__auto___38693 = (0);
 while(true){
-if((i__5727__auto___38989 < len__5726__auto___38988)){
-args__5732__auto__.push((arguments[i__5727__auto___38989]));
+if((i__5727__auto___38693 < len__5726__auto___38692)){
+args__5732__auto__.push((arguments[i__5727__auto___38693]));
 
-var G__38990 = (i__5727__auto___38989 + (1));
-i__5727__auto___38989 = G__38990;
+var G__38694 = (i__5727__auto___38693 + (1));
+i__5727__auto___38693 = G__38694;
 continue;
 } else {
 }
@@ -287,19 +287,19 @@ return cljs.spec.gen.alpha.map.cljs$core$IFn$_invoke$arity$variadic(argseq__5733
 });
 
 (cljs.spec.gen.alpha.map.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38987),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38691),args);
 }));
 
 (cljs.spec.gen.alpha.map.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.map.cljs$lang$applyTo = (function (seq38373){
+(cljs.spec.gen.alpha.map.cljs$lang$applyTo = (function (seq38301){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38373));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38301));
 }));
 
 
-var g__13277__auto___38991 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38695 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.not_empty !== 'undefined')){
 return clojure.test.check.generators.not_empty;
 } else {
@@ -311,14 +311,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.not_empty = (function cljs$spec$gen$alpha$not_empty(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___38992 = arguments.length;
-var i__5727__auto___38993 = (0);
+var len__5726__auto___38696 = arguments.length;
+var i__5727__auto___38697 = (0);
 while(true){
-if((i__5727__auto___38993 < len__5726__auto___38992)){
-args__5732__auto__.push((arguments[i__5727__auto___38993]));
+if((i__5727__auto___38697 < len__5726__auto___38696)){
+args__5732__auto__.push((arguments[i__5727__auto___38697]));
 
-var G__38994 = (i__5727__auto___38993 + (1));
-i__5727__auto___38993 = G__38994;
+var G__38699 = (i__5727__auto___38697 + (1));
+i__5727__auto___38697 = G__38699;
 continue;
 } else {
 }
@@ -330,19 +330,19 @@ return cljs.spec.gen.alpha.not_empty.cljs$core$IFn$_invoke$arity$variadic(argseq
 });
 
 (cljs.spec.gen.alpha.not_empty.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38991),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38695),args);
 }));
 
 (cljs.spec.gen.alpha.not_empty.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.not_empty.cljs$lang$applyTo = (function (seq38390){
+(cljs.spec.gen.alpha.not_empty.cljs$lang$applyTo = (function (seq38304){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38390));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38304));
 }));
 
 
-var g__13277__auto___38999 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38700 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.set !== 'undefined')){
 return clojure.test.check.generators.set;
 } else {
@@ -354,14 +354,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.set = (function cljs$spec$gen$alpha$set(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39000 = arguments.length;
-var i__5727__auto___39001 = (0);
+var len__5726__auto___38701 = arguments.length;
+var i__5727__auto___38702 = (0);
 while(true){
-if((i__5727__auto___39001 < len__5726__auto___39000)){
-args__5732__auto__.push((arguments[i__5727__auto___39001]));
+if((i__5727__auto___38702 < len__5726__auto___38701)){
+args__5732__auto__.push((arguments[i__5727__auto___38702]));
 
-var G__39003 = (i__5727__auto___39001 + (1));
-i__5727__auto___39001 = G__39003;
+var G__38703 = (i__5727__auto___38702 + (1));
+i__5727__auto___38702 = G__38703;
 continue;
 } else {
 }
@@ -373,19 +373,19 @@ return cljs.spec.gen.alpha.set.cljs$core$IFn$_invoke$arity$variadic(argseq__5733
 });
 
 (cljs.spec.gen.alpha.set.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38999),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38700),args);
 }));
 
 (cljs.spec.gen.alpha.set.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.set.cljs$lang$applyTo = (function (seq38442){
+(cljs.spec.gen.alpha.set.cljs$lang$applyTo = (function (seq38307){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38442));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38307));
 }));
 
 
-var g__13277__auto___39006 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38704 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.vector !== 'undefined')){
 return clojure.test.check.generators.vector;
 } else {
@@ -397,14 +397,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.vector = (function cljs$spec$gen$alpha$vector(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39007 = arguments.length;
-var i__5727__auto___39008 = (0);
+var len__5726__auto___38706 = arguments.length;
+var i__5727__auto___38707 = (0);
 while(true){
-if((i__5727__auto___39008 < len__5726__auto___39007)){
-args__5732__auto__.push((arguments[i__5727__auto___39008]));
+if((i__5727__auto___38707 < len__5726__auto___38706)){
+args__5732__auto__.push((arguments[i__5727__auto___38707]));
 
-var G__39010 = (i__5727__auto___39008 + (1));
-i__5727__auto___39008 = G__39010;
+var G__38708 = (i__5727__auto___38707 + (1));
+i__5727__auto___38707 = G__38708;
 continue;
 } else {
 }
@@ -416,19 +416,19 @@ return cljs.spec.gen.alpha.vector.cljs$core$IFn$_invoke$arity$variadic(argseq__5
 });
 
 (cljs.spec.gen.alpha.vector.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39006),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38704),args);
 }));
 
 (cljs.spec.gen.alpha.vector.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.vector.cljs$lang$applyTo = (function (seq38469){
+(cljs.spec.gen.alpha.vector.cljs$lang$applyTo = (function (seq38360){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38469));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38360));
 }));
 
 
-var g__13277__auto___39011 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38709 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.vector_distinct !== 'undefined')){
 return clojure.test.check.generators.vector_distinct;
 } else {
@@ -440,14 +440,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.vector_distinct = (function cljs$spec$gen$alpha$vector_distinct(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39013 = arguments.length;
-var i__5727__auto___39015 = (0);
+var len__5726__auto___38710 = arguments.length;
+var i__5727__auto___38711 = (0);
 while(true){
-if((i__5727__auto___39015 < len__5726__auto___39013)){
-args__5732__auto__.push((arguments[i__5727__auto___39015]));
+if((i__5727__auto___38711 < len__5726__auto___38710)){
+args__5732__auto__.push((arguments[i__5727__auto___38711]));
 
-var G__39019 = (i__5727__auto___39015 + (1));
-i__5727__auto___39015 = G__39019;
+var G__38712 = (i__5727__auto___38711 + (1));
+i__5727__auto___38711 = G__38712;
 continue;
 } else {
 }
@@ -459,19 +459,19 @@ return cljs.spec.gen.alpha.vector_distinct.cljs$core$IFn$_invoke$arity$variadic(
 });
 
 (cljs.spec.gen.alpha.vector_distinct.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39011),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38709),args);
 }));
 
 (cljs.spec.gen.alpha.vector_distinct.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.vector_distinct.cljs$lang$applyTo = (function (seq38474){
+(cljs.spec.gen.alpha.vector_distinct.cljs$lang$applyTo = (function (seq38425){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38474));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38425));
 }));
 
 
-var g__13277__auto___39021 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38713 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.fmap !== 'undefined')){
 return clojure.test.check.generators.fmap;
 } else {
@@ -483,14 +483,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.fmap = (function cljs$spec$gen$alpha$fmap(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39022 = arguments.length;
-var i__5727__auto___39023 = (0);
+var len__5726__auto___38714 = arguments.length;
+var i__5727__auto___38715 = (0);
 while(true){
-if((i__5727__auto___39023 < len__5726__auto___39022)){
-args__5732__auto__.push((arguments[i__5727__auto___39023]));
+if((i__5727__auto___38715 < len__5726__auto___38714)){
+args__5732__auto__.push((arguments[i__5727__auto___38715]));
 
-var G__39024 = (i__5727__auto___39023 + (1));
-i__5727__auto___39023 = G__39024;
+var G__38716 = (i__5727__auto___38715 + (1));
+i__5727__auto___38715 = G__38716;
 continue;
 } else {
 }
@@ -502,19 +502,19 @@ return cljs.spec.gen.alpha.fmap.cljs$core$IFn$_invoke$arity$variadic(argseq__573
 });
 
 (cljs.spec.gen.alpha.fmap.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39021),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38713),args);
 }));
 
 (cljs.spec.gen.alpha.fmap.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.fmap.cljs$lang$applyTo = (function (seq38536){
+(cljs.spec.gen.alpha.fmap.cljs$lang$applyTo = (function (seq38435){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38536));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38435));
 }));
 
 
-var g__13277__auto___39025 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38717 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.elements !== 'undefined')){
 return clojure.test.check.generators.elements;
 } else {
@@ -526,14 +526,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.elements = (function cljs$spec$gen$alpha$elements(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39028 = arguments.length;
-var i__5727__auto___39030 = (0);
+var len__5726__auto___38718 = arguments.length;
+var i__5727__auto___38719 = (0);
 while(true){
-if((i__5727__auto___39030 < len__5726__auto___39028)){
-args__5732__auto__.push((arguments[i__5727__auto___39030]));
+if((i__5727__auto___38719 < len__5726__auto___38718)){
+args__5732__auto__.push((arguments[i__5727__auto___38719]));
 
-var G__39031 = (i__5727__auto___39030 + (1));
-i__5727__auto___39030 = G__39031;
+var G__38720 = (i__5727__auto___38719 + (1));
+i__5727__auto___38719 = G__38720;
 continue;
 } else {
 }
@@ -545,19 +545,19 @@ return cljs.spec.gen.alpha.elements.cljs$core$IFn$_invoke$arity$variadic(argseq_
 });
 
 (cljs.spec.gen.alpha.elements.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39025),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38717),args);
 }));
 
 (cljs.spec.gen.alpha.elements.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.elements.cljs$lang$applyTo = (function (seq38573){
+(cljs.spec.gen.alpha.elements.cljs$lang$applyTo = (function (seq38438){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38573));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38438));
 }));
 
 
-var g__13277__auto___39038 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38721 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.bind !== 'undefined')){
 return clojure.test.check.generators.bind;
 } else {
@@ -569,14 +569,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.bind = (function cljs$spec$gen$alpha$bind(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39039 = arguments.length;
-var i__5727__auto___39041 = (0);
+var len__5726__auto___38722 = arguments.length;
+var i__5727__auto___38723 = (0);
 while(true){
-if((i__5727__auto___39041 < len__5726__auto___39039)){
-args__5732__auto__.push((arguments[i__5727__auto___39041]));
+if((i__5727__auto___38723 < len__5726__auto___38722)){
+args__5732__auto__.push((arguments[i__5727__auto___38723]));
 
-var G__39042 = (i__5727__auto___39041 + (1));
-i__5727__auto___39041 = G__39042;
+var G__38724 = (i__5727__auto___38723 + (1));
+i__5727__auto___38723 = G__38724;
 continue;
 } else {
 }
@@ -588,19 +588,19 @@ return cljs.spec.gen.alpha.bind.cljs$core$IFn$_invoke$arity$variadic(argseq__573
 });
 
 (cljs.spec.gen.alpha.bind.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39038),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38721),args);
 }));
 
 (cljs.spec.gen.alpha.bind.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.bind.cljs$lang$applyTo = (function (seq38597){
+(cljs.spec.gen.alpha.bind.cljs$lang$applyTo = (function (seq38439){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38597));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38439));
 }));
 
 
-var g__13277__auto___39043 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38725 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.choose !== 'undefined')){
 return clojure.test.check.generators.choose;
 } else {
@@ -612,14 +612,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.choose = (function cljs$spec$gen$alpha$choose(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39044 = arguments.length;
-var i__5727__auto___39045 = (0);
+var len__5726__auto___38726 = arguments.length;
+var i__5727__auto___38727 = (0);
 while(true){
-if((i__5727__auto___39045 < len__5726__auto___39044)){
-args__5732__auto__.push((arguments[i__5727__auto___39045]));
+if((i__5727__auto___38727 < len__5726__auto___38726)){
+args__5732__auto__.push((arguments[i__5727__auto___38727]));
 
-var G__39046 = (i__5727__auto___39045 + (1));
-i__5727__auto___39045 = G__39046;
+var G__38728 = (i__5727__auto___38727 + (1));
+i__5727__auto___38727 = G__38728;
 continue;
 } else {
 }
@@ -631,19 +631,19 @@ return cljs.spec.gen.alpha.choose.cljs$core$IFn$_invoke$arity$variadic(argseq__5
 });
 
 (cljs.spec.gen.alpha.choose.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39043),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38725),args);
 }));
 
 (cljs.spec.gen.alpha.choose.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.choose.cljs$lang$applyTo = (function (seq38614){
+(cljs.spec.gen.alpha.choose.cljs$lang$applyTo = (function (seq38441){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38614));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38441));
 }));
 
 
-var g__13277__auto___39050 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38729 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.one_of !== 'undefined')){
 return clojure.test.check.generators.one_of;
 } else {
@@ -655,14 +655,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.one_of = (function cljs$spec$gen$alpha$one_of(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39053 = arguments.length;
-var i__5727__auto___39054 = (0);
+var len__5726__auto___38730 = arguments.length;
+var i__5727__auto___38731 = (0);
 while(true){
-if((i__5727__auto___39054 < len__5726__auto___39053)){
-args__5732__auto__.push((arguments[i__5727__auto___39054]));
+if((i__5727__auto___38731 < len__5726__auto___38730)){
+args__5732__auto__.push((arguments[i__5727__auto___38731]));
 
-var G__39056 = (i__5727__auto___39054 + (1));
-i__5727__auto___39054 = G__39056;
+var G__38732 = (i__5727__auto___38731 + (1));
+i__5727__auto___38731 = G__38732;
 continue;
 } else {
 }
@@ -674,19 +674,19 @@ return cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(argseq__5
 });
 
 (cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39050),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38729),args);
 }));
 
 (cljs.spec.gen.alpha.one_of.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.one_of.cljs$lang$applyTo = (function (seq38623){
+(cljs.spec.gen.alpha.one_of.cljs$lang$applyTo = (function (seq38447){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38623));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38447));
 }));
 
 
-var g__13277__auto___39058 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38733 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.such_that !== 'undefined')){
 return clojure.test.check.generators.such_that;
 } else {
@@ -698,14 +698,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.such_that = (function cljs$spec$gen$alpha$such_that(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39061 = arguments.length;
-var i__5727__auto___39062 = (0);
+var len__5726__auto___38734 = arguments.length;
+var i__5727__auto___38735 = (0);
 while(true){
-if((i__5727__auto___39062 < len__5726__auto___39061)){
-args__5732__auto__.push((arguments[i__5727__auto___39062]));
+if((i__5727__auto___38735 < len__5726__auto___38734)){
+args__5732__auto__.push((arguments[i__5727__auto___38735]));
 
-var G__39063 = (i__5727__auto___39062 + (1));
-i__5727__auto___39062 = G__39063;
+var G__38736 = (i__5727__auto___38735 + (1));
+i__5727__auto___38735 = G__38736;
 continue;
 } else {
 }
@@ -717,19 +717,19 @@ return cljs.spec.gen.alpha.such_that.cljs$core$IFn$_invoke$arity$variadic(argseq
 });
 
 (cljs.spec.gen.alpha.such_that.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39058),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38733),args);
 }));
 
 (cljs.spec.gen.alpha.such_that.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.such_that.cljs$lang$applyTo = (function (seq38633){
+(cljs.spec.gen.alpha.such_that.cljs$lang$applyTo = (function (seq38450){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38633));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38450));
 }));
 
 
-var g__13277__auto___39066 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38737 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.tuple !== 'undefined')){
 return clojure.test.check.generators.tuple;
 } else {
@@ -741,14 +741,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.tuple = (function cljs$spec$gen$alpha$tuple(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39067 = arguments.length;
-var i__5727__auto___39068 = (0);
+var len__5726__auto___38738 = arguments.length;
+var i__5727__auto___38739 = (0);
 while(true){
-if((i__5727__auto___39068 < len__5726__auto___39067)){
-args__5732__auto__.push((arguments[i__5727__auto___39068]));
+if((i__5727__auto___38739 < len__5726__auto___38738)){
+args__5732__auto__.push((arguments[i__5727__auto___38739]));
 
-var G__39069 = (i__5727__auto___39068 + (1));
-i__5727__auto___39068 = G__39069;
+var G__38740 = (i__5727__auto___38739 + (1));
+i__5727__auto___38739 = G__38740;
 continue;
 } else {
 }
@@ -760,19 +760,19 @@ return cljs.spec.gen.alpha.tuple.cljs$core$IFn$_invoke$arity$variadic(argseq__57
 });
 
 (cljs.spec.gen.alpha.tuple.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39066),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38737),args);
 }));
 
 (cljs.spec.gen.alpha.tuple.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.tuple.cljs$lang$applyTo = (function (seq38636){
+(cljs.spec.gen.alpha.tuple.cljs$lang$applyTo = (function (seq38455){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38636));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38455));
 }));
 
 
-var g__13277__auto___39071 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38741 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.sample !== 'undefined')){
 return clojure.test.check.generators.sample;
 } else {
@@ -784,14 +784,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.sample = (function cljs$spec$gen$alpha$sample(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39075 = arguments.length;
-var i__5727__auto___39077 = (0);
+var len__5726__auto___38742 = arguments.length;
+var i__5727__auto___38743 = (0);
 while(true){
-if((i__5727__auto___39077 < len__5726__auto___39075)){
-args__5732__auto__.push((arguments[i__5727__auto___39077]));
+if((i__5727__auto___38743 < len__5726__auto___38742)){
+args__5732__auto__.push((arguments[i__5727__auto___38743]));
 
-var G__39079 = (i__5727__auto___39077 + (1));
-i__5727__auto___39077 = G__39079;
+var G__38744 = (i__5727__auto___38743 + (1));
+i__5727__auto___38743 = G__38744;
 continue;
 } else {
 }
@@ -803,19 +803,19 @@ return cljs.spec.gen.alpha.sample.cljs$core$IFn$_invoke$arity$variadic(argseq__5
 });
 
 (cljs.spec.gen.alpha.sample.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39071),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38741),args);
 }));
 
 (cljs.spec.gen.alpha.sample.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.sample.cljs$lang$applyTo = (function (seq38643){
+(cljs.spec.gen.alpha.sample.cljs$lang$applyTo = (function (seq38458){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38643));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38458));
 }));
 
 
-var g__13277__auto___39080 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38746 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.return$ !== 'undefined')){
 return clojure.test.check.generators.return$;
 } else {
@@ -827,14 +827,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.return$ = (function cljs$spec$gen$alpha$return(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39082 = arguments.length;
-var i__5727__auto___39083 = (0);
+var len__5726__auto___38747 = arguments.length;
+var i__5727__auto___38749 = (0);
 while(true){
-if((i__5727__auto___39083 < len__5726__auto___39082)){
-args__5732__auto__.push((arguments[i__5727__auto___39083]));
+if((i__5727__auto___38749 < len__5726__auto___38747)){
+args__5732__auto__.push((arguments[i__5727__auto___38749]));
 
-var G__39084 = (i__5727__auto___39083 + (1));
-i__5727__auto___39083 = G__39084;
+var G__38750 = (i__5727__auto___38749 + (1));
+i__5727__auto___38749 = G__38750;
 continue;
 } else {
 }
@@ -846,19 +846,19 @@ return cljs.spec.gen.alpha.return$.cljs$core$IFn$_invoke$arity$variadic(argseq__
 });
 
 (cljs.spec.gen.alpha.return$.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39080),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38746),args);
 }));
 
 (cljs.spec.gen.alpha.return$.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.return$.cljs$lang$applyTo = (function (seq38646){
+(cljs.spec.gen.alpha.return$.cljs$lang$applyTo = (function (seq38462){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38646));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38462));
 }));
 
 
-var g__13277__auto___39085 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38751 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.large_integer_STAR_ !== 'undefined')){
 return clojure.test.check.generators.large_integer_STAR_;
 } else {
@@ -870,14 +870,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.large_integer_STAR_ = (function cljs$spec$gen$alpha$large_integer_STAR_(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39088 = arguments.length;
-var i__5727__auto___39089 = (0);
+var len__5726__auto___38752 = arguments.length;
+var i__5727__auto___38753 = (0);
 while(true){
-if((i__5727__auto___39089 < len__5726__auto___39088)){
-args__5732__auto__.push((arguments[i__5727__auto___39089]));
+if((i__5727__auto___38753 < len__5726__auto___38752)){
+args__5732__auto__.push((arguments[i__5727__auto___38753]));
 
-var G__39090 = (i__5727__auto___39089 + (1));
-i__5727__auto___39089 = G__39090;
+var G__38754 = (i__5727__auto___38753 + (1));
+i__5727__auto___38753 = G__38754;
 continue;
 } else {
 }
@@ -889,19 +889,19 @@ return cljs.spec.gen.alpha.large_integer_STAR_.cljs$core$IFn$_invoke$arity$varia
 });
 
 (cljs.spec.gen.alpha.large_integer_STAR_.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39085),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38751),args);
 }));
 
 (cljs.spec.gen.alpha.large_integer_STAR_.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.large_integer_STAR_.cljs$lang$applyTo = (function (seq38675){
+(cljs.spec.gen.alpha.large_integer_STAR_.cljs$lang$applyTo = (function (seq38465){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38675));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38465));
 }));
 
 
-var g__13277__auto___39093 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38755 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.double_STAR_ !== 'undefined')){
 return clojure.test.check.generators.double_STAR_;
 } else {
@@ -913,14 +913,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.double_STAR_ = (function cljs$spec$gen$alpha$double_STAR_(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39095 = arguments.length;
-var i__5727__auto___39096 = (0);
+var len__5726__auto___38756 = arguments.length;
+var i__5727__auto___38757 = (0);
 while(true){
-if((i__5727__auto___39096 < len__5726__auto___39095)){
-args__5732__auto__.push((arguments[i__5727__auto___39096]));
+if((i__5727__auto___38757 < len__5726__auto___38756)){
+args__5732__auto__.push((arguments[i__5727__auto___38757]));
 
-var G__39097 = (i__5727__auto___39096 + (1));
-i__5727__auto___39096 = G__39097;
+var G__38758 = (i__5727__auto___38757 + (1));
+i__5727__auto___38757 = G__38758;
 continue;
 } else {
 }
@@ -932,19 +932,19 @@ return cljs.spec.gen.alpha.double_STAR_.cljs$core$IFn$_invoke$arity$variadic(arg
 });
 
 (cljs.spec.gen.alpha.double_STAR_.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39093),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38755),args);
 }));
 
 (cljs.spec.gen.alpha.double_STAR_.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.double_STAR_.cljs$lang$applyTo = (function (seq38679){
+(cljs.spec.gen.alpha.double_STAR_.cljs$lang$applyTo = (function (seq38467){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38679));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38467));
 }));
 
 
-var g__13277__auto___39098 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38759 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.frequency !== 'undefined')){
 return clojure.test.check.generators.frequency;
 } else {
@@ -956,14 +956,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.frequency = (function cljs$spec$gen$alpha$frequency(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39099 = arguments.length;
-var i__5727__auto___39100 = (0);
+var len__5726__auto___38760 = arguments.length;
+var i__5727__auto___38761 = (0);
 while(true){
-if((i__5727__auto___39100 < len__5726__auto___39099)){
-args__5732__auto__.push((arguments[i__5727__auto___39100]));
+if((i__5727__auto___38761 < len__5726__auto___38760)){
+args__5732__auto__.push((arguments[i__5727__auto___38761]));
 
-var G__39102 = (i__5727__auto___39100 + (1));
-i__5727__auto___39100 = G__39102;
+var G__38762 = (i__5727__auto___38761 + (1));
+i__5727__auto___38761 = G__38762;
 continue;
 } else {
 }
@@ -975,19 +975,19 @@ return cljs.spec.gen.alpha.frequency.cljs$core$IFn$_invoke$arity$variadic(argseq
 });
 
 (cljs.spec.gen.alpha.frequency.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39098),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38759),args);
 }));
 
 (cljs.spec.gen.alpha.frequency.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.frequency.cljs$lang$applyTo = (function (seq38687){
+(cljs.spec.gen.alpha.frequency.cljs$lang$applyTo = (function (seq38472){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38687));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38472));
 }));
 
 
-var g__13277__auto___39106 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13277__auto___38763 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.shuffle !== 'undefined')){
 return clojure.test.check.generators.shuffle;
 } else {
@@ -999,14 +999,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.shuffle = (function cljs$spec$gen$alpha$shuffle(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39107 = arguments.length;
-var i__5727__auto___39108 = (0);
+var len__5726__auto___38764 = arguments.length;
+var i__5727__auto___38765 = (0);
 while(true){
-if((i__5727__auto___39108 < len__5726__auto___39107)){
-args__5732__auto__.push((arguments[i__5727__auto___39108]));
+if((i__5727__auto___38765 < len__5726__auto___38764)){
+args__5732__auto__.push((arguments[i__5727__auto___38765]));
 
-var G__39110 = (i__5727__auto___39108 + (1));
-i__5727__auto___39108 = G__39110;
+var G__38766 = (i__5727__auto___38765 + (1));
+i__5727__auto___38765 = G__38766;
 continue;
 } else {
 }
@@ -1018,18 +1018,18 @@ return cljs.spec.gen.alpha.shuffle.cljs$core$IFn$_invoke$arity$variadic(argseq__
 });
 
 (cljs.spec.gen.alpha.shuffle.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___39106),args);
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(g__13277__auto___38763),args);
 }));
 
 (cljs.spec.gen.alpha.shuffle.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.shuffle.cljs$lang$applyTo = (function (seq38695){
+(cljs.spec.gen.alpha.shuffle.cljs$lang$applyTo = (function (seq38479){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38695));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38479));
 }));
 
-var g__13290__auto___39111 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38767 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.any !== 'undefined')){
 return clojure.test.check.generators.any;
 } else {
@@ -1041,14 +1041,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.any = (function cljs$spec$gen$alpha$any(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39112 = arguments.length;
-var i__5727__auto___39113 = (0);
+var len__5726__auto___38768 = arguments.length;
+var i__5727__auto___38769 = (0);
 while(true){
-if((i__5727__auto___39113 < len__5726__auto___39112)){
-args__5732__auto__.push((arguments[i__5727__auto___39113]));
+if((i__5727__auto___38769 < len__5726__auto___38768)){
+args__5732__auto__.push((arguments[i__5727__auto___38769]));
 
-var G__39114 = (i__5727__auto___39113 + (1));
-i__5727__auto___39113 = G__39114;
+var G__38770 = (i__5727__auto___38769 + (1));
+i__5727__auto___38769 = G__38770;
 continue;
 } else {
 }
@@ -1060,19 +1060,19 @@ return cljs.spec.gen.alpha.any.cljs$core$IFn$_invoke$arity$variadic(argseq__5733
 });
 
 (cljs.spec.gen.alpha.any.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39111);
+return cljs.core.deref(g__13290__auto___38767);
 }));
 
 (cljs.spec.gen.alpha.any.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.any.cljs$lang$applyTo = (function (seq38709){
+(cljs.spec.gen.alpha.any.cljs$lang$applyTo = (function (seq38508){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38709));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38508));
 }));
 
 
-var g__13290__auto___39120 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38771 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.any_printable !== 'undefined')){
 return clojure.test.check.generators.any_printable;
 } else {
@@ -1084,14 +1084,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.any_printable = (function cljs$spec$gen$alpha$any_printable(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39122 = arguments.length;
-var i__5727__auto___39123 = (0);
+var len__5726__auto___38772 = arguments.length;
+var i__5727__auto___38773 = (0);
 while(true){
-if((i__5727__auto___39123 < len__5726__auto___39122)){
-args__5732__auto__.push((arguments[i__5727__auto___39123]));
+if((i__5727__auto___38773 < len__5726__auto___38772)){
+args__5732__auto__.push((arguments[i__5727__auto___38773]));
 
-var G__39125 = (i__5727__auto___39123 + (1));
-i__5727__auto___39123 = G__39125;
+var G__38774 = (i__5727__auto___38773 + (1));
+i__5727__auto___38773 = G__38774;
 continue;
 } else {
 }
@@ -1103,19 +1103,19 @@ return cljs.spec.gen.alpha.any_printable.cljs$core$IFn$_invoke$arity$variadic(ar
 });
 
 (cljs.spec.gen.alpha.any_printable.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39120);
+return cljs.core.deref(g__13290__auto___38771);
 }));
 
 (cljs.spec.gen.alpha.any_printable.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.any_printable.cljs$lang$applyTo = (function (seq38731){
+(cljs.spec.gen.alpha.any_printable.cljs$lang$applyTo = (function (seq38509){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38731));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38509));
 }));
 
 
-var g__13290__auto___39126 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38775 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.boolean$ !== 'undefined')){
 return clojure.test.check.generators.boolean$;
 } else {
@@ -1127,14 +1127,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.boolean$ = (function cljs$spec$gen$alpha$boolean(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39128 = arguments.length;
-var i__5727__auto___39129 = (0);
+var len__5726__auto___38776 = arguments.length;
+var i__5727__auto___38777 = (0);
 while(true){
-if((i__5727__auto___39129 < len__5726__auto___39128)){
-args__5732__auto__.push((arguments[i__5727__auto___39129]));
+if((i__5727__auto___38777 < len__5726__auto___38776)){
+args__5732__auto__.push((arguments[i__5727__auto___38777]));
 
-var G__39130 = (i__5727__auto___39129 + (1));
-i__5727__auto___39129 = G__39130;
+var G__38778 = (i__5727__auto___38777 + (1));
+i__5727__auto___38777 = G__38778;
 continue;
 } else {
 }
@@ -1146,19 +1146,19 @@ return cljs.spec.gen.alpha.boolean$.cljs$core$IFn$_invoke$arity$variadic(argseq_
 });
 
 (cljs.spec.gen.alpha.boolean$.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39126);
+return cljs.core.deref(g__13290__auto___38775);
 }));
 
 (cljs.spec.gen.alpha.boolean$.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.boolean$.cljs$lang$applyTo = (function (seq38738){
+(cljs.spec.gen.alpha.boolean$.cljs$lang$applyTo = (function (seq38517){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38738));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38517));
 }));
 
 
-var g__13290__auto___39131 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38779 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.char$ !== 'undefined')){
 return clojure.test.check.generators.char$;
 } else {
@@ -1170,14 +1170,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.char$ = (function cljs$spec$gen$alpha$char(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39135 = arguments.length;
-var i__5727__auto___39136 = (0);
+var len__5726__auto___38780 = arguments.length;
+var i__5727__auto___38781 = (0);
 while(true){
-if((i__5727__auto___39136 < len__5726__auto___39135)){
-args__5732__auto__.push((arguments[i__5727__auto___39136]));
+if((i__5727__auto___38781 < len__5726__auto___38780)){
+args__5732__auto__.push((arguments[i__5727__auto___38781]));
 
-var G__39139 = (i__5727__auto___39136 + (1));
-i__5727__auto___39136 = G__39139;
+var G__38782 = (i__5727__auto___38781 + (1));
+i__5727__auto___38781 = G__38782;
 continue;
 } else {
 }
@@ -1189,19 +1189,19 @@ return cljs.spec.gen.alpha.char$.cljs$core$IFn$_invoke$arity$variadic(argseq__57
 });
 
 (cljs.spec.gen.alpha.char$.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39131);
+return cljs.core.deref(g__13290__auto___38779);
 }));
 
 (cljs.spec.gen.alpha.char$.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.char$.cljs$lang$applyTo = (function (seq38741){
+(cljs.spec.gen.alpha.char$.cljs$lang$applyTo = (function (seq38522){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38741));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38522));
 }));
 
 
-var g__13290__auto___39143 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38783 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.char_alpha !== 'undefined')){
 return clojure.test.check.generators.char_alpha;
 } else {
@@ -1213,14 +1213,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.char_alpha = (function cljs$spec$gen$alpha$char_alpha(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39145 = arguments.length;
-var i__5727__auto___39146 = (0);
+var len__5726__auto___38784 = arguments.length;
+var i__5727__auto___38785 = (0);
 while(true){
-if((i__5727__auto___39146 < len__5726__auto___39145)){
-args__5732__auto__.push((arguments[i__5727__auto___39146]));
+if((i__5727__auto___38785 < len__5726__auto___38784)){
+args__5732__auto__.push((arguments[i__5727__auto___38785]));
 
-var G__39147 = (i__5727__auto___39146 + (1));
-i__5727__auto___39146 = G__39147;
+var G__38786 = (i__5727__auto___38785 + (1));
+i__5727__auto___38785 = G__38786;
 continue;
 } else {
 }
@@ -1232,19 +1232,19 @@ return cljs.spec.gen.alpha.char_alpha.cljs$core$IFn$_invoke$arity$variadic(argse
 });
 
 (cljs.spec.gen.alpha.char_alpha.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39143);
+return cljs.core.deref(g__13290__auto___38783);
 }));
 
 (cljs.spec.gen.alpha.char_alpha.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.char_alpha.cljs$lang$applyTo = (function (seq38746){
+(cljs.spec.gen.alpha.char_alpha.cljs$lang$applyTo = (function (seq38534){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38746));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38534));
 }));
 
 
-var g__13290__auto___39148 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38787 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.char_alphanumeric !== 'undefined')){
 return clojure.test.check.generators.char_alphanumeric;
 } else {
@@ -1256,14 +1256,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.char_alphanumeric = (function cljs$spec$gen$alpha$char_alphanumeric(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39149 = arguments.length;
-var i__5727__auto___39150 = (0);
+var len__5726__auto___38789 = arguments.length;
+var i__5727__auto___38790 = (0);
 while(true){
-if((i__5727__auto___39150 < len__5726__auto___39149)){
-args__5732__auto__.push((arguments[i__5727__auto___39150]));
+if((i__5727__auto___38790 < len__5726__auto___38789)){
+args__5732__auto__.push((arguments[i__5727__auto___38790]));
 
-var G__39152 = (i__5727__auto___39150 + (1));
-i__5727__auto___39150 = G__39152;
+var G__38791 = (i__5727__auto___38790 + (1));
+i__5727__auto___38790 = G__38791;
 continue;
 } else {
 }
@@ -1275,19 +1275,19 @@ return cljs.spec.gen.alpha.char_alphanumeric.cljs$core$IFn$_invoke$arity$variadi
 });
 
 (cljs.spec.gen.alpha.char_alphanumeric.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39148);
+return cljs.core.deref(g__13290__auto___38787);
 }));
 
 (cljs.spec.gen.alpha.char_alphanumeric.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.char_alphanumeric.cljs$lang$applyTo = (function (seq38748){
+(cljs.spec.gen.alpha.char_alphanumeric.cljs$lang$applyTo = (function (seq38538){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38748));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38538));
 }));
 
 
-var g__13290__auto___39156 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38792 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.char_ascii !== 'undefined')){
 return clojure.test.check.generators.char_ascii;
 } else {
@@ -1299,14 +1299,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.char_ascii = (function cljs$spec$gen$alpha$char_ascii(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39160 = arguments.length;
-var i__5727__auto___39161 = (0);
+var len__5726__auto___38794 = arguments.length;
+var i__5727__auto___38795 = (0);
 while(true){
-if((i__5727__auto___39161 < len__5726__auto___39160)){
-args__5732__auto__.push((arguments[i__5727__auto___39161]));
+if((i__5727__auto___38795 < len__5726__auto___38794)){
+args__5732__auto__.push((arguments[i__5727__auto___38795]));
 
-var G__39162 = (i__5727__auto___39161 + (1));
-i__5727__auto___39161 = G__39162;
+var G__38796 = (i__5727__auto___38795 + (1));
+i__5727__auto___38795 = G__38796;
 continue;
 } else {
 }
@@ -1318,19 +1318,19 @@ return cljs.spec.gen.alpha.char_ascii.cljs$core$IFn$_invoke$arity$variadic(argse
 });
 
 (cljs.spec.gen.alpha.char_ascii.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39156);
+return cljs.core.deref(g__13290__auto___38792);
 }));
 
 (cljs.spec.gen.alpha.char_ascii.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.char_ascii.cljs$lang$applyTo = (function (seq38756){
+(cljs.spec.gen.alpha.char_ascii.cljs$lang$applyTo = (function (seq38543){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38756));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38543));
 }));
 
 
-var g__13290__auto___39163 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38797 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.double$ !== 'undefined')){
 return clojure.test.check.generators.double$;
 } else {
@@ -1342,14 +1342,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.double$ = (function cljs$spec$gen$alpha$double(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39165 = arguments.length;
-var i__5727__auto___39166 = (0);
+var len__5726__auto___38798 = arguments.length;
+var i__5727__auto___38799 = (0);
 while(true){
-if((i__5727__auto___39166 < len__5726__auto___39165)){
-args__5732__auto__.push((arguments[i__5727__auto___39166]));
+if((i__5727__auto___38799 < len__5726__auto___38798)){
+args__5732__auto__.push((arguments[i__5727__auto___38799]));
 
-var G__39167 = (i__5727__auto___39166 + (1));
-i__5727__auto___39166 = G__39167;
+var G__38800 = (i__5727__auto___38799 + (1));
+i__5727__auto___38799 = G__38800;
 continue;
 } else {
 }
@@ -1361,19 +1361,19 @@ return cljs.spec.gen.alpha.double$.cljs$core$IFn$_invoke$arity$variadic(argseq__
 });
 
 (cljs.spec.gen.alpha.double$.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39163);
+return cljs.core.deref(g__13290__auto___38797);
 }));
 
 (cljs.spec.gen.alpha.double$.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.double$.cljs$lang$applyTo = (function (seq38757){
+(cljs.spec.gen.alpha.double$.cljs$lang$applyTo = (function (seq38556){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38757));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38556));
 }));
 
 
-var g__13290__auto___39168 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38801 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.int$ !== 'undefined')){
 return clojure.test.check.generators.int$;
 } else {
@@ -1385,14 +1385,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.int$ = (function cljs$spec$gen$alpha$int(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39170 = arguments.length;
-var i__5727__auto___39172 = (0);
+var len__5726__auto___38802 = arguments.length;
+var i__5727__auto___38803 = (0);
 while(true){
-if((i__5727__auto___39172 < len__5726__auto___39170)){
-args__5732__auto__.push((arguments[i__5727__auto___39172]));
+if((i__5727__auto___38803 < len__5726__auto___38802)){
+args__5732__auto__.push((arguments[i__5727__auto___38803]));
 
-var G__39174 = (i__5727__auto___39172 + (1));
-i__5727__auto___39172 = G__39174;
+var G__38804 = (i__5727__auto___38803 + (1));
+i__5727__auto___38803 = G__38804;
 continue;
 } else {
 }
@@ -1404,19 +1404,19 @@ return cljs.spec.gen.alpha.int$.cljs$core$IFn$_invoke$arity$variadic(argseq__573
 });
 
 (cljs.spec.gen.alpha.int$.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39168);
+return cljs.core.deref(g__13290__auto___38801);
 }));
 
 (cljs.spec.gen.alpha.int$.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.int$.cljs$lang$applyTo = (function (seq38762){
+(cljs.spec.gen.alpha.int$.cljs$lang$applyTo = (function (seq38572){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38762));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38572));
 }));
 
 
-var g__13290__auto___39177 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38805 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.keyword !== 'undefined')){
 return clojure.test.check.generators.keyword;
 } else {
@@ -1428,14 +1428,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.keyword = (function cljs$spec$gen$alpha$keyword(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39178 = arguments.length;
-var i__5727__auto___39179 = (0);
+var len__5726__auto___38806 = arguments.length;
+var i__5727__auto___38807 = (0);
 while(true){
-if((i__5727__auto___39179 < len__5726__auto___39178)){
-args__5732__auto__.push((arguments[i__5727__auto___39179]));
+if((i__5727__auto___38807 < len__5726__auto___38806)){
+args__5732__auto__.push((arguments[i__5727__auto___38807]));
 
-var G__39181 = (i__5727__auto___39179 + (1));
-i__5727__auto___39179 = G__39181;
+var G__38808 = (i__5727__auto___38807 + (1));
+i__5727__auto___38807 = G__38808;
 continue;
 } else {
 }
@@ -1447,19 +1447,19 @@ return cljs.spec.gen.alpha.keyword.cljs$core$IFn$_invoke$arity$variadic(argseq__
 });
 
 (cljs.spec.gen.alpha.keyword.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39177);
+return cljs.core.deref(g__13290__auto___38805);
 }));
 
 (cljs.spec.gen.alpha.keyword.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.keyword.cljs$lang$applyTo = (function (seq38764){
+(cljs.spec.gen.alpha.keyword.cljs$lang$applyTo = (function (seq38573){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38764));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38573));
 }));
 
 
-var g__13290__auto___39183 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38809 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.keyword_ns !== 'undefined')){
 return clojure.test.check.generators.keyword_ns;
 } else {
@@ -1471,14 +1471,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.keyword_ns = (function cljs$spec$gen$alpha$keyword_ns(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39184 = arguments.length;
-var i__5727__auto___39185 = (0);
+var len__5726__auto___38810 = arguments.length;
+var i__5727__auto___38811 = (0);
 while(true){
-if((i__5727__auto___39185 < len__5726__auto___39184)){
-args__5732__auto__.push((arguments[i__5727__auto___39185]));
+if((i__5727__auto___38811 < len__5726__auto___38810)){
+args__5732__auto__.push((arguments[i__5727__auto___38811]));
 
-var G__39186 = (i__5727__auto___39185 + (1));
-i__5727__auto___39185 = G__39186;
+var G__38812 = (i__5727__auto___38811 + (1));
+i__5727__auto___38811 = G__38812;
 continue;
 } else {
 }
@@ -1490,19 +1490,19 @@ return cljs.spec.gen.alpha.keyword_ns.cljs$core$IFn$_invoke$arity$variadic(argse
 });
 
 (cljs.spec.gen.alpha.keyword_ns.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39183);
+return cljs.core.deref(g__13290__auto___38809);
 }));
 
 (cljs.spec.gen.alpha.keyword_ns.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.keyword_ns.cljs$lang$applyTo = (function (seq38767){
+(cljs.spec.gen.alpha.keyword_ns.cljs$lang$applyTo = (function (seq38576){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38767));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38576));
 }));
 
 
-var g__13290__auto___39189 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38813 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.large_integer !== 'undefined')){
 return clojure.test.check.generators.large_integer;
 } else {
@@ -1514,14 +1514,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.large_integer = (function cljs$spec$gen$alpha$large_integer(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39195 = arguments.length;
-var i__5727__auto___39196 = (0);
+var len__5726__auto___38814 = arguments.length;
+var i__5727__auto___38815 = (0);
 while(true){
-if((i__5727__auto___39196 < len__5726__auto___39195)){
-args__5732__auto__.push((arguments[i__5727__auto___39196]));
+if((i__5727__auto___38815 < len__5726__auto___38814)){
+args__5732__auto__.push((arguments[i__5727__auto___38815]));
 
-var G__39198 = (i__5727__auto___39196 + (1));
-i__5727__auto___39196 = G__39198;
+var G__38816 = (i__5727__auto___38815 + (1));
+i__5727__auto___38815 = G__38816;
 continue;
 } else {
 }
@@ -1533,19 +1533,19 @@ return cljs.spec.gen.alpha.large_integer.cljs$core$IFn$_invoke$arity$variadic(ar
 });
 
 (cljs.spec.gen.alpha.large_integer.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39189);
+return cljs.core.deref(g__13290__auto___38813);
 }));
 
 (cljs.spec.gen.alpha.large_integer.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.large_integer.cljs$lang$applyTo = (function (seq38772){
+(cljs.spec.gen.alpha.large_integer.cljs$lang$applyTo = (function (seq38580){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38772));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38580));
 }));
 
 
-var g__13290__auto___39199 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38817 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.ratio !== 'undefined')){
 return clojure.test.check.generators.ratio;
 } else {
@@ -1557,14 +1557,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.ratio = (function cljs$spec$gen$alpha$ratio(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39200 = arguments.length;
-var i__5727__auto___39201 = (0);
+var len__5726__auto___38818 = arguments.length;
+var i__5727__auto___38819 = (0);
 while(true){
-if((i__5727__auto___39201 < len__5726__auto___39200)){
-args__5732__auto__.push((arguments[i__5727__auto___39201]));
+if((i__5727__auto___38819 < len__5726__auto___38818)){
+args__5732__auto__.push((arguments[i__5727__auto___38819]));
 
-var G__39202 = (i__5727__auto___39201 + (1));
-i__5727__auto___39201 = G__39202;
+var G__38820 = (i__5727__auto___38819 + (1));
+i__5727__auto___38819 = G__38820;
 continue;
 } else {
 }
@@ -1576,19 +1576,19 @@ return cljs.spec.gen.alpha.ratio.cljs$core$IFn$_invoke$arity$variadic(argseq__57
 });
 
 (cljs.spec.gen.alpha.ratio.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39199);
+return cljs.core.deref(g__13290__auto___38817);
 }));
 
 (cljs.spec.gen.alpha.ratio.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.ratio.cljs$lang$applyTo = (function (seq38795){
+(cljs.spec.gen.alpha.ratio.cljs$lang$applyTo = (function (seq38582){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38795));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38582));
 }));
 
 
-var g__13290__auto___39204 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38822 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.simple_type !== 'undefined')){
 return clojure.test.check.generators.simple_type;
 } else {
@@ -1600,14 +1600,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.simple_type = (function cljs$spec$gen$alpha$simple_type(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39205 = arguments.length;
-var i__5727__auto___39206 = (0);
+var len__5726__auto___38825 = arguments.length;
+var i__5727__auto___38826 = (0);
 while(true){
-if((i__5727__auto___39206 < len__5726__auto___39205)){
-args__5732__auto__.push((arguments[i__5727__auto___39206]));
+if((i__5727__auto___38826 < len__5726__auto___38825)){
+args__5732__auto__.push((arguments[i__5727__auto___38826]));
 
-var G__39207 = (i__5727__auto___39206 + (1));
-i__5727__auto___39206 = G__39207;
+var G__38827 = (i__5727__auto___38826 + (1));
+i__5727__auto___38826 = G__38827;
 continue;
 } else {
 }
@@ -1619,19 +1619,19 @@ return cljs.spec.gen.alpha.simple_type.cljs$core$IFn$_invoke$arity$variadic(args
 });
 
 (cljs.spec.gen.alpha.simple_type.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39204);
+return cljs.core.deref(g__13290__auto___38822);
 }));
 
 (cljs.spec.gen.alpha.simple_type.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.simple_type.cljs$lang$applyTo = (function (seq38799){
+(cljs.spec.gen.alpha.simple_type.cljs$lang$applyTo = (function (seq38585){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38799));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38585));
 }));
 
 
-var g__13290__auto___39210 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38830 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.simple_type_printable !== 'undefined')){
 return clojure.test.check.generators.simple_type_printable;
 } else {
@@ -1643,14 +1643,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.simple_type_printable = (function cljs$spec$gen$alpha$simple_type_printable(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39211 = arguments.length;
-var i__5727__auto___39212 = (0);
+var len__5726__auto___38833 = arguments.length;
+var i__5727__auto___38835 = (0);
 while(true){
-if((i__5727__auto___39212 < len__5726__auto___39211)){
-args__5732__auto__.push((arguments[i__5727__auto___39212]));
+if((i__5727__auto___38835 < len__5726__auto___38833)){
+args__5732__auto__.push((arguments[i__5727__auto___38835]));
 
-var G__39213 = (i__5727__auto___39212 + (1));
-i__5727__auto___39212 = G__39213;
+var G__38836 = (i__5727__auto___38835 + (1));
+i__5727__auto___38835 = G__38836;
 continue;
 } else {
 }
@@ -1662,19 +1662,19 @@ return cljs.spec.gen.alpha.simple_type_printable.cljs$core$IFn$_invoke$arity$var
 });
 
 (cljs.spec.gen.alpha.simple_type_printable.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39210);
+return cljs.core.deref(g__13290__auto___38830);
 }));
 
 (cljs.spec.gen.alpha.simple_type_printable.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.simple_type_printable.cljs$lang$applyTo = (function (seq38801){
+(cljs.spec.gen.alpha.simple_type_printable.cljs$lang$applyTo = (function (seq38588){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38801));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38588));
 }));
 
 
-var g__13290__auto___39214 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38838 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.string !== 'undefined')){
 return clojure.test.check.generators.string;
 } else {
@@ -1686,14 +1686,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.string = (function cljs$spec$gen$alpha$string(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39215 = arguments.length;
-var i__5727__auto___39216 = (0);
+var len__5726__auto___38857 = arguments.length;
+var i__5727__auto___38858 = (0);
 while(true){
-if((i__5727__auto___39216 < len__5726__auto___39215)){
-args__5732__auto__.push((arguments[i__5727__auto___39216]));
+if((i__5727__auto___38858 < len__5726__auto___38857)){
+args__5732__auto__.push((arguments[i__5727__auto___38858]));
 
-var G__39217 = (i__5727__auto___39216 + (1));
-i__5727__auto___39216 = G__39217;
+var G__38860 = (i__5727__auto___38858 + (1));
+i__5727__auto___38858 = G__38860;
 continue;
 } else {
 }
@@ -1705,19 +1705,19 @@ return cljs.spec.gen.alpha.string.cljs$core$IFn$_invoke$arity$variadic(argseq__5
 });
 
 (cljs.spec.gen.alpha.string.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39214);
+return cljs.core.deref(g__13290__auto___38838);
 }));
 
 (cljs.spec.gen.alpha.string.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.string.cljs$lang$applyTo = (function (seq38805){
+(cljs.spec.gen.alpha.string.cljs$lang$applyTo = (function (seq38618){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38805));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38618));
 }));
 
 
-var g__13290__auto___39218 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38866 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.string_ascii !== 'undefined')){
 return clojure.test.check.generators.string_ascii;
 } else {
@@ -1729,14 +1729,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.string_ascii = (function cljs$spec$gen$alpha$string_ascii(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39219 = arguments.length;
-var i__5727__auto___39220 = (0);
+var len__5726__auto___38870 = arguments.length;
+var i__5727__auto___38871 = (0);
 while(true){
-if((i__5727__auto___39220 < len__5726__auto___39219)){
-args__5732__auto__.push((arguments[i__5727__auto___39220]));
+if((i__5727__auto___38871 < len__5726__auto___38870)){
+args__5732__auto__.push((arguments[i__5727__auto___38871]));
 
-var G__39221 = (i__5727__auto___39220 + (1));
-i__5727__auto___39220 = G__39221;
+var G__38872 = (i__5727__auto___38871 + (1));
+i__5727__auto___38871 = G__38872;
 continue;
 } else {
 }
@@ -1748,19 +1748,19 @@ return cljs.spec.gen.alpha.string_ascii.cljs$core$IFn$_invoke$arity$variadic(arg
 });
 
 (cljs.spec.gen.alpha.string_ascii.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39218);
+return cljs.core.deref(g__13290__auto___38866);
 }));
 
 (cljs.spec.gen.alpha.string_ascii.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.string_ascii.cljs$lang$applyTo = (function (seq38809){
+(cljs.spec.gen.alpha.string_ascii.cljs$lang$applyTo = (function (seq38637){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38809));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38637));
 }));
 
 
-var g__13290__auto___39222 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38878 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.string_alphanumeric !== 'undefined')){
 return clojure.test.check.generators.string_alphanumeric;
 } else {
@@ -1772,14 +1772,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.string_alphanumeric = (function cljs$spec$gen$alpha$string_alphanumeric(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39223 = arguments.length;
-var i__5727__auto___39224 = (0);
+var len__5726__auto___38882 = arguments.length;
+var i__5727__auto___38883 = (0);
 while(true){
-if((i__5727__auto___39224 < len__5726__auto___39223)){
-args__5732__auto__.push((arguments[i__5727__auto___39224]));
+if((i__5727__auto___38883 < len__5726__auto___38882)){
+args__5732__auto__.push((arguments[i__5727__auto___38883]));
 
-var G__39225 = (i__5727__auto___39224 + (1));
-i__5727__auto___39224 = G__39225;
+var G__38886 = (i__5727__auto___38883 + (1));
+i__5727__auto___38883 = G__38886;
 continue;
 } else {
 }
@@ -1791,19 +1791,19 @@ return cljs.spec.gen.alpha.string_alphanumeric.cljs$core$IFn$_invoke$arity$varia
 });
 
 (cljs.spec.gen.alpha.string_alphanumeric.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39222);
+return cljs.core.deref(g__13290__auto___38878);
 }));
 
 (cljs.spec.gen.alpha.string_alphanumeric.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.string_alphanumeric.cljs$lang$applyTo = (function (seq38813){
+(cljs.spec.gen.alpha.string_alphanumeric.cljs$lang$applyTo = (function (seq38641){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38813));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38641));
 }));
 
 
-var g__13290__auto___39226 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38888 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.symbol !== 'undefined')){
 return clojure.test.check.generators.symbol;
 } else {
@@ -1815,14 +1815,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.symbol = (function cljs$spec$gen$alpha$symbol(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39227 = arguments.length;
-var i__5727__auto___39228 = (0);
+var len__5726__auto___38890 = arguments.length;
+var i__5727__auto___38891 = (0);
 while(true){
-if((i__5727__auto___39228 < len__5726__auto___39227)){
-args__5732__auto__.push((arguments[i__5727__auto___39228]));
+if((i__5727__auto___38891 < len__5726__auto___38890)){
+args__5732__auto__.push((arguments[i__5727__auto___38891]));
 
-var G__39229 = (i__5727__auto___39228 + (1));
-i__5727__auto___39228 = G__39229;
+var G__38892 = (i__5727__auto___38891 + (1));
+i__5727__auto___38891 = G__38892;
 continue;
 } else {
 }
@@ -1834,19 +1834,19 @@ return cljs.spec.gen.alpha.symbol.cljs$core$IFn$_invoke$arity$variadic(argseq__5
 });
 
 (cljs.spec.gen.alpha.symbol.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39226);
+return cljs.core.deref(g__13290__auto___38888);
 }));
 
 (cljs.spec.gen.alpha.symbol.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.symbol.cljs$lang$applyTo = (function (seq38816){
+(cljs.spec.gen.alpha.symbol.cljs$lang$applyTo = (function (seq38645){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38816));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38645));
 }));
 
 
-var g__13290__auto___39230 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38893 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.symbol_ns !== 'undefined')){
 return clojure.test.check.generators.symbol_ns;
 } else {
@@ -1858,14 +1858,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.symbol_ns = (function cljs$spec$gen$alpha$symbol_ns(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39233 = arguments.length;
-var i__5727__auto___39234 = (0);
+var len__5726__auto___38901 = arguments.length;
+var i__5727__auto___38904 = (0);
 while(true){
-if((i__5727__auto___39234 < len__5726__auto___39233)){
-args__5732__auto__.push((arguments[i__5727__auto___39234]));
+if((i__5727__auto___38904 < len__5726__auto___38901)){
+args__5732__auto__.push((arguments[i__5727__auto___38904]));
 
-var G__39235 = (i__5727__auto___39234 + (1));
-i__5727__auto___39234 = G__39235;
+var G__38918 = (i__5727__auto___38904 + (1));
+i__5727__auto___38904 = G__38918;
 continue;
 } else {
 }
@@ -1877,19 +1877,19 @@ return cljs.spec.gen.alpha.symbol_ns.cljs$core$IFn$_invoke$arity$variadic(argseq
 });
 
 (cljs.spec.gen.alpha.symbol_ns.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39230);
+return cljs.core.deref(g__13290__auto___38893);
 }));
 
 (cljs.spec.gen.alpha.symbol_ns.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.symbol_ns.cljs$lang$applyTo = (function (seq38820){
+(cljs.spec.gen.alpha.symbol_ns.cljs$lang$applyTo = (function (seq38651){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38820));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38651));
 }));
 
 
-var g__13290__auto___39236 = (new cljs.spec.gen.alpha.LazyVar((function (){
+var g__13290__auto___38924 = (new cljs.spec.gen.alpha.LazyVar((function (){
 if((typeof clojure !== 'undefined') && (typeof clojure.test !== 'undefined') && (typeof clojure.test.check !== 'undefined') && (typeof clojure.test.check.generators !== 'undefined') && (typeof clojure.test.check.generators.uuid !== 'undefined')){
 return clojure.test.check.generators.uuid;
 } else {
@@ -1901,14 +1901,14 @@ throw (new Error(["Var ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(new cljs.co
  */
 cljs.spec.gen.alpha.uuid = (function cljs$spec$gen$alpha$uuid(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39237 = arguments.length;
-var i__5727__auto___39238 = (0);
+var len__5726__auto___38930 = arguments.length;
+var i__5727__auto___38932 = (0);
 while(true){
-if((i__5727__auto___39238 < len__5726__auto___39237)){
-args__5732__auto__.push((arguments[i__5727__auto___39238]));
+if((i__5727__auto___38932 < len__5726__auto___38930)){
+args__5732__auto__.push((arguments[i__5727__auto___38932]));
 
-var G__39239 = (i__5727__auto___39238 + (1));
-i__5727__auto___39238 = G__39239;
+var G__38934 = (i__5727__auto___38932 + (1));
+i__5727__auto___38932 = G__38934;
 continue;
 } else {
 }
@@ -1920,15 +1920,15 @@ return cljs.spec.gen.alpha.uuid.cljs$core$IFn$_invoke$arity$variadic(argseq__573
 });
 
 (cljs.spec.gen.alpha.uuid.cljs$core$IFn$_invoke$arity$variadic = (function (args){
-return cljs.core.deref(g__13290__auto___39236);
+return cljs.core.deref(g__13290__auto___38924);
 }));
 
 (cljs.spec.gen.alpha.uuid.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.uuid.cljs$lang$applyTo = (function (seq38824){
+(cljs.spec.gen.alpha.uuid.cljs$lang$applyTo = (function (seq38655){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38824));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38655));
 }));
 
 /**
@@ -1937,14 +1937,14 @@ return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq
  */
 cljs.spec.gen.alpha.cat = (function cljs$spec$gen$alpha$cat(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___39240 = arguments.length;
-var i__5727__auto___39241 = (0);
+var len__5726__auto___38939 = arguments.length;
+var i__5727__auto___38940 = (0);
 while(true){
-if((i__5727__auto___39241 < len__5726__auto___39240)){
-args__5732__auto__.push((arguments[i__5727__auto___39241]));
+if((i__5727__auto___38940 < len__5726__auto___38939)){
+args__5732__auto__.push((arguments[i__5727__auto___38940]));
 
-var G__39242 = (i__5727__auto___39241 + (1));
-i__5727__auto___39241 = G__39242;
+var G__38942 = (i__5727__auto___38940 + (1));
+i__5727__auto___38940 = G__38942;
 continue;
 } else {
 }
@@ -1956,17 +1956,17 @@ return cljs.spec.gen.alpha.cat.cljs$core$IFn$_invoke$arity$variadic(argseq__5733
 });
 
 (cljs.spec.gen.alpha.cat.cljs$core$IFn$_invoke$arity$variadic = (function (gens){
-return cljs.spec.gen.alpha.fmap.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([(function (p1__38827_SHARP_){
-return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.concat,p1__38827_SHARP_);
+return cljs.spec.gen.alpha.fmap.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([(function (p1__38659_SHARP_){
+return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.concat,p1__38659_SHARP_);
 }),cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.spec.gen.alpha.tuple,gens)], 0));
 }));
 
 (cljs.spec.gen.alpha.cat.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(cljs.spec.gen.alpha.cat.cljs$lang$applyTo = (function (seq38828){
+(cljs.spec.gen.alpha.cat.cljs$lang$applyTo = (function (seq38660){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38828));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq38660));
 }));
 
 cljs.spec.gen.alpha.qualified_QMARK_ = (function cljs$spec$gen$alpha$qualified_QMARK_(ident){
@@ -1974,10 +1974,10 @@ return (!((cljs.core.namespace(ident) == null)));
 });
 cljs.spec.gen.alpha.gen_builtins = (new cljs.core.Delay((function (){
 var simple = cljs.spec.gen.alpha.simple_type_printable();
-return cljs.core.PersistentHashMap.fromArrays([cljs.core.qualified_keyword_QMARK_,cljs.core.seq_QMARK_,cljs.core.vector_QMARK_,cljs.core.any_QMARK_,cljs.core.boolean_QMARK_,cljs.core.char_QMARK_,cljs.core.some_QMARK_,cljs.core.inst_QMARK_,cljs.core.simple_symbol_QMARK_,cljs.core.sequential_QMARK_,cljs.core.float_QMARK_,cljs.core.set_QMARK_,cljs.core.map_QMARK_,cljs.core.empty_QMARK_,cljs.core.string_QMARK_,cljs.core.uri_QMARK_,cljs.core.double_QMARK_,cljs.core.int_QMARK_,cljs.core.associative_QMARK_,cljs.core.keyword_QMARK_,cljs.core.indexed_QMARK_,cljs.core.zero_QMARK_,cljs.core.simple_keyword_QMARK_,cljs.core.neg_int_QMARK_,cljs.core.nil_QMARK_,cljs.core.ident_QMARK_,cljs.core.qualified_ident_QMARK_,cljs.core.true_QMARK_,cljs.core.integer_QMARK_,cljs.core.nat_int_QMARK_,cljs.core.pos_int_QMARK_,cljs.core.uuid_QMARK_,cljs.core.false_QMARK_,cljs.core.list_QMARK_,cljs.core.simple_ident_QMARK_,cljs.core.number_QMARK_,cljs.core.qualified_symbol_QMARK_,cljs.core.seqable_QMARK_,cljs.core.symbol_QMARK_,cljs.core.coll_QMARK_],[cljs.spec.gen.alpha.such_that.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.spec.gen.alpha.qualified_QMARK_,cljs.spec.gen.alpha.keyword_ns()], 0)),cljs.spec.gen.alpha.list.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.vector.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.return$.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([null], 0)),cljs.spec.gen.alpha.any_printable()], null)], 0)),cljs.spec.gen.alpha.boolean$(),cljs.spec.gen.alpha.char$(),cljs.spec.gen.alpha.such_that.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.some_QMARK_,cljs.spec.gen.alpha.any_printable()], 0)),cljs.spec.gen.alpha.fmap.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([(function (p1__38830_SHARP_){
-return (new Date(p1__38830_SHARP_));
-}),cljs.spec.gen.alpha.large_integer()], 0)),cljs.spec.gen.alpha.symbol(),cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.list.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.vector.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0))], null)], 0)),cljs.spec.gen.alpha.double$(),cljs.spec.gen.alpha.set.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.map.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple,simple], 0)),cljs.spec.gen.alpha.elements.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [null,cljs.core.List.EMPTY,cljs.core.PersistentVector.EMPTY,cljs.core.PersistentArrayMap.EMPTY,cljs.core.PersistentHashSet.EMPTY], null)], 0)),cljs.spec.gen.alpha.string_alphanumeric(),cljs.spec.gen.alpha.fmap.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([(function (p1__38829_SHARP_){
-return (new goog.Uri(["http://",cljs.core.str.cljs$core$IFn$_invoke$arity$1(p1__38829_SHARP_),".com"].join('')));
+return cljs.core.PersistentHashMap.fromArrays([cljs.core.qualified_keyword_QMARK_,cljs.core.seq_QMARK_,cljs.core.vector_QMARK_,cljs.core.any_QMARK_,cljs.core.boolean_QMARK_,cljs.core.char_QMARK_,cljs.core.some_QMARK_,cljs.core.inst_QMARK_,cljs.core.simple_symbol_QMARK_,cljs.core.sequential_QMARK_,cljs.core.float_QMARK_,cljs.core.set_QMARK_,cljs.core.map_QMARK_,cljs.core.empty_QMARK_,cljs.core.string_QMARK_,cljs.core.uri_QMARK_,cljs.core.double_QMARK_,cljs.core.int_QMARK_,cljs.core.associative_QMARK_,cljs.core.keyword_QMARK_,cljs.core.indexed_QMARK_,cljs.core.zero_QMARK_,cljs.core.simple_keyword_QMARK_,cljs.core.neg_int_QMARK_,cljs.core.nil_QMARK_,cljs.core.ident_QMARK_,cljs.core.qualified_ident_QMARK_,cljs.core.true_QMARK_,cljs.core.integer_QMARK_,cljs.core.nat_int_QMARK_,cljs.core.pos_int_QMARK_,cljs.core.uuid_QMARK_,cljs.core.false_QMARK_,cljs.core.list_QMARK_,cljs.core.simple_ident_QMARK_,cljs.core.number_QMARK_,cljs.core.qualified_symbol_QMARK_,cljs.core.seqable_QMARK_,cljs.core.symbol_QMARK_,cljs.core.coll_QMARK_],[cljs.spec.gen.alpha.such_that.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.spec.gen.alpha.qualified_QMARK_,cljs.spec.gen.alpha.keyword_ns()], 0)),cljs.spec.gen.alpha.list.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.vector.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.return$.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([null], 0)),cljs.spec.gen.alpha.any_printable()], null)], 0)),cljs.spec.gen.alpha.boolean$(),cljs.spec.gen.alpha.char$(),cljs.spec.gen.alpha.such_that.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.some_QMARK_,cljs.spec.gen.alpha.any_printable()], 0)),cljs.spec.gen.alpha.fmap.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([(function (p1__38664_SHARP_){
+return (new Date(p1__38664_SHARP_));
+}),cljs.spec.gen.alpha.large_integer()], 0)),cljs.spec.gen.alpha.symbol(),cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.list.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.vector.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0))], null)], 0)),cljs.spec.gen.alpha.double$(),cljs.spec.gen.alpha.set.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.map.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple,simple], 0)),cljs.spec.gen.alpha.elements.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [null,cljs.core.List.EMPTY,cljs.core.PersistentVector.EMPTY,cljs.core.PersistentArrayMap.EMPTY,cljs.core.PersistentHashSet.EMPTY], null)], 0)),cljs.spec.gen.alpha.string_alphanumeric(),cljs.spec.gen.alpha.fmap.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([(function (p1__38663_SHARP_){
+return (new goog.Uri(["http://",cljs.core.str.cljs$core$IFn$_invoke$arity$1(p1__38663_SHARP_),".com"].join('')));
 }),cljs.spec.gen.alpha.uuid()], 0)),cljs.spec.gen.alpha.double$(),cljs.spec.gen.alpha.large_integer(),cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.map.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple,simple], 0)),cljs.spec.gen.alpha.vector.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0))], null)], 0)),cljs.spec.gen.alpha.keyword_ns(),cljs.spec.gen.alpha.vector.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.return$.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([(0)], 0)),cljs.spec.gen.alpha.keyword(),cljs.spec.gen.alpha.large_integer_STAR_.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"max","max",61366548),(-1)], null)], 0)),cljs.spec.gen.alpha.return$.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([null], 0)),cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.keyword_ns(),cljs.spec.gen.alpha.symbol_ns()], null)], 0)),cljs.spec.gen.alpha.such_that.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.spec.gen.alpha.qualified_QMARK_,cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.keyword_ns(),cljs.spec.gen.alpha.symbol_ns()], null)], 0))], 0)),cljs.spec.gen.alpha.return$.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([true], 0)),cljs.spec.gen.alpha.large_integer(),cljs.spec.gen.alpha.large_integer_STAR_.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"min","min",444991522),(0)], null)], 0)),cljs.spec.gen.alpha.large_integer_STAR_.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"min","min",444991522),(1)], null)], 0)),cljs.spec.gen.alpha.uuid(),cljs.spec.gen.alpha.return$.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([false], 0)),cljs.spec.gen.alpha.list.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.keyword(),cljs.spec.gen.alpha.symbol()], null)], 0)),cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.large_integer(),cljs.spec.gen.alpha.double$()], null)], 0)),cljs.spec.gen.alpha.such_that.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.spec.gen.alpha.qualified_QMARK_,cljs.spec.gen.alpha.symbol_ns()], 0)),cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 6, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.return$.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([null], 0)),cljs.spec.gen.alpha.list.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.vector.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.map.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple,simple], 0)),cljs.spec.gen.alpha.set.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.string_alphanumeric()], null)], 0)),cljs.spec.gen.alpha.symbol_ns(),cljs.spec.gen.alpha.one_of.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.spec.gen.alpha.map.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple,simple], 0)),cljs.spec.gen.alpha.list.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.vector.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0)),cljs.spec.gen.alpha.set.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([simple], 0))], null)], 0))]);
 }),null));
 /**

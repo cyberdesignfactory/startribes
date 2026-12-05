@@ -1,9 +1,9 @@
 goog.provide('portfolio.ui.core');
-portfolio.ui.core.sidebar_QMARK_ = (function portfolio$ui$core$sidebar_QMARK_(p__46723){
-var map__46724 = p__46723;
-var map__46724__$1 = cljs.core.__destructure_map(map__46724);
-var state = map__46724__$1;
-var sidebar_status = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46724__$1,new cljs.core.Keyword(null,"sidebar-status","sidebar-status",922425311));
+portfolio.ui.core.sidebar_QMARK_ = (function portfolio$ui$core$sidebar_QMARK_(p__47375){
+var map__47376 = p__47375;
+var map__47376__$1 = cljs.core.__destructure_map(map__47376);
+var state = map__47376__$1;
+var sidebar_status = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__47376__$1,new cljs.core.Keyword(null,"sidebar-status","sidebar-status",922425311));
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(sidebar_status,new cljs.core.Keyword(null,"hidden","hidden",-312506092))){
 return false;
 } else {
@@ -17,14 +17,14 @@ return (!(portfolio.ui.screen.small_screen_QMARK_(state)));
 });
 portfolio.ui.core.prepare_scene_browser = (function portfolio$ui$core$prepare_scene_browser(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___46744 = arguments.length;
-var i__5727__auto___46745 = (0);
+var len__5726__auto___47461 = arguments.length;
+var i__5727__auto___47462 = (0);
 while(true){
-if((i__5727__auto___46745 < len__5726__auto___46744)){
-args__5732__auto__.push((arguments[i__5727__auto___46745]));
+if((i__5727__auto___47462 < len__5726__auto___47461)){
+args__5732__auto__.push((arguments[i__5727__auto___47462]));
 
-var G__46746 = (i__5727__auto___46745 + (1));
-i__5727__auto___46745 = G__46746;
+var G__47463 = (i__5727__auto___47462 + (1));
+i__5727__auto___47462 = G__47463;
 continue;
 } else {
 }
@@ -35,11 +35,11 @@ var argseq__5733__auto__ = ((((2) < args__5732__auto__.length))?(new cljs.core.I
 return portfolio.ui.core.prepare_scene_browser.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5733__auto__);
 });
 
-(portfolio.ui.core.prepare_scene_browser.cljs$core$IFn$_invoke$arity$variadic = (function (state,location,p__46729){
-var vec__46730 = p__46729;
-var map__46733 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46730,(0),null);
-var map__46733__$1 = cljs.core.__destructure_map(map__46733);
-var select_actions = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46733__$1,new cljs.core.Keyword(null,"select-actions","select-actions",-859150860));
+(portfolio.ui.core.prepare_scene_browser.cljs$core$IFn$_invoke$arity$variadic = (function (state,location,p__47409){
+var vec__47410 = p__47409;
+var map__47413 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47410,(0),null);
+var map__47413__$1 = cljs.core.__destructure_map(map__47413);
+var select_actions = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__47413__$1,new cljs.core.Keyword(null,"select-actions","select-actions",-859150860));
 return clojure.walk.postwalk((function (x){
 if(((cljs.core.vector_QMARK_(x)) && (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword("portfolio.ui.core","navigate-to","portfolio.ui.core/navigate-to",266108851),cljs.core.first(x))))){
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"go-to-location","go-to-location",-1047138405),portfolio.ui.routes.get_location(location,new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"id","id",-1388402092),cljs.core.second(x)], null))], null);
@@ -52,13 +52,13 @@ return x;
 (portfolio.ui.core.prepare_scene_browser.cljs$lang$maxFixedArity = (2));
 
 /** @this {Function} */
-(portfolio.ui.core.prepare_scene_browser.cljs$lang$applyTo = (function (seq46726){
-var G__46727 = cljs.core.first(seq46726);
-var seq46726__$1 = cljs.core.next(seq46726);
-var G__46728 = cljs.core.first(seq46726__$1);
-var seq46726__$2 = cljs.core.next(seq46726__$1);
+(portfolio.ui.core.prepare_scene_browser.cljs$lang$applyTo = (function (seq47406){
+var G__47407 = cljs.core.first(seq47406);
+var seq47406__$1 = cljs.core.next(seq47406);
+var G__47408 = cljs.core.first(seq47406__$1);
+var seq47406__$2 = cljs.core.next(seq47406__$1);
 var self__5711__auto__ = this;
-return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__46727,G__46728,seq46726__$2);
+return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__47407,G__47408,seq47406__$2);
 }));
 
 portfolio.ui.core.prepare_sidebar = (function portfolio$ui$core$prepare_sidebar(state,location){
@@ -99,11 +99,11 @@ portfolio.ui.core.get_current_view = (function portfolio$ui$core$get_current_vie
 return cljs.core.first(new cljs.core.Keyword(null,"views","views",1450155487).cljs$core$IFn$_invoke$arity$1(state));
 });
 portfolio.ui.core.prepare_view_option = (function portfolio$ui$core$prepare_view_option(current_view,view){
-var G__46740 = view;
+var G__47438 = view;
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(current_view),new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(view))){
-return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__46740,new cljs.core.Keyword(null,"selected?","selected?",-742502788),true);
+return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__47438,new cljs.core.Keyword(null,"selected?","selected?",-742502788),true);
 } else {
-return G__46740;
+return G__47438;
 }
 });
 portfolio.ui.core.prepare_data = (function portfolio$ui$core$prepare_data(state,location){
@@ -111,14 +111,14 @@ var scenes_QMARK_ = cljs.core.seq(cljs.core.vals(new cljs.core.Keyword(null,"sce
 var state__$1 = cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(state,new cljs.core.Keyword(null,"current-selection","current-selection",-812715814),portfolio.ui.collection.get_selection(state,portfolio.ui.routes.get_id(location)));
 var current_view = portfolio.ui.core.get_current_view(state__$1,location);
 var document__$1 = portfolio.ui.document.get_document(portfolio.ui.routes.get_document_id(location));
-var G__46743 = new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"small?","small?",95242445),portfolio.ui.screen.small_screen_QMARK_(state__$1),new cljs.core.Keyword(null,"tab-bar","tab-bar",-787971209),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tabs","tabs",-779855354),cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__46741_SHARP_){
-return portfolio.ui.core.prepare_view_option(current_view,p1__46741_SHARP_);
+var G__47440 = new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"small?","small?",95242445),portfolio.ui.screen.small_screen_QMARK_(state__$1),new cljs.core.Keyword(null,"tab-bar","tab-bar",-787971209),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tabs","tabs",-779855354),cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__47439_SHARP_){
+return portfolio.ui.core.prepare_view_option(current_view,p1__47439_SHARP_);
 }),new cljs.core.Keyword(null,"views","views",1450155487).cljs$core$IFn$_invoke$arity$1(state__$1))], null),new cljs.core.Keyword(null,"view","view",1247994814),(cljs.core.truth_(document__$1)?portfolio.ui.document.prepare_view(state__$1,location,document__$1):((scenes_QMARK_)?portfolio.ui.view.prepare_data(current_view,state__$1,location):portfolio.ui.document.prepare_view(state__$1,location,portfolio.ui.document.get_document(new cljs.core.Keyword("document","up-and-running","document/up-and-running",854215557)))
 ))], null);
 if(scenes_QMARK_){
-return cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(G__46743,new cljs.core.Keyword(null,"header","header",119441134),portfolio.ui.core.prepare_header(state__$1,location),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"sidebar","sidebar",35784458),portfolio.ui.core.prepare_sidebar(state__$1,location)], 0));
+return cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(G__47440,new cljs.core.Keyword(null,"header","header",119441134),portfolio.ui.core.prepare_header(state__$1,location),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"sidebar","sidebar",35784458),portfolio.ui.core.prepare_sidebar(state__$1,location)], 0));
 } else {
-return G__46743;
+return G__47440;
 }
 });
 

@@ -2,32 +2,32 @@ goog.provide('portfolio.homeless');
 portfolio.homeless.debounce = (function portfolio$homeless$debounce(f,ms){
 var timer = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(null);
 return (function() { 
-var G__42181__delegate = function (args){
-var G__42172_42182 = cljs.core.deref(timer);
-if((G__42172_42182 == null)){
+var G__41901__delegate = function (args){
+var G__41885_41902 = cljs.core.deref(timer);
+if((G__41885_41902 == null)){
 } else {
-clearTimeout(G__42172_42182);
+clearTimeout(G__41885_41902);
 }
 
 return cljs.core.reset_BANG_(timer,setTimeout((function (){
 return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(f,args);
 }),ms));
 };
-var G__42181 = function (var_args){
+var G__41901 = function (var_args){
 var args = null;
 if (arguments.length > 0) {
-var G__42183__i = 0, G__42183__a = new Array(arguments.length -  0);
-while (G__42183__i < G__42183__a.length) {G__42183__a[G__42183__i] = arguments[G__42183__i + 0]; ++G__42183__i;}
-  args = new cljs.core.IndexedSeq(G__42183__a,0,null);
+var G__41903__i = 0, G__41903__a = new Array(arguments.length -  0);
+while (G__41903__i < G__41903__a.length) {G__41903__a[G__41903__i] = arguments[G__41903__i + 0]; ++G__41903__i;}
+  args = new cljs.core.IndexedSeq(G__41903__a,0,null);
 } 
-return G__42181__delegate.call(this,args);};
-G__42181.cljs$lang$maxFixedArity = 0;
-G__42181.cljs$lang$applyTo = (function (arglist__42184){
-var args = cljs.core.seq(arglist__42184);
-return G__42181__delegate(args);
+return G__41901__delegate.call(this,args);};
+G__41901.cljs$lang$maxFixedArity = 0;
+G__41901.cljs$lang$applyTo = (function (arglist__41905){
+var args = cljs.core.seq(arglist__41905);
+return G__41901__delegate(args);
 });
-G__42181.cljs$core$IFn$_invoke$arity$variadic = G__42181__delegate;
-return G__42181;
+G__41901.cljs$core$IFn$_invoke$arity$variadic = G__41901__delegate;
+return G__41901;
 })()
 ;
 });

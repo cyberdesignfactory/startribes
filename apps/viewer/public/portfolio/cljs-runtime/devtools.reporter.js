@@ -2,14 +2,14 @@ goog.provide('devtools.reporter');
 devtools.reporter.issues_url = "https://github.com/binaryage/cljs-devtools/issues";
 devtools.reporter.report_internal_error_BANG_ = (function devtools$reporter$report_internal_error_BANG_(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___34550 = arguments.length;
-var i__5727__auto___34551 = (0);
+var len__5726__auto___34398 = arguments.length;
+var i__5727__auto___34399 = (0);
 while(true){
-if((i__5727__auto___34551 < len__5726__auto___34550)){
-args__5732__auto__.push((arguments[i__5727__auto___34551]));
+if((i__5727__auto___34399 < len__5726__auto___34398)){
+args__5732__auto__.push((arguments[i__5727__auto___34399]));
 
-var G__34552 = (i__5727__auto___34551 + (1));
-i__5727__auto___34551 = G__34552;
+var G__34400 = (i__5727__auto___34399 + (1));
+i__5727__auto___34399 = G__34400;
 continue;
 } else {
 }
@@ -20,10 +20,10 @@ var argseq__5733__auto__ = ((((1) < args__5732__auto__.length))?(new cljs.core.I
 return devtools.reporter.report_internal_error_BANG_.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),argseq__5733__auto__);
 });
 
-(devtools.reporter.report_internal_error_BANG_.cljs$core$IFn$_invoke$arity$variadic = (function (e,p__34520){
-var vec__34521 = p__34520;
-var context = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__34521,(0),null);
-var footer = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__34521,(1),null);
+(devtools.reporter.report_internal_error_BANG_.cljs$core$IFn$_invoke$arity$variadic = (function (e,p__34365){
+var vec__34366 = p__34365;
+var context = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__34366,(0),null);
+var footer = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__34366,(1),null);
 var console__$1 = devtools.context.get_console.call(null, );
 try{var message = (((e instanceof Error))?(function (){var or__5002__auto__ = e.message;
 if(cljs.core.truth_(or__5002__auto__)){
@@ -59,18 +59,18 @@ group_collapsed.apply(console__$1,header);
 log.apply(console__$1,details);
 
 return group_end.call(console__$1);
-}catch (e34525){var e__$1 = e34525;
+}catch (e34372){var e__$1 = e34372;
 return console__$1.error("FATAL: report-internal-error! failed",e__$1);
 }}));
 
 (devtools.reporter.report_internal_error_BANG_.cljs$lang$maxFixedArity = (1));
 
 /** @this {Function} */
-(devtools.reporter.report_internal_error_BANG_.cljs$lang$applyTo = (function (seq34516){
-var G__34517 = cljs.core.first(seq34516);
-var seq34516__$1 = cljs.core.next(seq34516);
+(devtools.reporter.report_internal_error_BANG_.cljs$lang$applyTo = (function (seq34357){
+var G__34358 = cljs.core.first(seq34357);
+var seq34357__$1 = cljs.core.next(seq34357);
 var self__5711__auto__ = this;
-return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__34517,seq34516__$1);
+return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__34358,seq34357__$1);
 }));
 
 

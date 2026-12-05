@@ -10,14 +10,14 @@ portfolio.data.render_fns = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(cljs.co
  *   have been re-defined.
  */
 portfolio.data.get_deleted_scenes = (function portfolio$data$get_deleted_scenes(scenes){
-return cljs.core.mapcat.cljs$core$IFn$_invoke$arity$variadic((function (p__42198){
-var vec__42199 = p__42198;
-var _ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42199,(0),null);
-var scenes__$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42199,(1),null);
-return cljs.core.keep.cljs$core$IFn$_invoke$arity$2(cljs.core.second,cljs.core.drop_while.cljs$core$IFn$_invoke$arity$2((function (p__42204){
-var vec__42207 = p__42204;
-var a = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42207,(0),null);
-var b = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42207,(1),null);
+return cljs.core.mapcat.cljs$core$IFn$_invoke$arity$variadic((function (p__42019){
+var vec__42021 = p__42019;
+var _ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42021,(0),null);
+var scenes__$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42021,(1),null);
+return cljs.core.keep.cljs$core$IFn$_invoke$arity$2(cljs.core.second,cljs.core.drop_while.cljs$core$IFn$_invoke$arity$2((function (p__42030){
+var vec__42031 = p__42030;
+var a = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42031,(0),null);
+var b = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42031,(1),null);
 return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2((new cljs.core.Keyword(null,"idx","idx",1053688473).cljs$core$IFn$_invoke$arity$2(a,(0)) - new cljs.core.Keyword(null,"idx","idx",1053688473).cljs$core$IFn$_invoke$arity$2(b,(0))),(1));
 }),cljs.core.partition_all.cljs$core$IFn$_invoke$arity$3((2),(1),cljs.core.reverse(cljs.core.sort_by.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"idx","idx",1053688473),scenes__$1)))));
 }),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.group_by(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core.namespace,new cljs.core.Keyword(null,"id","id",-1388402092)),cljs.core.vals(scenes))], 0));
@@ -73,25 +73,25 @@ portfolio.data.register_scene_BANG_ = (function portfolio$data$register_scene_BA
 if(cljs.core.not(new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(scene))){
 throw cljs.core.ex_info.cljs$core$IFn$_invoke$arity$2("Cannot register scene without :id",new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"scene","scene",1523800415),scene], null));
 } else {
-var map__42235 = portfolio.data.get_scene_context(cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(portfolio.data.scenes),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(scene)], null)),scene);
-var map__42235__$1 = cljs.core.__destructure_map(map__42235);
-var idx = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42235__$1,new cljs.core.Keyword(null,"idx","idx",1053688473));
-var line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42235__$1,new cljs.core.Keyword(null,"line","line",212345235));
-cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(portfolio.data.scenes,cljs.core.assoc,new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(scene),(function (){var G__42236 = cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(cljs.core.dissoc.cljs$core$IFn$_invoke$arity$2(scene,new cljs.core.Keyword(null,"param","param",2013631823)),new cljs.core.Keyword(null,"line","line",212345235),line,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"idx","idx",1053688473),idx,new cljs.core.Keyword(null,"updated-at","updated-at",-1592622336),(new Date()).getTime()], 0));
-var G__42236__$1 = ((cljs.core.empty_QMARK_(new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(scene)))?cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42236,new cljs.core.Keyword(null,"title","title",636505583),portfolio.homeless.__GT_title(cljs.core.name(new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(scene)))):G__42236);
-var G__42236__$2 = (((new cljs.core.Keyword(null,"collection","collection",-683361892).cljs$core$IFn$_invoke$arity$1(scene) == null))?cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42236__$1,new cljs.core.Keyword(null,"collection","collection",-683361892),(function (){var G__42237 = scene;
-var G__42237__$1 = (((G__42237 == null))?null:new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(G__42237));
-var G__42237__$2 = (((G__42237__$1 == null))?null:cljs.core.namespace(G__42237__$1));
-if((G__42237__$2 == null)){
+var map__42097 = portfolio.data.get_scene_context(cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(portfolio.data.scenes),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(scene)], null)),scene);
+var map__42097__$1 = cljs.core.__destructure_map(map__42097);
+var idx = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42097__$1,new cljs.core.Keyword(null,"idx","idx",1053688473));
+var line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42097__$1,new cljs.core.Keyword(null,"line","line",212345235));
+cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(portfolio.data.scenes,cljs.core.assoc,new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(scene),(function (){var G__42110 = cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(cljs.core.dissoc.cljs$core$IFn$_invoke$arity$2(scene,new cljs.core.Keyword(null,"param","param",2013631823)),new cljs.core.Keyword(null,"line","line",212345235),line,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"idx","idx",1053688473),idx,new cljs.core.Keyword(null,"updated-at","updated-at",-1592622336),(new Date()).getTime()], 0));
+var G__42110__$1 = ((cljs.core.empty_QMARK_(new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(scene)))?cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42110,new cljs.core.Keyword(null,"title","title",636505583),portfolio.homeless.__GT_title(cljs.core.name(new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(scene)))):G__42110);
+var G__42110__$2 = (((new cljs.core.Keyword(null,"collection","collection",-683361892).cljs$core$IFn$_invoke$arity$1(scene) == null))?cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42110__$1,new cljs.core.Keyword(null,"collection","collection",-683361892),(function (){var G__42118 = scene;
+var G__42118__$1 = (((G__42118 == null))?null:new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(G__42118));
+var G__42118__$2 = (((G__42118__$1 == null))?null:cljs.core.namespace(G__42118__$1));
+if((G__42118__$2 == null)){
 return null;
 } else {
-return cljs.core.keyword.cljs$core$IFn$_invoke$arity$1(G__42237__$2);
+return cljs.core.keyword.cljs$core$IFn$_invoke$arity$1(G__42118__$2);
 }
-})()):G__42236__$1);
+})()):G__42110__$1);
 if(cljs.core.truth_(new cljs.core.Keyword(null,"param","param",2013631823).cljs$core$IFn$_invoke$arity$1(scene))){
-return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42236__$2,new cljs.core.Keyword(null,"params","params",710516235),new cljs.core.Keyword(null,"param","param",2013631823).cljs$core$IFn$_invoke$arity$1(scene));
+return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42110__$2,new cljs.core.Keyword(null,"params","params",710516235),new cljs.core.Keyword(null,"param","param",2013631823).cljs$core$IFn$_invoke$arity$1(scene));
 } else {
-return G__42236__$2;
+return G__42110__$2;
 }
 })());
 
@@ -150,8 +150,8 @@ if(cljs.core.truth_(scene)){
 return portfolio.data.create_repl_scene(scene);
 } else {
 if(cljs.core.next(fs)){
-var G__42276 = cljs.core.next(fs);
-fs = G__42276;
+var G__42280 = cljs.core.next(fs);
+fs = G__42280;
 continue;
 } else {
 return null;

@@ -26,7 +26,7 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.format.IDevtoolsFormat,value);
 }
-}catch (e35633){var _e__32319__auto__ = e35633;
+}catch (e35363){var _e__32320__auto__ = e35363;
 return false;
 }})())?devtools.format._header(value):(cljs.core.truth_((function (){try{if((!((value == null)))){
 if(((false) || ((cljs.core.PROTOCOL_SENTINEL === value.devtools$protocols$IFormat$)))){
@@ -41,7 +41,7 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.protocols.IFormat,value);
 }
-}catch (e35660){var _e__32319__auto__ = e35660;
+}catch (e35365){var _e__32320__auto__ = e35365;
 return false;
 }})())?devtools.protocols._header(value):devtools.formatters.templating.render_markup(devtools.formatters.markup._LT_header_GT_(value))
 )));
@@ -64,7 +64,7 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.format.IDevtoolsFormat,value);
 }
-}catch (e35665){var _e__32319__auto__ = e35665;
+}catch (e35381){var _e__32320__auto__ = e35381;
 return false;
 }})())?devtools.format._has_body(value):(cljs.core.truth_((function (){try{if((!((value == null)))){
 if(((false) || ((cljs.core.PROTOCOL_SENTINEL === value.devtools$protocols$IFormat$)))){
@@ -79,7 +79,7 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.protocols.IFormat,value);
 }
-}catch (e35667){var _e__32319__auto__ = e35667;
+}catch (e35391){var _e__32320__auto__ = e35391;
 return false;
 }})())?devtools.protocols._has_body(value):false
 ))));
@@ -104,7 +104,7 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.format.IDevtoolsFormat,value);
 }
-}catch (e35669){var _e__32319__auto__ = e35669;
+}catch (e35397){var _e__32320__auto__ = e35397;
 return false;
 }})())){
 return devtools.format._body(value);
@@ -122,7 +122,7 @@ return false;
 } else {
 return cljs.core.native_satisfies_QMARK_(devtools.protocols.IFormat,value);
 }
-}catch (e35671){var _e__32319__auto__ = e35671;
+}catch (e35399){var _e__32320__auto__ = e35399;
 return false;
 }})())){
 return devtools.protocols._body(value);
@@ -134,18 +134,18 @@ return null;
 });
 devtools.formatters.core.config_wrapper = (function devtools$formatters$core$config_wrapper(raw_fn){
 return (function (value,config){
-var _STAR_current_state_STAR__orig_val__35673 = devtools.formatters.state._STAR_current_state_STAR_;
-var _STAR_current_state_STAR__temp_val__35674 = (function (){var or__5002__auto__ = config;
+var _STAR_current_state_STAR__orig_val__35402 = devtools.formatters.state._STAR_current_state_STAR_;
+var _STAR_current_state_STAR__temp_val__35403 = (function (){var or__5002__auto__ = config;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
 } else {
 return devtools.formatters.state.get_default_state();
 }
 })();
-(devtools.formatters.state._STAR_current_state_STAR_ = _STAR_current_state_STAR__temp_val__35674);
+(devtools.formatters.state._STAR_current_state_STAR_ = _STAR_current_state_STAR__temp_val__35403);
 
 try{return (raw_fn.cljs$core$IFn$_invoke$arity$1 ? raw_fn.cljs$core$IFn$_invoke$arity$1(value) : raw_fn.call(null, value));
-}finally {(devtools.formatters.state._STAR_current_state_STAR_ = _STAR_current_state_STAR__orig_val__35673);
+}finally {(devtools.formatters.state._STAR_current_state_STAR_ = _STAR_current_state_STAR__orig_val__35402);
 }});
 });
 devtools.formatters.core.want_value_QMARK_ = devtools.formatters.core.config_wrapper(devtools.formatters.core.want_value_QMARK__STAR_);
@@ -154,28 +154,28 @@ devtools.formatters.core.has_body = devtools.formatters.core.config_wrapper(devt
 devtools.formatters.core.body = devtools.formatters.core.config_wrapper(devtools.formatters.core.body_STAR_);
 devtools.formatters.core.wrap_with_exception_guard = (function devtools$formatters$core$wrap_with_exception_guard(f){
 return (function() { 
-var G__35680__delegate = function (args){
+var G__35408__delegate = function (args){
 try{return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(f,args);
-}catch (e35675){var e = e35675;
+}catch (e35405){var e = e35405;
 devtools.reporter.report_internal_error_BANG_.cljs$core$IFn$_invoke$arity$variadic(e,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2(["an exception was raised during value formatting"], 0));
 
 return null;
 }};
-var G__35680 = function (var_args){
+var G__35408 = function (var_args){
 var args = null;
 if (arguments.length > 0) {
-var G__35681__i = 0, G__35681__a = new Array(arguments.length -  0);
-while (G__35681__i < G__35681__a.length) {G__35681__a[G__35681__i] = arguments[G__35681__i + 0]; ++G__35681__i;}
-  args = new cljs.core.IndexedSeq(G__35681__a,0,null);
+var G__35409__i = 0, G__35409__a = new Array(arguments.length -  0);
+while (G__35409__i < G__35409__a.length) {G__35409__a[G__35409__i] = arguments[G__35409__i + 0]; ++G__35409__i;}
+  args = new cljs.core.IndexedSeq(G__35409__a,0,null);
 } 
-return G__35680__delegate.call(this,args);};
-G__35680.cljs$lang$maxFixedArity = 0;
-G__35680.cljs$lang$applyTo = (function (arglist__35682){
-var args = cljs.core.seq(arglist__35682);
-return G__35680__delegate(args);
+return G__35408__delegate.call(this,args);};
+G__35408.cljs$lang$maxFixedArity = 0;
+G__35408.cljs$lang$applyTo = (function (arglist__35410){
+var args = cljs.core.seq(arglist__35410);
+return G__35408__delegate(args);
 });
-G__35680.cljs$core$IFn$_invoke$arity$variadic = G__35680__delegate;
-return G__35680;
+G__35408.cljs$core$IFn$_invoke$arity$variadic = G__35408__delegate;
+return G__35408;
 })()
 ;
 });

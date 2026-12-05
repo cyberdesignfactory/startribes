@@ -95,27 +95,27 @@ devtools.hints.error_object_sense = (function devtools$hints$error_object_sense(
 try{var native_stack_trace = error.stack;
 var stack_trace = devtools.hints.parse_stacktrace(native_stack_trace);
 var top_item = cljs.core.second(stack_trace);
-var map__32549 = top_item;
-var map__32549__$1 = cljs.core.__destructure_map(map__32549);
-var file = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__32549__$1,new cljs.core.Keyword(null,"file","file",-1269645878));
-var line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__32549__$1,new cljs.core.Keyword(null,"line","line",212345235));
-var column = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__32549__$1,new cljs.core.Keyword(null,"column","column",2078222095));
+var map__32582 = top_item;
+var map__32582__$1 = cljs.core.__destructure_map(map__32582);
+var file = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__32582__$1,new cljs.core.Keyword(null,"file","file",-1269645878));
+var line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__32582__$1,new cljs.core.Keyword(null,"line","line",212345235));
+var column = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__32582__$1,new cljs.core.Keyword(null,"column","column",2078222095));
 return devtools.hints.make_sense_of_the_error(error.message,file,line,column);
-}catch (e32548){var _e = e32548;
+}catch (e32578){var _e = e32578;
 return false;
 }});
 devtools.hints.type_error_to_string = (function devtools$hints$type_error_to_string(self){
-var temp__5821__auto___32598 = devtools.hints.get_processed_errors_BANG_();
-if(cljs.core.truth_(temp__5821__auto___32598)){
-var seen_errors_32599 = temp__5821__auto___32598;
-if(cljs.core.truth_(seen_errors_32599.has(self))){
+var temp__5821__auto___32603 = devtools.hints.get_processed_errors_BANG_();
+if(cljs.core.truth_(temp__5821__auto___32603)){
+var seen_errors_32604 = temp__5821__auto___32603;
+if(cljs.core.truth_(seen_errors_32604.has(self))){
 } else {
-seen_errors_32599.add(self);
+seen_errors_32604.add(self);
 
-var temp__5823__auto___32600 = devtools.hints.error_object_sense(self);
-if(cljs.core.truth_(temp__5823__auto___32600)){
-var sense_32601 = temp__5823__auto___32600;
-(self.message = [cljs.core.str.cljs$core$IFn$_invoke$arity$1(self.message),", a sanity hint:\n",cljs.core.str.cljs$core$IFn$_invoke$arity$1(sense_32601)].join(''));
+var temp__5823__auto___32605 = devtools.hints.error_object_sense(self);
+if(cljs.core.truth_(temp__5823__auto___32605)){
+var sense_32606 = temp__5823__auto___32605;
+(self.message = [cljs.core.str.cljs$core$IFn$_invoke$arity$1(self.message),", a sanity hint:\n",cljs.core.str.cljs$core$IFn$_invoke$arity$1(sense_32606)].join(''));
 } else {
 }
 }

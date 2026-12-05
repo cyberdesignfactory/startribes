@@ -3,11 +3,11 @@ markdown.transformers.heading_QMARK_ = (function markdown$transformers$heading_Q
 if(cljs.core.every_QMARK_(new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 1, [" ",null], null), null),cljs.core.take.cljs$core$IFn$_invoke$arity$2((4),text))){
 return null;
 } else {
-var trimmed = (function (){var G__45135 = text;
-if((G__45135 == null)){
+var trimmed = (function (){var G__45796 = text;
+if((G__45796 == null)){
 return null;
 } else {
-return clojure.string.trim(G__45135);
+return clojure.string.trim(G__45796);
 }
 })();
 var and__5000__auto__ = cljs.core.not_empty(trimmed);
@@ -24,12 +24,12 @@ return markdown.transformers.heading_QMARK_(text,"=");
 markdown.transformers.h2_QMARK_ = (function markdown$transformers$h2_QMARK_(text){
 return markdown.transformers.heading_QMARK_(text,"-");
 });
-markdown.transformers.empty_line = (function markdown$transformers$empty_line(text,p__45137){
-var map__45138 = p__45137;
-var map__45138__$1 = cljs.core.__destructure_map(map__45138);
-var state = map__45138__$1;
-var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45138__$1,new cljs.core.Keyword(null,"code","code",1586293142));
-var codeblock = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45138__$1,new cljs.core.Keyword(null,"codeblock","codeblock",-851153855));
+markdown.transformers.empty_line = (function markdown$transformers$empty_line(text,p__45801){
+var map__45802 = p__45801;
+var map__45802__$1 = cljs.core.__destructure_map(map__45802);
+var state = map__45802__$1;
+var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45802__$1,new cljs.core.Keyword(null,"code","code",1586293142));
+var codeblock = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45802__$1,new cljs.core.Keyword(null,"codeblock","codeblock",-851153855));
 if(cljs.core.truth_((function (){var or__5002__auto__ = code;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
@@ -60,16 +60,16 @@ if(cljs.core.empty_QMARK_(remaining)){
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [clojure.string.join.cljs$core$IFn$_invoke$arity$1(buf),state], null);
 } else {
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.first(remaining),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, ["^"], null))){
-var G__45261 = cljs.core.into.cljs$core$IFn$_invoke$arity$2(buf,cljs.core.concat.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq("<sup>"),cljs.core.second(remaining),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.seq("</sup>")], 0)));
-var G__45262 = cljs.core.drop.cljs$core$IFn$_invoke$arity$2((2),remaining);
-buf = G__45261;
-remaining = G__45262;
+var G__45892 = cljs.core.into.cljs$core$IFn$_invoke$arity$2(buf,cljs.core.concat.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq("<sup>"),cljs.core.second(remaining),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.seq("</sup>")], 0)));
+var G__45893 = cljs.core.drop.cljs$core$IFn$_invoke$arity$2((2),remaining);
+buf = G__45892;
+remaining = G__45893;
 continue;
 } else {
-var G__45263 = cljs.core.into.cljs$core$IFn$_invoke$arity$2(buf,cljs.core.first(remaining));
-var G__45264 = cljs.core.rest(remaining);
-buf = G__45263;
-remaining = G__45264;
+var G__45894 = cljs.core.into.cljs$core$IFn$_invoke$arity$2(buf,cljs.core.first(remaining));
+var G__45895 = cljs.core.rest(remaining);
+buf = G__45894;
+remaining = G__45895;
 continue;
 
 }
@@ -78,15 +78,15 @@ break;
 }
 }
 });
-markdown.transformers.heading = (function markdown$transformers$heading(text,p__45141){
-var map__45142 = p__45141;
-var map__45142__$1 = cljs.core.__destructure_map(map__45142);
-var state = map__45142__$1;
-var buf = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45142__$1,new cljs.core.Keyword(null,"buf","buf",-213913340));
-var next_line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45142__$1,new cljs.core.Keyword(null,"next-line","next-line",-1187000287));
-var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45142__$1,new cljs.core.Keyword(null,"code","code",1586293142));
-var codeblock = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45142__$1,new cljs.core.Keyword(null,"codeblock","codeblock",-851153855));
-var heading_anchors = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45142__$1,new cljs.core.Keyword(null,"heading-anchors","heading-anchors",1713527866));
+markdown.transformers.heading = (function markdown$transformers$heading(text,p__45807){
+var map__45808 = p__45807;
+var map__45808__$1 = cljs.core.__destructure_map(map__45808);
+var state = map__45808__$1;
+var buf = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45808__$1,new cljs.core.Keyword(null,"buf","buf",-213913340));
+var next_line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45808__$1,new cljs.core.Keyword(null,"next-line","next-line",-1187000287));
+var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45808__$1,new cljs.core.Keyword(null,"code","code",1586293142));
+var codeblock = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45808__$1,new cljs.core.Keyword(null,"codeblock","codeblock",-851153855));
+var heading_anchors = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45808__$1,new cljs.core.Keyword(null,"heading-anchors","heading-anchors",1713527866));
 if(cljs.core.truth_((function (){var or__5002__auto__ = codeblock;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
@@ -126,12 +126,12 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
 }
 }
 });
-markdown.transformers.br = (function markdown$transformers$br(text,p__45143){
-var map__45144 = p__45143;
-var map__45144__$1 = cljs.core.__destructure_map(map__45144);
-var state = map__45144__$1;
-var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45144__$1,new cljs.core.Keyword(null,"code","code",1586293142));
-var lists = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45144__$1,new cljs.core.Keyword(null,"lists","lists",-884730684));
+markdown.transformers.br = (function markdown$transformers$br(text,p__45809){
+var map__45810 = p__45809;
+var map__45810__$1 = cljs.core.__destructure_map(map__45810);
+var state = map__45810__$1;
+var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45810__$1,new cljs.core.Keyword(null,"code","code",1586293142));
+var lists = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45810__$1,new cljs.core.Keyword(null,"lists","lists",-884730684));
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [((((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [" "," "], null),cljs.core.take_last((2),text))) && (cljs.core.not((function (){var or__5002__auto__ = code;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
@@ -140,20 +140,20 @@ return lists;
 }
 })()))))?[cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.str,cljs.core.drop_last.cljs$core$IFn$_invoke$arity$2((2),text))),"<br />"].join(''):text),state], null);
 });
-markdown.transformers.autourl_transformer = (function markdown$transformers$autourl_transformer(text,p__45150){
-var map__45151 = p__45150;
-var map__45151__$1 = cljs.core.__destructure_map(map__45151);
-var state = map__45151__$1;
-var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45151__$1,new cljs.core.Keyword(null,"code","code",1586293142));
-var frozen_strings = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45151__$1,new cljs.core.Keyword(null,"frozen-strings","frozen-strings",-1410661560));
+markdown.transformers.autourl_transformer = (function markdown$transformers$autourl_transformer(text,p__45812){
+var map__45813 = p__45812;
+var map__45813__$1 = cljs.core.__destructure_map(map__45813);
+var state = map__45813__$1;
+var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45813__$1,new cljs.core.Keyword(null,"code","code",1586293142));
+var frozen_strings = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45813__$1,new cljs.core.Keyword(null,"frozen-strings","frozen-strings",-1410661560));
 if(cljs.core.truth_(code)){
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [text,state], null);
 } else {
 var currently_frozen = cljs.core.volatile_BANG_(new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"frozen-strings","frozen-strings",-1410661560),frozen_strings], null));
-return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [clojure.string.replace(text,/<https?:\/\/[-A-Za-z0-9+&@#\/%?=~_()|!:,.;]*[-A-Za-z0-9+&@#\/%=~_()|]>/,(function (p1__45145_SHARP_){
-var vec__45152 = markdown.common.freeze_string.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.subs.cljs$core$IFn$_invoke$arity$3(p1__45145_SHARP_,(1),(cljs.core.count(p1__45145_SHARP_) - (1))),cljs.core.deref(currently_frozen)], 0));
-var url = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45152,(0),null);
-var frozen_strings__$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45152,(1),null);
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [clojure.string.replace(text,/<https?:\/\/[-A-Za-z0-9+&@#\/%?=~_()|!:,.;]*[-A-Za-z0-9+&@#\/%=~_()|]>/,(function (p1__45811_SHARP_){
+var vec__45814 = markdown.common.freeze_string.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.subs.cljs$core$IFn$_invoke$arity$3(p1__45811_SHARP_,(1),(cljs.core.count(p1__45811_SHARP_) - (1))),cljs.core.deref(currently_frozen)], 0));
+var url = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45814,(0),null);
+var frozen_strings__$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45814,(1),null);
 cljs.core.vreset_BANG_(currently_frozen,frozen_strings__$1);
 
 return ["<a href=\"",cljs.core.str.cljs$core$IFn$_invoke$arity$1(url),"\">",cljs.core.str.cljs$core$IFn$_invoke$arity$1(url),"</a>"].join('');
@@ -162,11 +162,11 @@ return ["<a href=\"",cljs.core.str.cljs$core$IFn$_invoke$arity$1(url),"\">",cljs
 });
 markdown.transformers.autoemail_transformer = (function markdown$transformers$autoemail_transformer(text,state){
 var left_pad = (function (s){
-var G__45159 = s;
+var G__45818 = s;
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2((1),cljs.core.count(s))){
-return ["0",cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__45159)].join('');
+return ["0",cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__45818)].join('');
 } else {
-return G__45159;
+return G__45818;
 }
 });
 var encoder = (cljs.core.truth_(new cljs.core.Keyword(null,"clojurescript","clojurescript",-299769403).cljs$core$IFn$_invoke$arity$1(state))?(function (c){
@@ -180,16 +180,16 @@ return or__5002__auto__;
 } else {
 return new cljs.core.Keyword(null,"codeblock","codeblock",-851153855).cljs$core$IFn$_invoke$arity$1(state);
 }
-})())?text:clojure.string.replace(text,/<[\w._%+-]+@[\w.-]+\.[\w]{2,4}>/,(function (p1__45158_SHARP_){
-var encoded = cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.str,cljs.core.map.cljs$core$IFn$_invoke$arity$2(encoder,cljs.core.subs.cljs$core$IFn$_invoke$arity$3(p1__45158_SHARP_,(1),(cljs.core.count(p1__45158_SHARP_) - (1)))));
+})())?text:clojure.string.replace(text,/<[\w._%+-]+@[\w.-]+\.[\w]{2,4}>/,(function (p1__45817_SHARP_){
+var encoded = cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.str,cljs.core.map.cljs$core$IFn$_invoke$arity$2(encoder,cljs.core.subs.cljs$core$IFn$_invoke$arity$3(p1__45817_SHARP_,(1),(cljs.core.count(p1__45817_SHARP_) - (1)))));
 return ["<a href=\"mailto:",cljs.core.str.cljs$core$IFn$_invoke$arity$1(encoded),"\">",cljs.core.str.cljs$core$IFn$_invoke$arity$1(encoded),"</a>"].join('');
 }))),state], null);
 });
-markdown.transformers.set_line_state = (function markdown$transformers$set_line_state(text,p__45169){
-var map__45170 = p__45169;
-var map__45170__$1 = cljs.core.__destructure_map(map__45170);
-var state = map__45170__$1;
-var inline_heading = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45170__$1,new cljs.core.Keyword(null,"inline-heading","inline-heading",-158773818));
+markdown.transformers.set_line_state = (function markdown$transformers$set_line_state(text,p__45823){
+var map__45824 = p__45823;
+var map__45824__$1 = cljs.core.__destructure_map(map__45824);
+var state = map__45824__$1;
+var inline_heading = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45824__$1,new cljs.core.Keyword(null,"inline-heading","inline-heading",-158773818));
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [text,cljs.core.assoc_in(cljs.core.dissoc.cljs$core$IFn$_invoke$arity$2(state,new cljs.core.Keyword(null,"inline-heading","inline-heading",-158773818)),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"temp","temp",1791541284),new cljs.core.Keyword(null,"inline-heading","inline-heading",-158773818)], null),inline_heading)], null);
 });
 markdown.transformers.clear_line_state = (function markdown$transformers$clear_line_state(text,state){
@@ -208,20 +208,20 @@ return [" ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(text)].join('');
 return text;
 }
 });
-markdown.transformers.open_paragraph = (function markdown$transformers$open_paragraph(text,p__45176){
-var map__45177 = p__45176;
-var map__45177__$1 = cljs.core.__destructure_map(map__45177);
-var state = map__45177__$1;
-var eof = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45177__$1,new cljs.core.Keyword(null,"eof","eof",-489063237));
-var paragraph = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45177__$1,new cljs.core.Keyword(null,"paragraph","paragraph",296707709));
-var blockquote = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45177__$1,new cljs.core.Keyword(null,"blockquote","blockquote",372264190));
-var heading = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45177__$1,new cljs.core.Keyword(null,"heading","heading",-1312171873));
-var hr = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45177__$1,new cljs.core.Keyword(null,"hr","hr",1377740067));
-var temp = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45177__$1,new cljs.core.Keyword(null,"temp","temp",1791541284));
-var lists = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45177__$1,new cljs.core.Keyword(null,"lists","lists",-884730684));
-var inline_heading = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45177__$1,new cljs.core.Keyword(null,"inline-heading","inline-heading",-158773818));
-var last_line_empty_QMARK_ = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45177__$1,new cljs.core.Keyword(null,"last-line-empty?","last-line-empty?",1279111527));
-var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45177__$1,new cljs.core.Keyword(null,"code","code",1586293142));
+markdown.transformers.open_paragraph = (function markdown$transformers$open_paragraph(text,p__45837){
+var map__45838 = p__45837;
+var map__45838__$1 = cljs.core.__destructure_map(map__45838);
+var state = map__45838__$1;
+var eof = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45838__$1,new cljs.core.Keyword(null,"eof","eof",-489063237));
+var paragraph = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45838__$1,new cljs.core.Keyword(null,"paragraph","paragraph",296707709));
+var blockquote = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45838__$1,new cljs.core.Keyword(null,"blockquote","blockquote",372264190));
+var heading = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45838__$1,new cljs.core.Keyword(null,"heading","heading",-1312171873));
+var hr = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45838__$1,new cljs.core.Keyword(null,"hr","hr",1377740067));
+var temp = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45838__$1,new cljs.core.Keyword(null,"temp","temp",1791541284));
+var lists = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45838__$1,new cljs.core.Keyword(null,"lists","lists",-884730684));
+var inline_heading = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45838__$1,new cljs.core.Keyword(null,"inline-heading","inline-heading",-158773818));
+var last_line_empty_QMARK_ = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45838__$1,new cljs.core.Keyword(null,"last-line-empty?","last-line-empty?",1279111527));
+var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45838__$1,new cljs.core.Keyword(null,"code","code",1586293142));
 if(cljs.core.truth_((function (){var and__5000__auto__ = paragraph;
 if(cljs.core.truth_(and__5000__auto__)){
 return lists;
@@ -299,20 +299,20 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
 }
 }
 });
-markdown.transformers.close_paragraph = (function markdown$transformers$close_paragraph(text,p__45180){
-var map__45181 = p__45180;
-var map__45181__$1 = cljs.core.__destructure_map(map__45181);
-var state = map__45181__$1;
-var next_line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45181__$1,new cljs.core.Keyword(null,"next-line","next-line",-1187000287));
-var paragraph = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45181__$1,new cljs.core.Keyword(null,"paragraph","paragraph",296707709));
+markdown.transformers.close_paragraph = (function markdown$transformers$close_paragraph(text,p__45841){
+var map__45842 = p__45841;
+var map__45842__$1 = cljs.core.__destructure_map(map__45842);
+var state = map__45842__$1;
+var next_line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45842__$1,new cljs.core.Keyword(null,"next-line","next-line",-1187000287));
+var paragraph = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45842__$1,new cljs.core.Keyword(null,"paragraph","paragraph",296707709));
 if(cljs.core.truth_((function (){var and__5000__auto__ = paragraph;
 if(cljs.core.truth_(and__5000__auto__)){
-var G__45182 = next_line;
-var G__45182__$1 = (((G__45182 == null))?null:clojure.string.trim(G__45182));
-if((G__45182__$1 == null)){
+var G__45843 = next_line;
+var G__45843__$1 = (((G__45843 == null))?null:clojure.string.trim(G__45843));
+if((G__45843__$1 == null)){
 return null;
 } else {
-return clojure.string.ends_with_QMARK_(G__45182__$1,"```");
+return clojure.string.ends_with_QMARK_(G__45843__$1,"```");
 }
 } else {
 return and__5000__auto__;
@@ -326,17 +326,17 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
 markdown.transformers.paragraph = (function markdown$transformers$paragraph(text,state){
 return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(markdown.transformers.close_paragraph,markdown.transformers.open_paragraph(text,state));
 });
-markdown.transformers.code = (function markdown$transformers$code(text,p__45192){
-var map__45193 = p__45192;
-var map__45193__$1 = cljs.core.__destructure_map(map__45193);
-var state = map__45193__$1;
-var eof = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45193__$1,new cljs.core.Keyword(null,"eof","eof",-489063237));
-var indent_code_end = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45193__$1,new cljs.core.Keyword(null,"indent-code-end","indent-code-end",644690061));
-var next_line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45193__$1,new cljs.core.Keyword(null,"next-line","next-line",-1187000287));
-var lists = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45193__$1,new cljs.core.Keyword(null,"lists","lists",-884730684));
-var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45193__$1,new cljs.core.Keyword(null,"code","code",1586293142));
-var codeblock = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45193__$1,new cljs.core.Keyword(null,"codeblock","codeblock",-851153855));
-var paragraph = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45193__$1,new cljs.core.Keyword(null,"paragraph","paragraph",296707709));
+markdown.transformers.code = (function markdown$transformers$code(text,p__45844){
+var map__45845 = p__45844;
+var map__45845__$1 = cljs.core.__destructure_map(map__45845);
+var state = map__45845__$1;
+var eof = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45845__$1,new cljs.core.Keyword(null,"eof","eof",-489063237));
+var indent_code_end = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45845__$1,new cljs.core.Keyword(null,"indent-code-end","indent-code-end",644690061));
+var next_line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45845__$1,new cljs.core.Keyword(null,"next-line","next-line",-1187000287));
+var lists = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45845__$1,new cljs.core.Keyword(null,"lists","lists",-884730684));
+var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45845__$1,new cljs.core.Keyword(null,"code","code",1586293142));
+var codeblock = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45845__$1,new cljs.core.Keyword(null,"codeblock","codeblock",-851153855));
+var paragraph = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45845__$1,new cljs.core.Keyword(null,"paragraph","paragraph",296707709));
 var should_close_QMARK_ = (function (){var or__5002__auto__ = eof;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
@@ -357,11 +357,11 @@ if(cljs.core.truth_(indent_code_end)){
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [text,cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(cljs.core.dissoc.cljs$core$IFn$_invoke$arity$variadic(state,new cljs.core.Keyword(null,"code","code",1586293142),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"indent-code-end","indent-code-end",644690061),new cljs.core.Keyword(null,"indented-code","indented-code",-904930175)], 0)),new cljs.core.Keyword(null,"last-line-empty?","last-line-empty?",1279111527),true)], null);
 } else {
 if(cljs.core.truth_(code)){
-return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [[markdown.common.escape_code(clojure.string.replace_first(text,/    /,"\n")),(cljs.core.truth_(should_close_QMARK_)?"</code></pre>":null)].join(''),(function (){var G__45195 = state;
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [[markdown.common.escape_code(clojure.string.replace_first(text,/    /,"\n")),(cljs.core.truth_(should_close_QMARK_)?"</code></pre>":null)].join(''),(function (){var G__45848 = state;
 if(cljs.core.truth_(should_close_QMARK_)){
-return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__45195,new cljs.core.Keyword(null,"indent-code-end","indent-code-end",644690061),true);
+return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__45848,new cljs.core.Keyword(null,"indent-code-end","indent-code-end",644690061),true);
 } else {
-return G__45195;
+return G__45848;
 }
 })()], null);
 } else {
@@ -373,11 +373,11 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
 } else {
 var num_spaces = cljs.core.count(cljs.core.take_while.cljs$core$IFn$_invoke$arity$2(cljs.core.partial.cljs$core$IFn$_invoke$arity$2(cljs.core._EQ_," "),text));
 if((num_spaces >= (4))){
-return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [["<pre><code>",markdown.common.escape_code(clojure.string.replace_first(text,/    /,"")),(cljs.core.truth_(should_close_QMARK_)?"</code></pre>":null)].join(''),(function (){var G__45200 = cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(state,new cljs.core.Keyword(null,"code","code",1586293142),true,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"indented-code","indented-code",-904930175),true], 0));
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [["<pre><code>",markdown.common.escape_code(clojure.string.replace_first(text,/    /,"")),(cljs.core.truth_(should_close_QMARK_)?"</code></pre>":null)].join(''),(function (){var G__45849 = cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(state,new cljs.core.Keyword(null,"code","code",1586293142),true,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"indented-code","indented-code",-904930175),true], 0));
 if(cljs.core.truth_(should_close_QMARK_)){
-return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__45200,new cljs.core.Keyword(null,"indent-code-end","indent-code-end",644690061),true);
+return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__45849,new cljs.core.Keyword(null,"indent-code-end","indent-code-end",644690061),true);
 } else {
-return G__45200;
+return G__45849;
 }
 })()], null);
 } else {
@@ -390,22 +390,22 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
 }
 }
 });
-markdown.transformers.codeblock = (function markdown$transformers$codeblock(text,p__45201){
-var map__45202 = p__45201;
-var map__45202__$1 = cljs.core.__destructure_map(map__45202);
-var state = map__45202__$1;
-var codeblock = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45202__$1,new cljs.core.Keyword(null,"codeblock","codeblock",-851153855));
-var codeblock_end = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45202__$1,new cljs.core.Keyword(null,"codeblock-end","codeblock-end",1507794736));
-var indented_code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45202__$1,new cljs.core.Keyword(null,"indented-code","indented-code",-904930175));
-var next_line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45202__$1,new cljs.core.Keyword(null,"next-line","next-line",-1187000287));
-var lists = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45202__$1,new cljs.core.Keyword(null,"lists","lists",-884730684));
+markdown.transformers.codeblock = (function markdown$transformers$codeblock(text,p__45850){
+var map__45851 = p__45850;
+var map__45851__$1 = cljs.core.__destructure_map(map__45851);
+var state = map__45851__$1;
+var codeblock = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45851__$1,new cljs.core.Keyword(null,"codeblock","codeblock",-851153855));
+var codeblock_end = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45851__$1,new cljs.core.Keyword(null,"codeblock-end","codeblock-end",1507794736));
+var indented_code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45851__$1,new cljs.core.Keyword(null,"indented-code","indented-code",-904930175));
+var next_line = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45851__$1,new cljs.core.Keyword(null,"next-line","next-line",-1187000287));
+var lists = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45851__$1,new cljs.core.Keyword(null,"lists","lists",-884730684));
 var trimmed = clojure.string.trim(text);
-var next_line_closes_QMARK_ = (function (){var G__45204 = next_line;
-var G__45204__$1 = (((G__45204 == null))?null:clojure.string.trim(G__45204));
-if((G__45204__$1 == null)){
+var next_line_closes_QMARK_ = (function (){var G__45852 = next_line;
+var G__45852__$1 = (((G__45852 == null))?null:clojure.string.trim(G__45852));
+if((G__45852__$1 == null)){
 return null;
 } else {
-return clojure.string.ends_with_QMARK_(G__45204__$1,"```");
+return clojure.string.ends_with_QMARK_(G__45852__$1,"```");
 }
 })();
 if(cljs.core.truth_((function (){var and__5000__auto__ = lists;
@@ -430,9 +430,9 @@ return and__5000__auto__;
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [[markdown.common.escape_code([cljs.core.str.cljs$core$IFn$_invoke$arity$1(text),"\n",cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.str,cljs.core.first(clojure.string.split.cljs$core$IFn$_invoke$arity$2(next_line,/```/))))].join('')),"</code></pre>"].join(''),cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(state,new cljs.core.Keyword(null,"skip-next-line?","skip-next-line?",1683617749),cljs.core.not(lists),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"codeblock-end","codeblock-end",1507794736),true,new cljs.core.Keyword(null,"last-line-empty?","last-line-empty?",1279111527),cljs.core.not(lists)], 0))], null);
 } else {
 if(((cljs.core.not(indented_code)) && (clojure.string.starts_with_QMARK_(trimmed,"```")))){
-var vec__45216 = cljs.core.split_with(cljs.core.partial.cljs$core$IFn$_invoke$arity$2(cljs.core.not_EQ_,"\n"),cljs.core.drop.cljs$core$IFn$_invoke$arity$2((3),trimmed));
-var lang = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45216,(0),null);
-var code = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45216,(1),null);
+var vec__45857 = cljs.core.split_with(cljs.core.partial.cljs$core$IFn$_invoke$arity$2(cljs.core.not_EQ_,"\n"),cljs.core.drop.cljs$core$IFn$_invoke$arity$2((3),trimmed));
+var lang = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45857,(0),null);
+var code = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45857,(1),null);
 var lang__$1 = clojure.string.trim(clojure.string.join.cljs$core$IFn$_invoke$arity$1(lang));
 var s = cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.str,cljs.core.rest(code));
 var formatter = new cljs.core.Keyword(null,"code-style","code-style",-2144009586).cljs$core$IFn$_invoke$arity$1(state);
@@ -465,13 +465,13 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
  *   states blockquote-start and blockquote-end so that tags can be added.
  *   This approach enables lists to be included in blockquotes.
  */
-markdown.transformers.blockquote_1 = (function markdown$transformers$blockquote_1(text,p__45222){
-var map__45223 = p__45222;
-var map__45223__$1 = cljs.core.__destructure_map(map__45223);
-var state = map__45223__$1;
-var eof = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45223__$1,new cljs.core.Keyword(null,"eof","eof",-489063237));
-var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45223__$1,new cljs.core.Keyword(null,"code","code",1586293142));
-var codeblock = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45223__$1,new cljs.core.Keyword(null,"codeblock","codeblock",-851153855));
+markdown.transformers.blockquote_1 = (function markdown$transformers$blockquote_1(text,p__45865){
+var map__45867 = p__45865;
+var map__45867__$1 = cljs.core.__destructure_map(map__45867);
+var state = map__45867__$1;
+var eof = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45867__$1,new cljs.core.Keyword(null,"eof","eof",-489063237));
+var code = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45867__$1,new cljs.core.Keyword(null,"code","code",1586293142));
+var codeblock = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45867__$1,new cljs.core.Keyword(null,"codeblock","codeblock",-851153855));
 var trimmed = clojure.string.trim(text);
 if(cljs.core.truth_((function (){var or__5002__auto__ = code;
 if(cljs.core.truth_(or__5002__auto__)){
@@ -522,14 +522,14 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
  *   Closing a blockquote with a list in it is a bit more complex,
  *   as the list is not closed until the following blank line.
  */
-markdown.transformers.blockquote_2 = (function markdown$transformers$blockquote_2(text,p__45227){
-var map__45228 = p__45227;
-var map__45228__$1 = cljs.core.__destructure_map(map__45228);
-var state = map__45228__$1;
-var blockquote_start = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45228__$1,new cljs.core.Keyword(null,"blockquote-start","blockquote-start",276074935));
-var blockquote_end = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45228__$1,new cljs.core.Keyword(null,"blockquote-end","blockquote-end",1122544964));
-var blockquote_paragraph = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45228__$1,new cljs.core.Keyword(null,"blockquote-paragraph","blockquote-paragraph",1931783682));
-var lists = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45228__$1,new cljs.core.Keyword(null,"lists","lists",-884730684));
+markdown.transformers.blockquote_2 = (function markdown$transformers$blockquote_2(text,p__45872){
+var map__45873 = p__45872;
+var map__45873__$1 = cljs.core.__destructure_map(map__45873);
+var state = map__45873__$1;
+var blockquote_start = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45873__$1,new cljs.core.Keyword(null,"blockquote-start","blockquote-start",276074935));
+var blockquote_end = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45873__$1,new cljs.core.Keyword(null,"blockquote-end","blockquote-end",1122544964));
+var blockquote_paragraph = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45873__$1,new cljs.core.Keyword(null,"blockquote-paragraph","blockquote-paragraph",1931783682));
+var lists = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45873__$1,new cljs.core.Keyword(null,"lists","lists",-884730684));
 var not_in_list = ((cljs.core.not(lists)) || (cljs.core.empty_QMARK_(lists)));
 if(cljs.core.truth_(blockquote_start)){
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [["<blockquote><p>",cljs.core.str.cljs$core$IFn$_invoke$arity$1(text)].join(''),cljs.core.dissoc.cljs$core$IFn$_invoke$arity$2(state,new cljs.core.Keyword(null,"blockquote-start","blockquote-start",276074935))], null);
@@ -552,12 +552,12 @@ markdown.transformers.footer = (function markdown$transformers$footer(footnotes)
 if(cljs.core.empty_QMARK_(new cljs.core.Keyword(null,"processed","processed",800622264).cljs$core$IFn$_invoke$arity$1(footnotes))){
 return "";
 } else {
-return (function (p1__45229_SHARP_){
-return ["<ol class='footnotes'>",cljs.core.str.cljs$core$IFn$_invoke$arity$1(p1__45229_SHARP_),"</ol>"].join('');
-})(cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (footnotes__$1,p__45230){
-var vec__45231 = p__45230;
-var id = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45231,(0),null);
-var label = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45231,(1),null);
+return (function (p1__45874_SHARP_){
+return ["<ol class='footnotes'>",cljs.core.str.cljs$core$IFn$_invoke$arity$1(p1__45874_SHARP_),"</ol>"].join('');
+})(cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (footnotes__$1,p__45875){
+var vec__45876 = p__45875;
+var id = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45876,(0),null);
+var label = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45876,(1),null);
 return [cljs.core.str.cljs$core$IFn$_invoke$arity$1(footnotes__$1),"<li id='fn-",cljs.core.str.cljs$core$IFn$_invoke$arity$1(id),"'>",cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.str,cljs.core.interpose.cljs$core$IFn$_invoke$arity$2(" ",label))),"<a href='#fnref",cljs.core.str.cljs$core$IFn$_invoke$arity$1(id),"'>&#8617;</a></li>"].join('');
 }),"",cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.sorted_map(),new cljs.core.Keyword(null,"processed","processed",800622264).cljs$core$IFn$_invoke$arity$1(footnotes))));
 }
@@ -570,13 +570,13 @@ return [cljs.core.str.cljs$core$IFn$_invoke$arity$1(footnotes__$1),"<li id='fn-"
  */
 markdown.transformers.parse_metadata_line = (function markdown$transformers$parse_metadata_line(line){
 if(cljs.core.truth_(line)){
-var vec__45234 = cljs.core.re_matches(/^([0-9A-Za-z_-]*):(.*)$/,line);
-var _ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45234,(0),null);
-var key = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45234,(1),null);
-var val = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45234,(2),null);
-var vec__45237 = cljs.core.re_matches(/^    (.*)$/,line);
-var ___$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45237,(0),null);
-var next_val = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45237,(1),null);
+var vec__45879 = cljs.core.re_matches(/^([0-9A-Za-z_-]*):(.*)$/,line);
+var _ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45879,(0),null);
+var key = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45879,(1),null);
+var val = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45879,(2),null);
+var vec__45882 = cljs.core.re_matches(/^    (.*)$/,line);
+var ___$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45882,(0),null);
+var next_val = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45882,(1),null);
 if(cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(clojure.string.trim(line),"")){
 if(cljs.core.truth_(key)){
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [cljs.core.keyword.cljs$core$IFn$_invoke$arity$1(clojure.string.lower_case(key)),val], null);
@@ -607,19 +607,19 @@ var prev_key = null;
 while(true){
 if(cljs.core.seq(remain)){
 var data = cljs.core.first(remain);
-var vec__45243 = ((cljs.core.sequential_QMARK_(data))?data:new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [prev_key,data], null));
-var key = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45243,(0),null);
-var val = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45243,(1),null);
+var vec__45888 = ((cljs.core.sequential_QMARK_(data))?data:new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [prev_key,data], null));
+var key = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45888,(0),null);
+var val = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45888,(1),null);
 var prev_val = cljs.core.get.cljs$core$IFn$_invoke$arity$3(acc,key,cljs.core.PersistentVector.EMPTY);
 var postfix = ((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [" "," "], null),cljs.core.take_last((2),val)))?"\n":"");
 var norm_val = [clojure.string.trim(val),postfix].join('');
 var new_val = (((!(cljs.core.empty_QMARK_(norm_val))))?cljs.core.conj.cljs$core$IFn$_invoke$arity$2(prev_val,norm_val):prev_val);
-var G__45307 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([acc,cljs.core.PersistentArrayMap.createAsIfByAssoc([key,new_val])], 0));
-var G__45308 = cljs.core.rest(remain);
-var G__45309 = key;
-acc = G__45307;
-remain = G__45308;
-prev_key = G__45309;
+var G__45903 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([acc,cljs.core.PersistentArrayMap.createAsIfByAssoc([key,new_val])], 0));
+var G__45904 = cljs.core.rest(remain);
+var G__45905 = key;
+acc = G__45903;
+remain = G__45904;
+prev_key = G__45905;
 continue;
 } else {
 return acc;

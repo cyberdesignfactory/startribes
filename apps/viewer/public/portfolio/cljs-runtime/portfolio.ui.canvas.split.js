@@ -5,10 +5,10 @@ if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2((0),cljs.core.count(path))){
 return new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"kind","kind",-717265803),dir,new cljs.core.Keyword(null,"xs","xs",649443341),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [layout,portfolio.ui.layout.assign_pane_ids(layout)], null)], null);
 } else {
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2((1),cljs.core.count(path))){
-var vec__45759 = path;
-var x = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45759,(0),null);
-var G__45762 = layout;
-var G__45762__$1 = ((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(dir,new cljs.core.Keyword(null,"kind","kind",-717265803).cljs$core$IFn$_invoke$arity$1(layout)))?cljs.core.update.cljs$core$IFn$_invoke$arity$3(G__45762,new cljs.core.Keyword(null,"xs","xs",649443341),(function (xs){
+var vec__46420 = path;
+var x = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46420,(0),null);
+var G__46427 = layout;
+var G__46427__$1 = ((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(dir,new cljs.core.Keyword(null,"kind","kind",-717265803).cljs$core$IFn$_invoke$arity$1(layout)))?cljs.core.update.cljs$core$IFn$_invoke$arity$3(G__46427,new cljs.core.Keyword(null,"xs","xs",649443341),(function (xs){
 return cljs.core.vec(cljs.core.mapcat.cljs$core$IFn$_invoke$arity$variadic((function (col,i){
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(i,x)){
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [col,portfolio.ui.layout.assign_pane_ids(col)], null);
@@ -16,9 +16,9 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
 return new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [col], null);
 }
 }),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([xs,cljs.core.range.cljs$core$IFn$_invoke$arity$0()], 0)));
-})):G__45762);
+})):G__46427);
 if(cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(dir,new cljs.core.Keyword(null,"kind","kind",-717265803).cljs$core$IFn$_invoke$arity$1(layout))){
-return cljs.core.update.cljs$core$IFn$_invoke$arity$3(G__45762__$1,new cljs.core.Keyword(null,"xs","xs",649443341),(function (xs){
+return cljs.core.update.cljs$core$IFn$_invoke$arity$3(G__46427__$1,new cljs.core.Keyword(null,"xs","xs",649443341),(function (xs){
 return cljs.core.mapv.cljs$core$IFn$_invoke$arity$3((function (col,i){
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(i,x)){
 return new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"kind","kind",-717265803),dir,new cljs.core.Keyword(null,"xs","xs",649443341),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [col,portfolio.ui.layout.assign_pane_ids(col)], null)], null);
@@ -28,7 +28,7 @@ return col;
 }),xs,cljs.core.range.cljs$core$IFn$_invoke$arity$0());
 }));
 } else {
-return G__45762__$1;
+return G__46427__$1;
 }
 } else {
 return cljs.core.update_in.cljs$core$IFn$_invoke$arity$5(layout,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"xs","xs",649443341),cljs.core.first(path)], null),portfolio.ui.canvas.split.split_layout,cljs.core.rest(path),dir);
@@ -39,12 +39,12 @@ return cljs.core.update_in.cljs$core$IFn$_invoke$arity$5(layout,new cljs.core.Pe
 portfolio.ui.canvas.split.split_layout_horizontally = (function portfolio$ui$canvas$split$split_layout_horizontally(layout,path){
 return portfolio.ui.canvas.split.split_layout(layout,path,new cljs.core.Keyword(null,"cols","cols",-1914801295));
 });
-portfolio.ui.canvas.split.prepare_horizontal_split_button = (function portfolio$ui$canvas$split$prepare_horizontal_split_button(tool,state,p__45775){
-var map__45776 = p__45775;
-var map__45776__$1 = cljs.core.__destructure_map(map__45776);
-var pane_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45776__$1,new cljs.core.Keyword(null,"pane-path","pane-path",-316302892));
-var layout_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45776__$1,new cljs.core.Keyword(null,"layout-path","layout-path",-654991240));
-var layout = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45776__$1,new cljs.core.Keyword(null,"layout","layout",-2120940921));
+portfolio.ui.canvas.split.prepare_horizontal_split_button = (function portfolio$ui$canvas$split$prepare_horizontal_split_button(tool,state,p__46500){
+var map__46513 = p__46500;
+var map__46513__$1 = cljs.core.__destructure_map(map__46513);
+var pane_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46513__$1,new cljs.core.Keyword(null,"pane-path","pane-path",-316302892));
+var layout_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46513__$1,new cljs.core.Keyword(null,"layout-path","layout-path",-654991240));
+var layout = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46513__$1,new cljs.core.Keyword(null,"layout","layout",-2120940921));
 if(((cljs.core.not(new cljs.core.Keyword(null,"desktop-only?","desktop-only?",1436791130).cljs$core$IFn$_invoke$arity$1(tool))) || ((!(portfolio.ui.screen.small_screen_QMARK_(state)))))){
 return cljs.core.with_meta(new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"title","title",636505583),new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(tool),new cljs.core.Keyword(null,"icon","icon",1679606541),(function (){
 phosphor.icons.load_icon_BANG_(new cljs.core.Keyword("phosphor.regular","columns","phosphor.regular/columns",2046985533),new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"svg","svg",856789142),new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"xmlns","xmlns",-1862095571),"http://www.w3.org/2000/svg",new cljs.core.Keyword(null,"viewBox","viewBox",-469489477),"0 0 256 256"], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"rect","rect",-108902628),new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"width","width",-384071477),"256",new cljs.core.Keyword(null,"height","height",1025178622),"256",new cljs.core.Keyword(null,"fill","fill",883462889),"none"], null)], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"rect","rect",-108902628),cljs.core.PersistentHashMap.fromArrays([new cljs.core.Keyword(null,"y","y",-1757859776),new cljs.core.Keyword(null,"rx","rx",1627208482),new cljs.core.Keyword(null,"stroke","stroke",1741823555),new cljs.core.Keyword(null,"transform","transform",1381301764),new cljs.core.Keyword(null,"fill","fill",883462889),new cljs.core.Keyword(null,"stroke-linejoin","stroke-linejoin",-1810816406),new cljs.core.Keyword(null,"width","width",-384071477),new cljs.core.Keyword(null,"stroke-linecap","stroke-linecap",-1201103248),new cljs.core.Keyword(null,"stroke-width","stroke-width",716836435),new cljs.core.Keyword(null,"x","x",2099068185),new cljs.core.Keyword(null,"height","height",1025178622)],["100","8","currentColor","translate(212 44) rotate(90)","none","round","176","round","16","-4","56"])], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"rect","rect",-108902628),cljs.core.PersistentHashMap.fromArrays([new cljs.core.Keyword(null,"y","y",-1757859776),new cljs.core.Keyword(null,"rx","rx",1627208482),new cljs.core.Keyword(null,"stroke","stroke",1741823555),new cljs.core.Keyword(null,"transform","transform",1381301764),new cljs.core.Keyword(null,"fill","fill",883462889),new cljs.core.Keyword(null,"stroke-linejoin","stroke-linejoin",-1810816406),new cljs.core.Keyword(null,"width","width",-384071477),new cljs.core.Keyword(null,"stroke-linecap","stroke-linecap",-1201103248),new cljs.core.Keyword(null,"stroke-width","stroke-width",716836435),new cljs.core.Keyword(null,"x","x",2099068185),new cljs.core.Keyword(null,"height","height",1025178622)],["100","8","currentColor","translate(300 -44) rotate(90)","none","round","176","round","16","84","56"])], null)], null));
@@ -65,12 +65,12 @@ return cljs.core.with_meta(new cljs.core.PersistentArrayMap(null, 3, [new cljs.c
 portfolio.ui.canvas.split.split_layout_vertically = (function portfolio$ui$canvas$split$split_layout_vertically(layout,path){
 return portfolio.ui.canvas.split.split_layout(layout,path,new cljs.core.Keyword(null,"rows","rows",850049680));
 });
-portfolio.ui.canvas.split.prepare_vertical_split_button = (function portfolio$ui$canvas$split$prepare_vertical_split_button(tool,state,p__45797){
-var map__45798 = p__45797;
-var map__45798__$1 = cljs.core.__destructure_map(map__45798);
-var pane_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45798__$1,new cljs.core.Keyword(null,"pane-path","pane-path",-316302892));
-var layout_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45798__$1,new cljs.core.Keyword(null,"layout-path","layout-path",-654991240));
-var layout = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45798__$1,new cljs.core.Keyword(null,"layout","layout",-2120940921));
+portfolio.ui.canvas.split.prepare_vertical_split_button = (function portfolio$ui$canvas$split$prepare_vertical_split_button(tool,state,p__46604){
+var map__46609 = p__46604;
+var map__46609__$1 = cljs.core.__destructure_map(map__46609);
+var pane_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46609__$1,new cljs.core.Keyword(null,"pane-path","pane-path",-316302892));
+var layout_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46609__$1,new cljs.core.Keyword(null,"layout-path","layout-path",-654991240));
+var layout = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46609__$1,new cljs.core.Keyword(null,"layout","layout",-2120940921));
 if(((cljs.core.not(new cljs.core.Keyword(null,"desktop-only?","desktop-only?",1436791130).cljs$core$IFn$_invoke$arity$1(tool))) || ((!(portfolio.ui.screen.small_screen_QMARK_(state)))))){
 return cljs.core.with_meta(new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"title","title",636505583),new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(tool),new cljs.core.Keyword(null,"icon","icon",1679606541),(function (){
 phosphor.icons.load_icon_BANG_(new cljs.core.Keyword("phosphor.regular","rows","phosphor.regular/rows",887091249),new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"svg","svg",856789142),new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"xmlns","xmlns",-1862095571),"http://www.w3.org/2000/svg",new cljs.core.Keyword(null,"viewBox","viewBox",-469489477),"0 0 256 256"], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"rect","rect",-108902628),new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"width","width",-384071477),"256",new cljs.core.Keyword(null,"height","height",1025178622),"256",new cljs.core.Keyword(null,"fill","fill",883462889),"none"], null)], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"rect","rect",-108902628),cljs.core.PersistentHashMap.fromArrays([new cljs.core.Keyword(null,"y","y",-1757859776),new cljs.core.Keyword(null,"rx","rx",1627208482),new cljs.core.Keyword(null,"stroke","stroke",1741823555),new cljs.core.Keyword(null,"fill","fill",883462889),new cljs.core.Keyword(null,"stroke-linejoin","stroke-linejoin",-1810816406),new cljs.core.Keyword(null,"width","width",-384071477),new cljs.core.Keyword(null,"stroke-linecap","stroke-linecap",-1201103248),new cljs.core.Keyword(null,"stroke-width","stroke-width",716836435),new cljs.core.Keyword(null,"x","x",2099068185),new cljs.core.Keyword(null,"height","height",1025178622)],["144","8","currentColor","none","round","176","round","16","40","56"])], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"rect","rect",-108902628),cljs.core.PersistentHashMap.fromArrays([new cljs.core.Keyword(null,"y","y",-1757859776),new cljs.core.Keyword(null,"rx","rx",1627208482),new cljs.core.Keyword(null,"stroke","stroke",1741823555),new cljs.core.Keyword(null,"fill","fill",883462889),new cljs.core.Keyword(null,"stroke-linejoin","stroke-linejoin",-1810816406),new cljs.core.Keyword(null,"width","width",-384071477),new cljs.core.Keyword(null,"stroke-linecap","stroke-linecap",-1201103248),new cljs.core.Keyword(null,"stroke-width","stroke-width",716836435),new cljs.core.Keyword(null,"x","x",2099068185),new cljs.core.Keyword(null,"height","height",1025178622)],["56","8","currentColor","none","round","176","round","16","40","56"])], null)], null));
@@ -89,8 +89,8 @@ portfolio.ui.canvas.split.create_split_vertically_tool = (function portfolio$ui$
 return cljs.core.with_meta(new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"id","id",-1388402092),new cljs.core.Keyword("canvas","split-vertically","canvas/split-vertically",92240264),new cljs.core.Keyword(null,"title","title",636505583),"Split vertically",new cljs.core.Keyword(null,"desktop-only?","desktop-only?",1436791130),new cljs.core.Keyword("canvas.split","desktop-only?","canvas.split/desktop-only?",-313616802).cljs$core$IFn$_invoke$arity$2(config,true)], null),portfolio.ui.canvas.split.vertical_impl);
 });
 portfolio.ui.canvas.split.prepare_button_group = (function portfolio$ui$canvas$split$prepare_button_group(tool,state,opt){
-return cljs.core.with_meta(new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"buttons","buttons",-1953831197),cljs.core.keep.cljs$core$IFn$_invoke$arity$2((function (p1__45813_SHARP_){
-return portfolio.ui.canvas.protocols.prepare_toolbar_button(p1__45813_SHARP_,state,opt);
+return cljs.core.with_meta(new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"buttons","buttons",-1953831197),cljs.core.keep.cljs$core$IFn$_invoke$arity$2((function (p1__46631_SHARP_){
+return portfolio.ui.canvas.protocols.prepare_toolbar_button(p1__46631_SHARP_,state,opt);
 }),new cljs.core.Keyword(null,"buttons","buttons",-1953831197).cljs$core$IFn$_invoke$arity$1(tool))], null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Symbol("portfolio.ui.canvas.protocols","render-toolbar-button","portfolio.ui.canvas.protocols/render-toolbar-button",214419771,null),new cljs.core.Var(function(){return portfolio.ui.components.canvas_toolbar_buttons.ButtonGroup;},new cljs.core.Symbol("portfolio.ui.components.canvas-toolbar-buttons","ButtonGroup","portfolio.ui.components.canvas-toolbar-buttons/ButtonGroup",-873134790,null),cljs.core.PersistentHashMap.fromArrays([new cljs.core.Keyword(null,"ns","ns",441598760),new cljs.core.Keyword(null,"name","name",1843675177),new cljs.core.Keyword(null,"file","file",-1269645878),new cljs.core.Keyword(null,"end-column","end-column",1425389514),new cljs.core.Keyword(null,"column","column",2078222095),new cljs.core.Keyword(null,"line","line",212345235),new cljs.core.Keyword(null,"end-line","end-line",1837326455),new cljs.core.Keyword(null,"arglists","arglists",1661989754),new cljs.core.Keyword(null,"doc","doc",1913296891),new cljs.core.Keyword(null,"test","test",577538877)],[new cljs.core.Symbol(null,"portfolio.ui.components.canvas-toolbar-buttons","portfolio.ui.components.canvas-toolbar-buttons",840330419,null),new cljs.core.Symbol(null,"ButtonGroup","ButtonGroup",-309978472,null),"portfolio/ui/components/canvas_toolbar_buttons.cljs",28,1,33,33,cljs.core.List.EMPTY,"",(cljs.core.truth_(portfolio.ui.components.canvas_toolbar_buttons.ButtonGroup)?portfolio.ui.components.canvas_toolbar_buttons.ButtonGroup.cljs$lang$test:null)]))], null));
 });
 portfolio.ui.canvas.split.create_split_tool = (function portfolio$ui$canvas$split$create_split_tool(config){
@@ -108,13 +108,13 @@ return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(layout,new cljs.core.Keywor
 return cljs.core.update_in.cljs$core$IFn$_invoke$arity$4(layout,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"xs","xs",649443341),cljs.core.first(path)], null),portfolio.ui.canvas.split.close_pane,cljs.core.rest(path));
 }
 });
-portfolio.ui.canvas.split.prepare_close_pane_button = (function portfolio$ui$canvas$split$prepare_close_pane_button(tool,_state,p__45831){
-var map__45832 = p__45831;
-var map__45832__$1 = cljs.core.__destructure_map(map__45832);
-var lol = map__45832__$1;
-var pane_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45832__$1,new cljs.core.Keyword(null,"pane-path","pane-path",-316302892));
-var layout_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45832__$1,new cljs.core.Keyword(null,"layout-path","layout-path",-654991240));
-var layout = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45832__$1,new cljs.core.Keyword(null,"layout","layout",-2120940921));
+portfolio.ui.canvas.split.prepare_close_pane_button = (function portfolio$ui$canvas$split$prepare_close_pane_button(tool,_state,p__46637){
+var map__46638 = p__46637;
+var map__46638__$1 = cljs.core.__destructure_map(map__46638);
+var lol = map__46638__$1;
+var pane_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46638__$1,new cljs.core.Keyword(null,"pane-path","pane-path",-316302892));
+var layout_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46638__$1,new cljs.core.Keyword(null,"layout-path","layout-path",-654991240));
+var layout = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46638__$1,new cljs.core.Keyword(null,"layout","layout",-2120940921));
 if(((((1) < cljs.core.count(cljs.core.remove.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"kind","kind",-717265803),cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.map_QMARK_,cljs.core.tree_seq(cljs.core.coll_QMARK_,cljs.core.identity,layout)))))) && (((0) < cljs.core.count(pane_path))))){
 return cljs.core.with_meta(new cljs.core.PersistentArrayMap(null, 4, [new cljs.core.Keyword(null,"title","title",636505583),new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(tool),new cljs.core.Keyword(null,"icon","icon",1679606541),(function (){
 phosphor.icons.load_icon_BANG_(new cljs.core.Keyword("phosphor.regular","x","phosphor.regular/x",1900447382),new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"svg","svg",856789142),new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"xmlns","xmlns",-1862095571),"http://www.w3.org/2000/svg",new cljs.core.Keyword(null,"viewBox","viewBox",-469489477),"0 0 256 256"], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"rect","rect",-108902628),new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"width","width",-384071477),"256",new cljs.core.Keyword(null,"height","height",1025178622),"256",new cljs.core.Keyword(null,"fill","fill",883462889),"none"], null)], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"line","line",212345235),new cljs.core.PersistentArrayMap(null, 8, [new cljs.core.Keyword(null,"x1","x1",-1863922247),"200",new cljs.core.Keyword(null,"y1","y1",589123466),"56",new cljs.core.Keyword(null,"x2","x2",-1362513475),"56",new cljs.core.Keyword(null,"y2","y2",-718691301),"200",new cljs.core.Keyword(null,"stroke","stroke",1741823555),"currentColor",new cljs.core.Keyword(null,"stroke-linecap","stroke-linecap",-1201103248),"round",new cljs.core.Keyword(null,"stroke-linejoin","stroke-linejoin",-1810816406),"round",new cljs.core.Keyword(null,"stroke-width","stroke-width",716836435),"16"], null)], null),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"line","line",212345235),new cljs.core.PersistentArrayMap(null, 8, [new cljs.core.Keyword(null,"x1","x1",-1863922247),"200",new cljs.core.Keyword(null,"y1","y1",589123466),"200",new cljs.core.Keyword(null,"x2","x2",-1362513475),"56",new cljs.core.Keyword(null,"y2","y2",-718691301),"56",new cljs.core.Keyword(null,"stroke","stroke",1741823555),"currentColor",new cljs.core.Keyword(null,"stroke-linecap","stroke-linecap",-1201103248),"round",new cljs.core.Keyword(null,"stroke-linejoin","stroke-linejoin",-1810816406),"round",new cljs.core.Keyword(null,"stroke-width","stroke-width",716836435),"16"], null)], null)], null));

@@ -23,8 +23,8 @@ devtools.prefs.set_prefs_BANG_(cljs.core.deref(devtools.prefs._STAR_current_conf
 return devtools.prefs._STAR_current_config_STAR_;
 });
 devtools.prefs.pref = (function devtools$prefs$pref(key){
-var G__32418 = devtools.prefs.get_prefs();
-return (key.cljs$core$IFn$_invoke$arity$1 ? key.cljs$core$IFn$_invoke$arity$1(G__32418) : key.call(null, G__32418));
+var G__32496 = devtools.prefs.get_prefs();
+return (key.cljs$core$IFn$_invoke$arity$1 ? key.cljs$core$IFn$_invoke$arity$1(G__32496) : key.call(null, G__32496));
 });
 devtools.prefs.set_pref_BANG_ = (function devtools$prefs$set_pref_BANG_(key,val){
 return devtools.prefs.set_prefs_BANG_(cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(devtools.prefs.get_prefs(),key,val));
@@ -34,14 +34,14 @@ return devtools.prefs.set_prefs_BANG_(cljs.core.merge.cljs$core$IFn$_invoke$arit
 });
 devtools.prefs.update_pref_BANG_ = (function devtools$prefs$update_pref_BANG_(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___32499 = arguments.length;
-var i__5727__auto___32500 = (0);
+var len__5726__auto___32533 = arguments.length;
+var i__5727__auto___32535 = (0);
 while(true){
-if((i__5727__auto___32500 < len__5726__auto___32499)){
-args__5732__auto__.push((arguments[i__5727__auto___32500]));
+if((i__5727__auto___32535 < len__5726__auto___32533)){
+args__5732__auto__.push((arguments[i__5727__auto___32535]));
 
-var G__32502 = (i__5727__auto___32500 + (1));
-i__5727__auto___32500 = G__32502;
+var G__32538 = (i__5727__auto___32535 + (1));
+i__5727__auto___32535 = G__32538;
 continue;
 } else {
 }
@@ -60,13 +60,13 @@ return devtools.prefs.set_pref_BANG_(key,new_val);
 (devtools.prefs.update_pref_BANG_.cljs$lang$maxFixedArity = (2));
 
 /** @this {Function} */
-(devtools.prefs.update_pref_BANG_.cljs$lang$applyTo = (function (seq32428){
-var G__32429 = cljs.core.first(seq32428);
-var seq32428__$1 = cljs.core.next(seq32428);
-var G__32430 = cljs.core.first(seq32428__$1);
-var seq32428__$2 = cljs.core.next(seq32428__$1);
+(devtools.prefs.update_pref_BANG_.cljs$lang$applyTo = (function (seq32502){
+var G__32503 = cljs.core.first(seq32502);
+var seq32502__$1 = cljs.core.next(seq32502);
+var G__32504 = cljs.core.first(seq32502__$1);
+var seq32502__$2 = cljs.core.next(seq32502__$1);
 var self__5711__auto__ = this;
-return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__32429,G__32430,seq32428__$2);
+return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__32503,G__32504,seq32502__$2);
 }));
 
 

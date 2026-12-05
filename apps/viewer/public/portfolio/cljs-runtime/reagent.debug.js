@@ -9,46 +9,46 @@ if((typeof reagent !== 'undefined') && (typeof reagent.debug !== 'undefined') &&
 } else {
 reagent.debug.track_console = (function (){var o = ({});
 (o.warn = (function() { 
-var G__32091__delegate = function (args){
+var G__42281__delegate = function (args){
 return cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(reagent.debug.warnings,cljs.core.update_in,new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"warn","warn",-436710552)], null),cljs.core.conj,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.str,args)], 0));
 };
-var G__32091 = function (var_args){
+var G__42281 = function (var_args){
 var args = null;
 if (arguments.length > 0) {
-var G__32092__i = 0, G__32092__a = new Array(arguments.length -  0);
-while (G__32092__i < G__32092__a.length) {G__32092__a[G__32092__i] = arguments[G__32092__i + 0]; ++G__32092__i;}
-  args = new cljs.core.IndexedSeq(G__32092__a,0,null);
+var G__42282__i = 0, G__42282__a = new Array(arguments.length -  0);
+while (G__42282__i < G__42282__a.length) {G__42282__a[G__42282__i] = arguments[G__42282__i + 0]; ++G__42282__i;}
+  args = new cljs.core.IndexedSeq(G__42282__a,0,null);
 } 
-return G__32091__delegate.call(this,args);};
-G__32091.cljs$lang$maxFixedArity = 0;
-G__32091.cljs$lang$applyTo = (function (arglist__32093){
-var args = cljs.core.seq(arglist__32093);
-return G__32091__delegate(args);
+return G__42281__delegate.call(this,args);};
+G__42281.cljs$lang$maxFixedArity = 0;
+G__42281.cljs$lang$applyTo = (function (arglist__42283){
+var args = cljs.core.seq(arglist__42283);
+return G__42281__delegate(args);
 });
-G__32091.cljs$core$IFn$_invoke$arity$variadic = G__32091__delegate;
-return G__32091;
+G__42281.cljs$core$IFn$_invoke$arity$variadic = G__42281__delegate;
+return G__42281;
 })()
 );
 
 (o.error = (function() { 
-var G__32094__delegate = function (args){
+var G__42284__delegate = function (args){
 return cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(reagent.debug.warnings,cljs.core.update_in,new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"error","error",-978969032)], null),cljs.core.conj,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.apply.cljs$core$IFn$_invoke$arity$2(cljs.core.str,args)], 0));
 };
-var G__32094 = function (var_args){
+var G__42284 = function (var_args){
 var args = null;
 if (arguments.length > 0) {
-var G__32095__i = 0, G__32095__a = new Array(arguments.length -  0);
-while (G__32095__i < G__32095__a.length) {G__32095__a[G__32095__i] = arguments[G__32095__i + 0]; ++G__32095__i;}
-  args = new cljs.core.IndexedSeq(G__32095__a,0,null);
+var G__42285__i = 0, G__42285__a = new Array(arguments.length -  0);
+while (G__42285__i < G__42285__a.length) {G__42285__a[G__42285__i] = arguments[G__42285__i + 0]; ++G__42285__i;}
+  args = new cljs.core.IndexedSeq(G__42285__a,0,null);
 } 
-return G__32094__delegate.call(this,args);};
-G__32094.cljs$lang$maxFixedArity = 0;
-G__32094.cljs$lang$applyTo = (function (arglist__32096){
-var args = cljs.core.seq(arglist__32096);
-return G__32094__delegate(args);
+return G__42284__delegate.call(this,args);};
+G__42284.cljs$lang$maxFixedArity = 0;
+G__42284.cljs$lang$applyTo = (function (arglist__42286){
+var args = cljs.core.seq(arglist__42286);
+return G__42284__delegate(args);
 });
-G__32094.cljs$core$IFn$_invoke$arity$variadic = G__32094__delegate;
-return G__32094;
+G__42284.cljs$core$IFn$_invoke$arity$variadic = G__42284__delegate;
+return G__42284;
 })()
 );
 

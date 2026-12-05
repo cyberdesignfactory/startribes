@@ -17,26 +17,26 @@ return new cljs.core.Keyword("phosphor.regular","brackets-square","phosphor.regu
 return null;
 }
 }),new cljs.core.Symbol("portfolio.ui.canvas.protocols","prepare-pane","portfolio.ui.canvas.protocols/prepare-pane",351871543,null),(function (_,f,state,view,ctx){
-var G__45688 = state;
-var G__45689 = view;
-var G__45690 = (function (){var G__45691 = ctx;
+var G__46310 = state;
+var G__46311 = view;
+var G__46312 = (function (){var G__46313 = ctx;
 if(cljs.core.not(portfolio.ui.canvas.code.show_code_QMARK_(state,tool,ctx))){
-return cljs.core.update.cljs$core$IFn$_invoke$arity$3(G__45691,new cljs.core.Keyword(null,"scenes","scenes",-425219404),(function (scenes){
-return cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__45683_SHARP_){
-return cljs.core.dissoc.cljs$core$IFn$_invoke$arity$2(p1__45683_SHARP_,new cljs.core.Keyword(null,"code","code",1586293142));
+return cljs.core.update.cljs$core$IFn$_invoke$arity$3(G__46313,new cljs.core.Keyword(null,"scenes","scenes",-425219404),(function (scenes){
+return cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__46304_SHARP_){
+return cljs.core.dissoc.cljs$core$IFn$_invoke$arity$2(p1__46304_SHARP_,new cljs.core.Keyword(null,"code","code",1586293142));
 }),scenes);
 }));
 } else {
-return G__45691;
+return G__46313;
 }
 })();
-return (f.cljs$core$IFn$_invoke$arity$3 ? f.cljs$core$IFn$_invoke$arity$3(G__45688,G__45689,G__45690) : f.call(null, G__45688,G__45689,G__45690));
+return (f.cljs$core$IFn$_invoke$arity$3 ? f.cljs$core$IFn$_invoke$arity$3(G__46310,G__46311,G__46312) : f.call(null, G__46310,G__46311,G__46312));
 }),new cljs.core.Symbol("portfolio.ui.canvas.protocols","prepare-view","portfolio.ui.canvas.protocols/prepare-view",-765650856,null),(function (_,f,state,location,view){
-var G__45692 = (f.cljs$core$IFn$_invoke$arity$3 ? f.cljs$core$IFn$_invoke$arity$3(state,location,view) : f.call(null, state,location,view));
+var G__46320 = (f.cljs$core$IFn$_invoke$arity$3 ? f.cljs$core$IFn$_invoke$arity$3(state,location,view) : f.call(null, state,location,view));
 if(cljs.core.not(portfolio.ui.canvas.code.show_code_QMARK_(state,tool,new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"pane-id","pane-id",28980857),new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(view)], null)))){
-return cljs.core.dissoc.cljs$core$IFn$_invoke$arity$2(G__45692,new cljs.core.Keyword(null,"code","code",1586293142));
+return cljs.core.dissoc.cljs$core$IFn$_invoke$arity$2(G__46320,new cljs.core.Keyword(null,"code","code",1586293142));
 } else {
-return G__45692;
+return G__46320;
 }
 })], null));
 });

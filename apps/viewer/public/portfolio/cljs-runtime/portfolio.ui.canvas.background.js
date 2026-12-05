@@ -1,24 +1,24 @@
 goog.provide('portfolio.ui.canvas.background');
 portfolio.ui.canvas.background.default_options = new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"id","id",-1388402092),new cljs.core.Keyword(null,"light-mode","light-mode",-1650913509),new cljs.core.Keyword(null,"title","title",636505583),"Light (.light-mode)",new cljs.core.Keyword(null,"value","value",305978217),new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword("background","background-color","background/background-color",1902638780),"#fff",new cljs.core.Keyword("background","document-class","background/document-class",-2052010975),"light-mode",new cljs.core.Keyword("background","body-class","background/body-class",181741863),"light-mode"], null)], null),new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"id","id",-1388402092),new cljs.core.Keyword(null,"dark-mode","dark-mode",491620517),new cljs.core.Keyword(null,"title","title",636505583),"Dark (.dark-mode)",new cljs.core.Keyword(null,"value","value",305978217),new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword("background","background-color","background/background-color",1902638780),"#111111",new cljs.core.Keyword("background","document-class","background/document-class",-2052010975),"dark-mode",new cljs.core.Keyword("background","body-class","background/body-class",181741863),"dark-mode"], null)], null)], null);
-portfolio.ui.canvas.background.prepare_canvas = (function portfolio$ui$canvas$background$prepare_canvas(data,el,p__46193){
-var map__46194 = p__46193;
-var map__46194__$1 = cljs.core.__destructure_map(map__46194);
-var background_color = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46194__$1,new cljs.core.Keyword("background","background-color","background/background-color",1902638780));
-var body_class = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46194__$1,new cljs.core.Keyword("background","body-class","background/body-class",181741863));
-var document_class = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46194__$1,new cljs.core.Keyword("background","document-class","background/document-class",-2052010975));
-var document_data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46194__$1,new cljs.core.Keyword("background","document-data","background/document-data",-1861116962));
+portfolio.ui.canvas.background.prepare_canvas = (function portfolio$ui$canvas$background$prepare_canvas(data,el,p__46805){
+var map__46806 = p__46805;
+var map__46806__$1 = cljs.core.__destructure_map(map__46806);
+var background_color = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46806__$1,new cljs.core.Keyword("background","background-color","background/background-color",1902638780));
+var body_class = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46806__$1,new cljs.core.Keyword("background","body-class","background/body-class",181741863));
+var document_class = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46806__$1,new cljs.core.Keyword("background","document-class","background/document-class",-2052010975));
+var document_data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46806__$1,new cljs.core.Keyword("background","document-data","background/document-data",-1861116962));
 (portfolio.ui.components.canvas.get_iframe(el).style.backgroundColor = background_color);
 
 var body = portfolio.ui.components.canvas.get_iframe_body(el);
-var seq__46206 = cljs.core.seq(new cljs.core.Keyword(null,"options","options",99638489).cljs$core$IFn$_invoke$arity$1(data));
-var chunk__46207 = null;
-var count__46208 = (0);
-var i__46209 = (0);
+var seq__46811 = cljs.core.seq(new cljs.core.Keyword(null,"options","options",99638489).cljs$core$IFn$_invoke$arity$1(data));
+var chunk__46812 = null;
+var count__46813 = (0);
+var i__46814 = (0);
 while(true){
-if((i__46209 < count__46208)){
-var map__46426 = chunk__46207.cljs$core$IIndexed$_nth$arity$2(null, i__46209);
-var map__46426__$1 = cljs.core.__destructure_map(map__46426);
-var value = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46426__$1,new cljs.core.Keyword(null,"value","value",305978217));
+if((i__46814 < count__46813)){
+var map__46940 = chunk__46812.cljs$core$IIndexed$_nth$arity$2(null, i__46814);
+var map__46940__$1 = cljs.core.__destructure_map(map__46940);
+var value = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46940__$1,new cljs.core.Keyword(null,"value","value",305978217));
 if(cljs.core.empty_QMARK_(new cljs.core.Keyword("background","body-class","background/body-class",181741863).cljs$core$IFn$_invoke$arity$1(value))){
 } else {
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(body_class,new cljs.core.Keyword("background","body-class","background/body-class",181741863).cljs$core$IFn$_invoke$arity$1(value))){
@@ -38,57 +38,57 @@ body.parentNode.classList.remove(new cljs.core.Keyword("background","document-cl
 }
 
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword("background","document-data","background/document-data",-1861116962).cljs$core$IFn$_invoke$arity$1(value),document_data)){
-var seq__46428_46590 = cljs.core.seq(new cljs.core.Keyword("background","document-data","background/document-data",-1861116962).cljs$core$IFn$_invoke$arity$1(value));
-var chunk__46429_46591 = null;
-var count__46430_46592 = (0);
-var i__46431_46593 = (0);
+var seq__46949_47091 = cljs.core.seq(new cljs.core.Keyword("background","document-data","background/document-data",-1861116962).cljs$core$IFn$_invoke$arity$1(value));
+var chunk__46950_47092 = null;
+var count__46951_47093 = (0);
+var i__46952_47094 = (0);
 while(true){
-if((i__46431_46593 < count__46430_46592)){
-var vec__46444_46594 = chunk__46429_46591.cljs$core$IIndexed$_nth$arity$2(null, i__46431_46593);
-var k_46595 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46444_46594,(0),null);
-var v_46596 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46444_46594,(1),null);
-body.parentNode.setAttribute(["data-",cljs.core.name(k_46595)].join(''),cljs.core.str.cljs$core$IFn$_invoke$arity$1(v_46596));
+if((i__46952_47094 < count__46951_47093)){
+var vec__46968_47096 = chunk__46950_47092.cljs$core$IIndexed$_nth$arity$2(null, i__46952_47094);
+var k_47097 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46968_47096,(0),null);
+var v_47098 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46968_47096,(1),null);
+body.parentNode.setAttribute(["data-",cljs.core.name(k_47097)].join(''),cljs.core.str.cljs$core$IFn$_invoke$arity$1(v_47098));
 
 
-var G__46600 = seq__46428_46590;
-var G__46601 = chunk__46429_46591;
-var G__46602 = count__46430_46592;
-var G__46603 = (i__46431_46593 + (1));
-seq__46428_46590 = G__46600;
-chunk__46429_46591 = G__46601;
-count__46430_46592 = G__46602;
-i__46431_46593 = G__46603;
+var G__47102 = seq__46949_47091;
+var G__47103 = chunk__46950_47092;
+var G__47104 = count__46951_47093;
+var G__47105 = (i__46952_47094 + (1));
+seq__46949_47091 = G__47102;
+chunk__46950_47092 = G__47103;
+count__46951_47093 = G__47104;
+i__46952_47094 = G__47105;
 continue;
 } else {
-var temp__5823__auto___46604 = cljs.core.seq(seq__46428_46590);
-if(temp__5823__auto___46604){
-var seq__46428_46605__$1 = temp__5823__auto___46604;
-if(cljs.core.chunked_seq_QMARK_(seq__46428_46605__$1)){
-var c__5525__auto___46606 = cljs.core.chunk_first(seq__46428_46605__$1);
-var G__46607 = cljs.core.chunk_rest(seq__46428_46605__$1);
-var G__46608 = c__5525__auto___46606;
-var G__46609 = cljs.core.count(c__5525__auto___46606);
-var G__46610 = (0);
-seq__46428_46590 = G__46607;
-chunk__46429_46591 = G__46608;
-count__46430_46592 = G__46609;
-i__46431_46593 = G__46610;
+var temp__5823__auto___47106 = cljs.core.seq(seq__46949_47091);
+if(temp__5823__auto___47106){
+var seq__46949_47107__$1 = temp__5823__auto___47106;
+if(cljs.core.chunked_seq_QMARK_(seq__46949_47107__$1)){
+var c__5525__auto___47108 = cljs.core.chunk_first(seq__46949_47107__$1);
+var G__47117 = cljs.core.chunk_rest(seq__46949_47107__$1);
+var G__47118 = c__5525__auto___47108;
+var G__47119 = cljs.core.count(c__5525__auto___47108);
+var G__47120 = (0);
+seq__46949_47091 = G__47117;
+chunk__46950_47092 = G__47118;
+count__46951_47093 = G__47119;
+i__46952_47094 = G__47120;
 continue;
 } else {
-var vec__46455_46611 = cljs.core.first(seq__46428_46605__$1);
-var k_46612 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46455_46611,(0),null);
-var v_46613 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46455_46611,(1),null);
-body.parentNode.setAttribute(["data-",cljs.core.name(k_46612)].join(''),cljs.core.str.cljs$core$IFn$_invoke$arity$1(v_46613));
+var vec__46972_47121 = cljs.core.first(seq__46949_47107__$1);
+var k_47122 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46972_47121,(0),null);
+var v_47123 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46972_47121,(1),null);
+body.parentNode.setAttribute(["data-",cljs.core.name(k_47122)].join(''),cljs.core.str.cljs$core$IFn$_invoke$arity$1(v_47123));
 
 
-var G__46614 = cljs.core.next(seq__46428_46605__$1);
-var G__46615 = null;
-var G__46616 = (0);
-var G__46617 = (0);
-seq__46428_46590 = G__46614;
-chunk__46429_46591 = G__46615;
-count__46430_46592 = G__46616;
-i__46431_46593 = G__46617;
+var G__47124 = cljs.core.next(seq__46949_47107__$1);
+var G__47125 = null;
+var G__47126 = (0);
+var G__47127 = (0);
+seq__46949_47091 = G__47124;
+chunk__46950_47092 = G__47125;
+count__46951_47093 = G__47126;
+i__46952_47094 = G__47127;
 continue;
 }
 } else {
@@ -97,57 +97,57 @@ continue;
 break;
 }
 } else {
-var seq__46459_46618 = cljs.core.seq(cljs.core.apply.cljs$core$IFn$_invoke$arity$3(cljs.core.dissoc,new cljs.core.Keyword("background","document-data","background/document-data",-1861116962).cljs$core$IFn$_invoke$arity$1(value),cljs.core.keys(document_data)));
-var chunk__46460_46619 = null;
-var count__46461_46620 = (0);
-var i__46462_46621 = (0);
+var seq__46979_47128 = cljs.core.seq(cljs.core.apply.cljs$core$IFn$_invoke$arity$3(cljs.core.dissoc,new cljs.core.Keyword("background","document-data","background/document-data",-1861116962).cljs$core$IFn$_invoke$arity$1(value),cljs.core.keys(document_data)));
+var chunk__46980_47129 = null;
+var count__46981_47130 = (0);
+var i__46982_47131 = (0);
 while(true){
-if((i__46462_46621 < count__46461_46620)){
-var vec__46481_46622 = chunk__46460_46619.cljs$core$IIndexed$_nth$arity$2(null, i__46462_46621);
-var k_46623 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46481_46622,(0),null);
-var v_46624 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46481_46622,(1),null);
-body.parentNode.removeAttribute(["data-",cljs.core.name(k_46623)].join(''));
+if((i__46982_47131 < count__46981_47130)){
+var vec__46992_47132 = chunk__46980_47129.cljs$core$IIndexed$_nth$arity$2(null, i__46982_47131);
+var k_47133 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46992_47132,(0),null);
+var v_47134 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46992_47132,(1),null);
+body.parentNode.removeAttribute(["data-",cljs.core.name(k_47133)].join(''));
 
 
-var G__46626 = seq__46459_46618;
-var G__46627 = chunk__46460_46619;
-var G__46628 = count__46461_46620;
-var G__46629 = (i__46462_46621 + (1));
-seq__46459_46618 = G__46626;
-chunk__46460_46619 = G__46627;
-count__46461_46620 = G__46628;
-i__46462_46621 = G__46629;
+var G__47135 = seq__46979_47128;
+var G__47136 = chunk__46980_47129;
+var G__47137 = count__46981_47130;
+var G__47138 = (i__46982_47131 + (1));
+seq__46979_47128 = G__47135;
+chunk__46980_47129 = G__47136;
+count__46981_47130 = G__47137;
+i__46982_47131 = G__47138;
 continue;
 } else {
-var temp__5823__auto___46630 = cljs.core.seq(seq__46459_46618);
-if(temp__5823__auto___46630){
-var seq__46459_46631__$1 = temp__5823__auto___46630;
-if(cljs.core.chunked_seq_QMARK_(seq__46459_46631__$1)){
-var c__5525__auto___46633 = cljs.core.chunk_first(seq__46459_46631__$1);
-var G__46634 = cljs.core.chunk_rest(seq__46459_46631__$1);
-var G__46635 = c__5525__auto___46633;
-var G__46636 = cljs.core.count(c__5525__auto___46633);
-var G__46637 = (0);
-seq__46459_46618 = G__46634;
-chunk__46460_46619 = G__46635;
-count__46461_46620 = G__46636;
-i__46462_46621 = G__46637;
+var temp__5823__auto___47139 = cljs.core.seq(seq__46979_47128);
+if(temp__5823__auto___47139){
+var seq__46979_47140__$1 = temp__5823__auto___47139;
+if(cljs.core.chunked_seq_QMARK_(seq__46979_47140__$1)){
+var c__5525__auto___47141 = cljs.core.chunk_first(seq__46979_47140__$1);
+var G__47142 = cljs.core.chunk_rest(seq__46979_47140__$1);
+var G__47143 = c__5525__auto___47141;
+var G__47144 = cljs.core.count(c__5525__auto___47141);
+var G__47145 = (0);
+seq__46979_47128 = G__47142;
+chunk__46980_47129 = G__47143;
+count__46981_47130 = G__47144;
+i__46982_47131 = G__47145;
 continue;
 } else {
-var vec__46491_46638 = cljs.core.first(seq__46459_46631__$1);
-var k_46639 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46491_46638,(0),null);
-var v_46640 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46491_46638,(1),null);
-body.parentNode.removeAttribute(["data-",cljs.core.name(k_46639)].join(''));
+var vec__47000_47146 = cljs.core.first(seq__46979_47140__$1);
+var k_47147 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47000_47146,(0),null);
+var v_47148 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47000_47146,(1),null);
+body.parentNode.removeAttribute(["data-",cljs.core.name(k_47147)].join(''));
 
 
-var G__46641 = cljs.core.next(seq__46459_46631__$1);
-var G__46642 = null;
-var G__46643 = (0);
-var G__46644 = (0);
-seq__46459_46618 = G__46641;
-chunk__46460_46619 = G__46642;
-count__46461_46620 = G__46643;
-i__46462_46621 = G__46644;
+var G__47156 = cljs.core.next(seq__46979_47140__$1);
+var G__47157 = null;
+var G__47158 = (0);
+var G__47159 = (0);
+seq__46979_47128 = G__47156;
+chunk__46980_47129 = G__47157;
+count__46981_47130 = G__47158;
+i__46982_47131 = G__47159;
 continue;
 }
 } else {
@@ -158,34 +158,34 @@ break;
 }
 
 
-var G__46645 = seq__46206;
-var G__46646 = chunk__46207;
-var G__46647 = count__46208;
-var G__46648 = (i__46209 + (1));
-seq__46206 = G__46645;
-chunk__46207 = G__46646;
-count__46208 = G__46647;
-i__46209 = G__46648;
+var G__47160 = seq__46811;
+var G__47161 = chunk__46812;
+var G__47162 = count__46813;
+var G__47163 = (i__46814 + (1));
+seq__46811 = G__47160;
+chunk__46812 = G__47161;
+count__46813 = G__47162;
+i__46814 = G__47163;
 continue;
 } else {
-var temp__5823__auto__ = cljs.core.seq(seq__46206);
+var temp__5823__auto__ = cljs.core.seq(seq__46811);
 if(temp__5823__auto__){
-var seq__46206__$1 = temp__5823__auto__;
-if(cljs.core.chunked_seq_QMARK_(seq__46206__$1)){
-var c__5525__auto__ = cljs.core.chunk_first(seq__46206__$1);
-var G__46649 = cljs.core.chunk_rest(seq__46206__$1);
-var G__46650 = c__5525__auto__;
-var G__46651 = cljs.core.count(c__5525__auto__);
-var G__46652 = (0);
-seq__46206 = G__46649;
-chunk__46207 = G__46650;
-count__46208 = G__46651;
-i__46209 = G__46652;
+var seq__46811__$1 = temp__5823__auto__;
+if(cljs.core.chunked_seq_QMARK_(seq__46811__$1)){
+var c__5525__auto__ = cljs.core.chunk_first(seq__46811__$1);
+var G__47165 = cljs.core.chunk_rest(seq__46811__$1);
+var G__47166 = c__5525__auto__;
+var G__47167 = cljs.core.count(c__5525__auto__);
+var G__47168 = (0);
+seq__46811 = G__47165;
+chunk__46812 = G__47166;
+count__46813 = G__47167;
+i__46814 = G__47168;
 continue;
 } else {
-var map__46499 = cljs.core.first(seq__46206__$1);
-var map__46499__$1 = cljs.core.__destructure_map(map__46499);
-var value = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46499__$1,new cljs.core.Keyword(null,"value","value",305978217));
+var map__47013 = cljs.core.first(seq__46811__$1);
+var map__47013__$1 = cljs.core.__destructure_map(map__47013);
+var value = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__47013__$1,new cljs.core.Keyword(null,"value","value",305978217));
 if(cljs.core.empty_QMARK_(new cljs.core.Keyword("background","body-class","background/body-class",181741863).cljs$core$IFn$_invoke$arity$1(value))){
 } else {
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(body_class,new cljs.core.Keyword("background","body-class","background/body-class",181741863).cljs$core$IFn$_invoke$arity$1(value))){
@@ -205,57 +205,57 @@ body.parentNode.classList.remove(new cljs.core.Keyword("background","document-cl
 }
 
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword("background","document-data","background/document-data",-1861116962).cljs$core$IFn$_invoke$arity$1(value),document_data)){
-var seq__46501_46653 = cljs.core.seq(new cljs.core.Keyword("background","document-data","background/document-data",-1861116962).cljs$core$IFn$_invoke$arity$1(value));
-var chunk__46502_46654 = null;
-var count__46503_46655 = (0);
-var i__46504_46656 = (0);
+var seq__47014_47180 = cljs.core.seq(new cljs.core.Keyword("background","document-data","background/document-data",-1861116962).cljs$core$IFn$_invoke$arity$1(value));
+var chunk__47015_47181 = null;
+var count__47016_47182 = (0);
+var i__47017_47183 = (0);
 while(true){
-if((i__46504_46656 < count__46503_46655)){
-var vec__46517_46657 = chunk__46502_46654.cljs$core$IIndexed$_nth$arity$2(null, i__46504_46656);
-var k_46658 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46517_46657,(0),null);
-var v_46659 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46517_46657,(1),null);
-body.parentNode.setAttribute(["data-",cljs.core.name(k_46658)].join(''),cljs.core.str.cljs$core$IFn$_invoke$arity$1(v_46659));
+if((i__47017_47183 < count__47016_47182)){
+var vec__47033_47187 = chunk__47015_47181.cljs$core$IIndexed$_nth$arity$2(null, i__47017_47183);
+var k_47188 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47033_47187,(0),null);
+var v_47189 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47033_47187,(1),null);
+body.parentNode.setAttribute(["data-",cljs.core.name(k_47188)].join(''),cljs.core.str.cljs$core$IFn$_invoke$arity$1(v_47189));
 
 
-var G__46660 = seq__46501_46653;
-var G__46661 = chunk__46502_46654;
-var G__46662 = count__46503_46655;
-var G__46663 = (i__46504_46656 + (1));
-seq__46501_46653 = G__46660;
-chunk__46502_46654 = G__46661;
-count__46503_46655 = G__46662;
-i__46504_46656 = G__46663;
+var G__47190 = seq__47014_47180;
+var G__47191 = chunk__47015_47181;
+var G__47192 = count__47016_47182;
+var G__47193 = (i__47017_47183 + (1));
+seq__47014_47180 = G__47190;
+chunk__47015_47181 = G__47191;
+count__47016_47182 = G__47192;
+i__47017_47183 = G__47193;
 continue;
 } else {
-var temp__5823__auto___46664__$1 = cljs.core.seq(seq__46501_46653);
-if(temp__5823__auto___46664__$1){
-var seq__46501_46665__$1 = temp__5823__auto___46664__$1;
-if(cljs.core.chunked_seq_QMARK_(seq__46501_46665__$1)){
-var c__5525__auto___46666 = cljs.core.chunk_first(seq__46501_46665__$1);
-var G__46667 = cljs.core.chunk_rest(seq__46501_46665__$1);
-var G__46668 = c__5525__auto___46666;
-var G__46669 = cljs.core.count(c__5525__auto___46666);
-var G__46670 = (0);
-seq__46501_46653 = G__46667;
-chunk__46502_46654 = G__46668;
-count__46503_46655 = G__46669;
-i__46504_46656 = G__46670;
+var temp__5823__auto___47194__$1 = cljs.core.seq(seq__47014_47180);
+if(temp__5823__auto___47194__$1){
+var seq__47014_47195__$1 = temp__5823__auto___47194__$1;
+if(cljs.core.chunked_seq_QMARK_(seq__47014_47195__$1)){
+var c__5525__auto___47196 = cljs.core.chunk_first(seq__47014_47195__$1);
+var G__47197 = cljs.core.chunk_rest(seq__47014_47195__$1);
+var G__47198 = c__5525__auto___47196;
+var G__47199 = cljs.core.count(c__5525__auto___47196);
+var G__47200 = (0);
+seq__47014_47180 = G__47197;
+chunk__47015_47181 = G__47198;
+count__47016_47182 = G__47199;
+i__47017_47183 = G__47200;
 continue;
 } else {
-var vec__46526_46671 = cljs.core.first(seq__46501_46665__$1);
-var k_46672 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46526_46671,(0),null);
-var v_46673 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46526_46671,(1),null);
-body.parentNode.setAttribute(["data-",cljs.core.name(k_46672)].join(''),cljs.core.str.cljs$core$IFn$_invoke$arity$1(v_46673));
+var vec__47045_47201 = cljs.core.first(seq__47014_47195__$1);
+var k_47202 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47045_47201,(0),null);
+var v_47203 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47045_47201,(1),null);
+body.parentNode.setAttribute(["data-",cljs.core.name(k_47202)].join(''),cljs.core.str.cljs$core$IFn$_invoke$arity$1(v_47203));
 
 
-var G__46674 = cljs.core.next(seq__46501_46665__$1);
-var G__46675 = null;
-var G__46676 = (0);
-var G__46677 = (0);
-seq__46501_46653 = G__46674;
-chunk__46502_46654 = G__46675;
-count__46503_46655 = G__46676;
-i__46504_46656 = G__46677;
+var G__47204 = cljs.core.next(seq__47014_47195__$1);
+var G__47205 = null;
+var G__47206 = (0);
+var G__47207 = (0);
+seq__47014_47180 = G__47204;
+chunk__47015_47181 = G__47205;
+count__47016_47182 = G__47206;
+i__47017_47183 = G__47207;
 continue;
 }
 } else {
@@ -264,57 +264,57 @@ continue;
 break;
 }
 } else {
-var seq__46529_46678 = cljs.core.seq(cljs.core.apply.cljs$core$IFn$_invoke$arity$3(cljs.core.dissoc,new cljs.core.Keyword("background","document-data","background/document-data",-1861116962).cljs$core$IFn$_invoke$arity$1(value),cljs.core.keys(document_data)));
-var chunk__46530_46679 = null;
-var count__46531_46680 = (0);
-var i__46532_46681 = (0);
+var seq__47049_47208 = cljs.core.seq(cljs.core.apply.cljs$core$IFn$_invoke$arity$3(cljs.core.dissoc,new cljs.core.Keyword("background","document-data","background/document-data",-1861116962).cljs$core$IFn$_invoke$arity$1(value),cljs.core.keys(document_data)));
+var chunk__47050_47209 = null;
+var count__47051_47210 = (0);
+var i__47052_47211 = (0);
 while(true){
-if((i__46532_46681 < count__46531_46680)){
-var vec__46563_46682 = chunk__46530_46679.cljs$core$IIndexed$_nth$arity$2(null, i__46532_46681);
-var k_46683 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46563_46682,(0),null);
-var v_46684 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46563_46682,(1),null);
-body.parentNode.removeAttribute(["data-",cljs.core.name(k_46683)].join(''));
+if((i__47052_47211 < count__47051_47210)){
+var vec__47071_47212 = chunk__47050_47209.cljs$core$IIndexed$_nth$arity$2(null, i__47052_47211);
+var k_47213 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47071_47212,(0),null);
+var v_47214 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47071_47212,(1),null);
+body.parentNode.removeAttribute(["data-",cljs.core.name(k_47213)].join(''));
 
 
-var G__46685 = seq__46529_46678;
-var G__46686 = chunk__46530_46679;
-var G__46687 = count__46531_46680;
-var G__46688 = (i__46532_46681 + (1));
-seq__46529_46678 = G__46685;
-chunk__46530_46679 = G__46686;
-count__46531_46680 = G__46687;
-i__46532_46681 = G__46688;
+var G__47217 = seq__47049_47208;
+var G__47218 = chunk__47050_47209;
+var G__47219 = count__47051_47210;
+var G__47220 = (i__47052_47211 + (1));
+seq__47049_47208 = G__47217;
+chunk__47050_47209 = G__47218;
+count__47051_47210 = G__47219;
+i__47052_47211 = G__47220;
 continue;
 } else {
-var temp__5823__auto___46689__$1 = cljs.core.seq(seq__46529_46678);
-if(temp__5823__auto___46689__$1){
-var seq__46529_46690__$1 = temp__5823__auto___46689__$1;
-if(cljs.core.chunked_seq_QMARK_(seq__46529_46690__$1)){
-var c__5525__auto___46691 = cljs.core.chunk_first(seq__46529_46690__$1);
-var G__46692 = cljs.core.chunk_rest(seq__46529_46690__$1);
-var G__46693 = c__5525__auto___46691;
-var G__46694 = cljs.core.count(c__5525__auto___46691);
-var G__46695 = (0);
-seq__46529_46678 = G__46692;
-chunk__46530_46679 = G__46693;
-count__46531_46680 = G__46694;
-i__46532_46681 = G__46695;
+var temp__5823__auto___47221__$1 = cljs.core.seq(seq__47049_47208);
+if(temp__5823__auto___47221__$1){
+var seq__47049_47222__$1 = temp__5823__auto___47221__$1;
+if(cljs.core.chunked_seq_QMARK_(seq__47049_47222__$1)){
+var c__5525__auto___47223 = cljs.core.chunk_first(seq__47049_47222__$1);
+var G__47225 = cljs.core.chunk_rest(seq__47049_47222__$1);
+var G__47226 = c__5525__auto___47223;
+var G__47227 = cljs.core.count(c__5525__auto___47223);
+var G__47228 = (0);
+seq__47049_47208 = G__47225;
+chunk__47050_47209 = G__47226;
+count__47051_47210 = G__47227;
+i__47052_47211 = G__47228;
 continue;
 } else {
-var vec__46580_46696 = cljs.core.first(seq__46529_46690__$1);
-var k_46697 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46580_46696,(0),null);
-var v_46698 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46580_46696,(1),null);
-body.parentNode.removeAttribute(["data-",cljs.core.name(k_46697)].join(''));
+var vec__47075_47234 = cljs.core.first(seq__47049_47222__$1);
+var k_47235 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47075_47234,(0),null);
+var v_47236 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47075_47234,(1),null);
+body.parentNode.removeAttribute(["data-",cljs.core.name(k_47235)].join(''));
 
 
-var G__46699 = cljs.core.next(seq__46529_46690__$1);
-var G__46700 = null;
-var G__46701 = (0);
-var G__46702 = (0);
-seq__46529_46678 = G__46699;
-chunk__46530_46679 = G__46700;
-count__46531_46680 = G__46701;
-i__46532_46681 = G__46702;
+var G__47237 = cljs.core.next(seq__47049_47222__$1);
+var G__47238 = null;
+var G__47239 = (0);
+var G__47240 = (0);
+seq__47049_47208 = G__47237;
+chunk__47050_47209 = G__47238;
+count__47051_47210 = G__47239;
+i__47052_47211 = G__47240;
 continue;
 }
 } else {
@@ -325,14 +325,14 @@ break;
 }
 
 
-var G__46703 = cljs.core.next(seq__46206__$1);
-var G__46704 = null;
-var G__46705 = (0);
-var G__46706 = (0);
-seq__46206 = G__46703;
-chunk__46207 = G__46704;
-count__46208 = G__46705;
-i__46209 = G__46706;
+var G__47241 = cljs.core.next(seq__46811__$1);
+var G__47242 = null;
+var G__47243 = (0);
+var G__47244 = (0);
+seq__46811 = G__47241;
+chunk__46812 = G__47242;
+count__46813 = G__47243;
+i__46814 = G__47244;
 continue;
 }
 } else {

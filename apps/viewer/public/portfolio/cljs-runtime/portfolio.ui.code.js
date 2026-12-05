@@ -5,7 +5,7 @@ goog.provide('portfolio.ui.code');
  */
 portfolio.ui.code.ICodeString = function(){};
 
-var portfolio$ui$code$ICodeString$format_code$dyn_45157 = (function (x){
+var portfolio$ui$code$ICodeString$format_code$dyn_45674 = (function (x){
 var x__5350__auto__ = (((x == null))?null:x);
 var m__5351__auto__ = (portfolio.ui.code.format_code[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -28,7 +28,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$1 ? meta_impl__5352_
 if((((!((x == null)))) && ((!((x.portfolio$ui$code$ICodeString$format_code$arity$1 == null)))))){
 return x.portfolio$ui$code$ICodeString$format_code$arity$1(x);
 } else {
-return portfolio$ui$code$ICodeString$format_code$dyn_45157(x);
+return portfolio$ui$code$ICodeString$format_code$dyn_45674(x);
 }
 }
 });
@@ -44,20 +44,20 @@ return (((x == null)) || (((((cljs.core.coll_QMARK_(x)) && (cljs.core.empty_QMAR
 portfolio.ui.code.code_str = (function portfolio$ui$code$code_str(data){
 if((!(portfolio.ui.code.blank_QMARK_(data)))){
 var sb__5647__auto__ = (new goog.string.StringBuffer());
-var _STAR_print_newline_STAR__orig_val__45146_45162 = cljs.core._STAR_print_newline_STAR_;
-var _STAR_print_fn_STAR__orig_val__45147_45163 = cljs.core._STAR_print_fn_STAR_;
-var _STAR_print_newline_STAR__temp_val__45148_45164 = true;
-var _STAR_print_fn_STAR__temp_val__45149_45165 = (function (x__5648__auto__){
+var _STAR_print_newline_STAR__orig_val__45670_45679 = cljs.core._STAR_print_newline_STAR_;
+var _STAR_print_fn_STAR__orig_val__45671_45680 = cljs.core._STAR_print_fn_STAR_;
+var _STAR_print_newline_STAR__temp_val__45672_45681 = true;
+var _STAR_print_fn_STAR__temp_val__45673_45682 = (function (x__5648__auto__){
 return sb__5647__auto__.append(x__5648__auto__);
 });
-(cljs.core._STAR_print_newline_STAR_ = _STAR_print_newline_STAR__temp_val__45148_45164);
+(cljs.core._STAR_print_newline_STAR_ = _STAR_print_newline_STAR__temp_val__45672_45681);
 
-(cljs.core._STAR_print_fn_STAR_ = _STAR_print_fn_STAR__temp_val__45149_45165);
+(cljs.core._STAR_print_fn_STAR_ = _STAR_print_fn_STAR__temp_val__45673_45682);
 
 try{cljs.pprint.pprint.cljs$core$IFn$_invoke$arity$1(clojure.walk.postwalk(portfolio.ui.code.format_code,data));
-}finally {(cljs.core._STAR_print_fn_STAR_ = _STAR_print_fn_STAR__orig_val__45147_45163);
+}finally {(cljs.core._STAR_print_fn_STAR_ = _STAR_print_fn_STAR__orig_val__45671_45680);
 
-(cljs.core._STAR_print_newline_STAR_ = _STAR_print_newline_STAR__orig_val__45146_45162);
+(cljs.core._STAR_print_newline_STAR_ = _STAR_print_newline_STAR__orig_val__45670_45679);
 }
 return cljs.core.str.cljs$core$IFn$_invoke$arity$1(sb__5647__auto__);
 } else {

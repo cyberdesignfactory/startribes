@@ -1,17 +1,17 @@
 goog.provide('portfolio.ui.search');
 portfolio.ui.search.get_diff_keys = (function portfolio$ui$search$get_diff_keys(m1,m2){
-return cljs.core.map.cljs$core$IFn$_invoke$arity$2(cljs.core.first,cljs.core.filter.cljs$core$IFn$_invoke$arity$2((function (p__46537){
-var vec__46538 = p__46537;
-var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46538,(0),null);
-var v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46538,(1),null);
+return cljs.core.map.cljs$core$IFn$_invoke$arity$2(cljs.core.first,cljs.core.filter.cljs$core$IFn$_invoke$arity$2((function (p__47327){
+var vec__47329 = p__47327;
+var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47329,(0),null);
+var v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47329,(1),null);
 return cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2((m2.cljs$core$IFn$_invoke$arity$1 ? m2.cljs$core$IFn$_invoke$arity$1(k) : m2.call(null, k)),v);
 }),m1));
 });
 portfolio.ui.search.get_diffables = (function portfolio$ui$search$get_diffables(f,xs){
-return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p__46546){
-var vec__46547 = p__46546;
-var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46547,(0),null);
-var v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46547,(1),null);
+return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p__47337){
+var vec__47338 = p__47337;
+var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47338,(0),null);
+var v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47338,(1),null);
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [k,((cljs.core.ifn_QMARK_(f))?(f.cljs$core$IFn$_invoke$arity$1 ? f.cljs$core$IFn$_invoke$arity$1(v) : f.call(null, v)):v)], null);
 }),xs));
 });
@@ -48,8 +48,8 @@ return res;
 }
 });
 portfolio.ui.search.get_params_data = (function portfolio$ui$search$get_params_data(scene){
-return cljs.core.filter.cljs$core$IFn$_invoke$arity$2((function (p1__46585_SHARP_){
-return ((typeof p1__46585_SHARP_ === 'string') || ((p1__46585_SHARP_ instanceof cljs.core.Keyword)));
+return cljs.core.filter.cljs$core$IFn$_invoke$arity$2((function (p1__47345_SHARP_){
+return ((typeof p1__47345_SHARP_ === 'string') || ((p1__47345_SHARP_ instanceof cljs.core.Keyword)));
 }),cljs.core.tree_seq(cljs.core.coll_QMARK_,cljs.core.identity,new cljs.core.Keyword(null,"params","params",710516235).cljs$core$IFn$_invoke$arity$1(scene)));
 });
 portfolio.ui.search.ngram_tokenizers = new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [portfolio.ui.search.pliable_index.stringify_keyword,portfolio.ui.search.pliable_index.remove_diacritics,portfolio.ui.search.pliable_index.tokenize_words,cljs.core.partial.cljs$core$IFn$_invoke$arity$3(portfolio.ui.search.pliable_index.tokenize_ngrams,(2),(3))], null);
@@ -67,61 +67,61 @@ return portfolio.ui.search.pliable_index.query(index,new cljs.core.PersistentArr
  * @implements {portfolio.ui.search.protocols.Index}
  * @implements {cljs.core.IWithMeta}
 */
-portfolio.ui.search.t_portfolio$ui$search46597 = (function (index,meta46598){
+portfolio.ui.search.t_portfolio$ui$search47356 = (function (index,meta47357){
 this.index = index;
-this.meta46598 = meta46598;
+this.meta47357 = meta47357;
 this.cljs$lang$protocol_mask$partition0$ = 393216;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(portfolio.ui.search.t_portfolio$ui$search46597.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_46599,meta46598__$1){
+(portfolio.ui.search.t_portfolio$ui$search47356.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_47358,meta47357__$1){
 var self__ = this;
-var _46599__$1 = this;
-return (new portfolio.ui.search.t_portfolio$ui$search46597(self__.index,meta46598__$1));
+var _47358__$1 = this;
+return (new portfolio.ui.search.t_portfolio$ui$search47356(self__.index,meta47357__$1));
 }));
 
-(portfolio.ui.search.t_portfolio$ui$search46597.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_46599){
+(portfolio.ui.search.t_portfolio$ui$search47356.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_47358){
 var self__ = this;
-var _46599__$1 = this;
-return self__.meta46598;
+var _47358__$1 = this;
+return self__.meta47357;
 }));
 
-(portfolio.ui.search.t_portfolio$ui$search46597.prototype.portfolio$ui$search$protocols$Index$ = cljs.core.PROTOCOL_SENTINEL);
+(portfolio.ui.search.t_portfolio$ui$search47356.prototype.portfolio$ui$search$protocols$Index$ = cljs.core.PROTOCOL_SENTINEL);
 
-(portfolio.ui.search.t_portfolio$ui$search46597.prototype.portfolio$ui$search$protocols$Index$index$arity$2 = (function (_,doc){
+(portfolio.ui.search.t_portfolio$ui$search47356.prototype.portfolio$ui$search$protocols$Index$index$arity$2 = (function (_,doc){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$3(self__.index,portfolio.ui.search.index_scene,doc);
 }));
 
-(portfolio.ui.search.t_portfolio$ui$search46597.prototype.portfolio$ui$search$protocols$Index$query$arity$2 = (function (_,q){
+(portfolio.ui.search.t_portfolio$ui$search47356.prototype.portfolio$ui$search$protocols$Index$query$arity$2 = (function (_,q){
 var self__ = this;
 var ___$1 = this;
 return portfolio.ui.search.search(cljs.core.deref(self__.index),q);
 }));
 
-(portfolio.ui.search.t_portfolio$ui$search46597.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"index","index",108845612,null),new cljs.core.Symbol(null,"meta46598","meta46598",1104093729,null)], null);
+(portfolio.ui.search.t_portfolio$ui$search47356.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"index","index",108845612,null),new cljs.core.Symbol(null,"meta47357","meta47357",-2034479289,null)], null);
 }));
 
-(portfolio.ui.search.t_portfolio$ui$search46597.cljs$lang$type = true);
+(portfolio.ui.search.t_portfolio$ui$search47356.cljs$lang$type = true);
 
-(portfolio.ui.search.t_portfolio$ui$search46597.cljs$lang$ctorStr = "portfolio.ui.search/t_portfolio$ui$search46597");
+(portfolio.ui.search.t_portfolio$ui$search47356.cljs$lang$ctorStr = "portfolio.ui.search/t_portfolio$ui$search47356");
 
-(portfolio.ui.search.t_portfolio$ui$search46597.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
-return cljs.core._write(writer__5288__auto__,"portfolio.ui.search/t_portfolio$ui$search46597");
+(portfolio.ui.search.t_portfolio$ui$search47356.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
+return cljs.core._write(writer__5288__auto__,"portfolio.ui.search/t_portfolio$ui$search47356");
 }));
 
 /**
- * Positional factory function for portfolio.ui.search/t_portfolio$ui$search46597.
+ * Positional factory function for portfolio.ui.search/t_portfolio$ui$search47356.
  */
-portfolio.ui.search.__GT_t_portfolio$ui$search46597 = (function portfolio$ui$search$__GT_t_portfolio$ui$search46597(index,meta46598){
-return (new portfolio.ui.search.t_portfolio$ui$search46597(index,meta46598));
+portfolio.ui.search.__GT_t_portfolio$ui$search47356 = (function portfolio$ui$search$__GT_t_portfolio$ui$search47356(index,meta47357){
+return (new portfolio.ui.search.t_portfolio$ui$search47356(index,meta47357));
 });
 
 
 portfolio.ui.search.create_index = (function portfolio$ui$search$create_index(){
 var index = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(cljs.core.PersistentArrayMap.EMPTY);
-return (new portfolio.ui.search.t_portfolio$ui$search46597(index,cljs.core.PersistentArrayMap.EMPTY));
+return (new portfolio.ui.search.t_portfolio$ui$search47356(index,cljs.core.PersistentArrayMap.EMPTY));
 });
 portfolio.ui.search.prepare_result = (function portfolio$ui$search$prepare_result(state,location,result){
 var doc = portfolio.ui.collection.by_id(state,new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(result));
@@ -139,39 +139,39 @@ phosphor.icons.load_icon_BANG_(new cljs.core.Keyword("phosphor.regular","x","pho
 
 return new cljs.core.Keyword("phosphor.regular","x","phosphor.regular/x",1900447382);
 })()
-,new cljs.core.Keyword(null,"actions","actions",-812656882),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"assoc-in","assoc-in",-1754117270),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword("search","query","search/query",1830322034)], null),""], null),new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"assoc-in","assoc-in",-1754117270),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword("search","suggestions","search/suggestions",-1296554258)], null),null], null)], null)], null):null),new cljs.core.Keyword(null,"suggestions","suggestions",-859472618),(function (){var iter__5480__auto__ = (function portfolio$ui$search$prepare_search_$_iter__46707(s__46708){
+,new cljs.core.Keyword(null,"actions","actions",-812656882),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"assoc-in","assoc-in",-1754117270),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword("search","query","search/query",1830322034)], null),""], null),new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"assoc-in","assoc-in",-1754117270),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword("search","suggestions","search/suggestions",-1296554258)], null),null], null)], null)], null):null),new cljs.core.Keyword(null,"suggestions","suggestions",-859472618),(function (){var iter__5480__auto__ = (function portfolio$ui$search$prepare_search_$_iter__47360(s__47361){
 return (new cljs.core.LazySeq(null,(function (){
-var s__46708__$1 = s__46708;
+var s__47361__$1 = s__47361;
 while(true){
-var temp__5823__auto__ = cljs.core.seq(s__46708__$1);
+var temp__5823__auto__ = cljs.core.seq(s__47361__$1);
 if(temp__5823__auto__){
-var s__46708__$2 = temp__5823__auto__;
-if(cljs.core.chunked_seq_QMARK_(s__46708__$2)){
-var c__5478__auto__ = cljs.core.chunk_first(s__46708__$2);
+var s__47361__$2 = temp__5823__auto__;
+if(cljs.core.chunked_seq_QMARK_(s__47361__$2)){
+var c__5478__auto__ = cljs.core.chunk_first(s__47361__$2);
 var size__5479__auto__ = cljs.core.count(c__5478__auto__);
-var b__46710 = cljs.core.chunk_buffer(size__5479__auto__);
-if((function (){var i__46709 = (0);
+var b__47363 = cljs.core.chunk_buffer(size__5479__auto__);
+if((function (){var i__47362 = (0);
 while(true){
-if((i__46709 < size__5479__auto__)){
-var result = cljs.core._nth(c__5478__auto__,i__46709);
-cljs.core.chunk_append(b__46710,(((function (){var G__46716 = new cljs.core.Keyword(null,"index","index",-1531685915).cljs$core$IFn$_invoke$arity$1(state);
-if((!((G__46716 == null)))){
-if(((false) || ((cljs.core.PROTOCOL_SENTINEL === G__46716.portfolio$ui$search$protocols$SearchResult$)))){
+if((i__47362 < size__5479__auto__)){
+var result = cljs.core._nth(c__5478__auto__,i__47362);
+cljs.core.chunk_append(b__47363,(((function (){var G__47364 = new cljs.core.Keyword(null,"index","index",-1531685915).cljs$core$IFn$_invoke$arity$1(state);
+if((!((G__47364 == null)))){
+if(((false) || ((cljs.core.PROTOCOL_SENTINEL === G__47364.portfolio$ui$search$protocols$SearchResult$)))){
 return true;
 } else {
-if((!G__46716.cljs$lang$protocol_mask$partition$)){
-return cljs.core.native_satisfies_QMARK_(portfolio.ui.search.protocols.SearchResult,G__46716);
+if((!G__47364.cljs$lang$protocol_mask$partition$)){
+return cljs.core.native_satisfies_QMARK_(portfolio.ui.search.protocols.SearchResult,G__47364);
 } else {
 return false;
 }
 }
 } else {
-return cljs.core.native_satisfies_QMARK_(portfolio.ui.search.protocols.SearchResult,G__46716);
+return cljs.core.native_satisfies_QMARK_(portfolio.ui.search.protocols.SearchResult,G__47364);
 }
 })())?portfolio.ui.search.protocols.prepare_result(new cljs.core.Keyword(null,"index","index",-1531685915).cljs$core$IFn$_invoke$arity$1(state),state,location,result):portfolio.ui.search.prepare_result(state,location,result)));
 
-var G__46738 = (i__46709 + (1));
-i__46709 = G__46738;
+var G__47377 = (i__47362 + (1));
+i__47362 = G__47377;
 continue;
 } else {
 return true;
@@ -179,27 +179,27 @@ return true;
 break;
 }
 })()){
-return cljs.core.chunk_cons(cljs.core.chunk(b__46710),portfolio$ui$search$prepare_search_$_iter__46707(cljs.core.chunk_rest(s__46708__$2)));
+return cljs.core.chunk_cons(cljs.core.chunk(b__47363),portfolio$ui$search$prepare_search_$_iter__47360(cljs.core.chunk_rest(s__47361__$2)));
 } else {
-return cljs.core.chunk_cons(cljs.core.chunk(b__46710),null);
+return cljs.core.chunk_cons(cljs.core.chunk(b__47363),null);
 }
 } else {
-var result = cljs.core.first(s__46708__$2);
-return cljs.core.cons((((function (){var G__46718 = new cljs.core.Keyword(null,"index","index",-1531685915).cljs$core$IFn$_invoke$arity$1(state);
-if((!((G__46718 == null)))){
-if(((false) || ((cljs.core.PROTOCOL_SENTINEL === G__46718.portfolio$ui$search$protocols$SearchResult$)))){
+var result = cljs.core.first(s__47361__$2);
+return cljs.core.cons((((function (){var G__47366 = new cljs.core.Keyword(null,"index","index",-1531685915).cljs$core$IFn$_invoke$arity$1(state);
+if((!((G__47366 == null)))){
+if(((false) || ((cljs.core.PROTOCOL_SENTINEL === G__47366.portfolio$ui$search$protocols$SearchResult$)))){
 return true;
 } else {
-if((!G__46718.cljs$lang$protocol_mask$partition$)){
-return cljs.core.native_satisfies_QMARK_(portfolio.ui.search.protocols.SearchResult,G__46718);
+if((!G__47366.cljs$lang$protocol_mask$partition$)){
+return cljs.core.native_satisfies_QMARK_(portfolio.ui.search.protocols.SearchResult,G__47366);
 } else {
 return false;
 }
 }
 } else {
-return cljs.core.native_satisfies_QMARK_(portfolio.ui.search.protocols.SearchResult,G__46718);
+return cljs.core.native_satisfies_QMARK_(portfolio.ui.search.protocols.SearchResult,G__47366);
 }
-})())?portfolio.ui.search.protocols.prepare_result(new cljs.core.Keyword(null,"index","index",-1531685915).cljs$core$IFn$_invoke$arity$1(state),state,location,result):portfolio.ui.search.prepare_result(state,location,result)),portfolio$ui$search$prepare_search_$_iter__46707(cljs.core.rest(s__46708__$2)));
+})())?portfolio.ui.search.protocols.prepare_result(new cljs.core.Keyword(null,"index","index",-1531685915).cljs$core$IFn$_invoke$arity$1(state),state,location,result):portfolio.ui.search.prepare_result(state,location,result)),portfolio$ui$search$prepare_search_$_iter__47360(cljs.core.rest(s__47361__$2)));
 }
 } else {
 return null;

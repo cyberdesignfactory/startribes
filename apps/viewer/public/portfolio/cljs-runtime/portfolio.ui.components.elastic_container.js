@@ -12,14 +12,14 @@ return (callback.cljs$core$IFn$_invoke$arity$0 ? callback.cljs$core$IFn$_invoke$
 });
 portfolio.ui.components.elastic_container.enter = (function portfolio$ui$components$elastic_container$enter(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___45521 = arguments.length;
-var i__5727__auto___45522 = (0);
+var len__5726__auto___45983 = arguments.length;
+var i__5727__auto___45984 = (0);
 while(true){
-if((i__5727__auto___45522 < len__5726__auto___45521)){
-args__5732__auto__.push((arguments[i__5727__auto___45522]));
+if((i__5727__auto___45984 < len__5726__auto___45983)){
+args__5732__auto__.push((arguments[i__5727__auto___45984]));
 
-var G__45523 = (i__5727__auto___45522 + (1));
-i__5727__auto___45522 = G__45523;
+var G__45985 = (i__5727__auto___45984 + (1));
+i__5727__auto___45984 = G__45985;
 continue;
 } else {
 }
@@ -30,9 +30,9 @@ var argseq__5733__auto__ = ((((0) < args__5732__auto__.length))?(new cljs.core.I
 return portfolio.ui.components.elastic_container.enter.cljs$core$IFn$_invoke$arity$variadic(argseq__5733__auto__);
 });
 
-(portfolio.ui.components.elastic_container.enter.cljs$core$IFn$_invoke$arity$variadic = (function (p__45499){
-var vec__45500 = p__45499;
-var opt = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45500,(0),null);
+(portfolio.ui.components.elastic_container.enter.cljs$core$IFn$_invoke$arity$variadic = (function (p__45951){
+var vec__45952 = p__45951;
+var opt = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45952,(0),null);
 return (function (node,callback,val){
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2("animating",node.getAttribute("data-ec-anim"))){
 node.setAttribute("data-ec-anim","cancelled");
@@ -66,21 +66,21 @@ return (node.style.height = [cljs.core.str.cljs$core$IFn$_invoke$arity$1(target)
 (portfolio.ui.components.elastic_container.enter.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(portfolio.ui.components.elastic_container.enter.cljs$lang$applyTo = (function (seq45498){
+(portfolio.ui.components.elastic_container.enter.cljs$lang$applyTo = (function (seq45950){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq45498));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq45950));
 }));
 
 portfolio.ui.components.elastic_container.leave = (function portfolio$ui$components$elastic_container$leave(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___45527 = arguments.length;
-var i__5727__auto___45529 = (0);
+var len__5726__auto___45990 = arguments.length;
+var i__5727__auto___45992 = (0);
 while(true){
-if((i__5727__auto___45529 < len__5726__auto___45527)){
-args__5732__auto__.push((arguments[i__5727__auto___45529]));
+if((i__5727__auto___45992 < len__5726__auto___45990)){
+args__5732__auto__.push((arguments[i__5727__auto___45992]));
 
-var G__45534 = (i__5727__auto___45529 + (1));
-i__5727__auto___45529 = G__45534;
+var G__45993 = (i__5727__auto___45992 + (1));
+i__5727__auto___45992 = G__45993;
 continue;
 } else {
 }
@@ -91,9 +91,9 @@ var argseq__5733__auto__ = ((((0) < args__5732__auto__.length))?(new cljs.core.I
 return portfolio.ui.components.elastic_container.leave.cljs$core$IFn$_invoke$arity$variadic(argseq__5733__auto__);
 });
 
-(portfolio.ui.components.elastic_container.leave.cljs$core$IFn$_invoke$arity$variadic = (function (p__45509){
-var vec__45510 = p__45509;
-var opt = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45510,(0),null);
+(portfolio.ui.components.elastic_container.leave.cljs$core$IFn$_invoke$arity$variadic = (function (p__45969){
+var vec__45970 = p__45969;
+var opt = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45970,(0),null);
 return (function (node,callback){
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2("animating",node.getAttribute("data-ec-anim"))){
 node.setAttribute("data-ec-anim","cancelled");
@@ -126,9 +126,9 @@ return (node.style.height = (0));
 (portfolio.ui.components.elastic_container.leave.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(portfolio.ui.components.elastic_container.leave.cljs$lang$applyTo = (function (seq45508){
+(portfolio.ui.components.elastic_container.leave.cljs$lang$applyTo = (function (seq45963){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq45508));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq45963));
 }));
 
 

@@ -15,73 +15,73 @@ g.drawCircle((0),(0),(60));
 g.endFill();
 
 var base_rts = new cljs.core.Keyword(null,"grades","grades",256841857).cljs$core$IFn$_invoke$arity$1(base);
-var seq__33158 = cljs.core.seq(cljs.core.range.cljs$core$IFn$_invoke$arity$1((5)));
-var chunk__33159 = null;
-var count__33160 = (0);
-var i__33161 = (0);
+var seq__47371 = cljs.core.seq(cljs.core.range.cljs$core$IFn$_invoke$arity$1((5)));
+var chunk__47372 = null;
+var count__47373 = (0);
+var i__47374 = (0);
 while(true){
-if((i__33161 < count__33160)){
-var n = chunk__33159.cljs$core$IIndexed$_nth$arity$2(null, i__33161);
-var rt_33186 = cljs.core.nth.cljs$core$IFn$_invoke$arity$2(base_rts,n);
-var amount_33187 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(base,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"inv","inv",1526077438),rt_33186], null));
-var width_33188 = (16);
-var height_33189 = (3.6 * amount_33187);
-var x_pos_33190 = ((n * width_33188) - (((5) * width_33188) / (2)));
-var y_pos_33191 = ((36) - height_33189);
-g.beginFill(components.pixi.helpers.resource_color(rt_33186));
+if((i__47374 < count__47373)){
+var n = chunk__47372.cljs$core$IIndexed$_nth$arity$2(null, i__47374);
+var rt_47382 = cljs.core.nth.cljs$core$IFn$_invoke$arity$2(base_rts,n);
+var amount_47383 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(base,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"inv","inv",1526077438),rt_47382], null));
+var width_47384 = (16);
+var height_47385 = (3.6 * amount_47383);
+var x_pos_47386 = ((n * width_47384) - (((5) * width_47384) / (2)));
+var y_pos_47387 = ((36) - height_47385);
+g.beginFill(components.pixi.helpers.resource_color(rt_47382));
 
-g.drawRoundedRect(x_pos_33190,y_pos_33191,width_33188,height_33189,(8));
+g.drawRoundedRect(x_pos_47386,y_pos_47387,width_47384,height_47385,(8));
 
 g.endFill();
 
 
-var G__33192 = seq__33158;
-var G__33193 = chunk__33159;
-var G__33194 = count__33160;
-var G__33195 = (i__33161 + (1));
-seq__33158 = G__33192;
-chunk__33159 = G__33193;
-count__33160 = G__33194;
-i__33161 = G__33195;
+var G__47388 = seq__47371;
+var G__47389 = chunk__47372;
+var G__47390 = count__47373;
+var G__47391 = (i__47374 + (1));
+seq__47371 = G__47388;
+chunk__47372 = G__47389;
+count__47373 = G__47390;
+i__47374 = G__47391;
 continue;
 } else {
-var temp__5823__auto__ = cljs.core.seq(seq__33158);
+var temp__5823__auto__ = cljs.core.seq(seq__47371);
 if(temp__5823__auto__){
-var seq__33158__$1 = temp__5823__auto__;
-if(cljs.core.chunked_seq_QMARK_(seq__33158__$1)){
-var c__5525__auto__ = cljs.core.chunk_first(seq__33158__$1);
-var G__33196 = cljs.core.chunk_rest(seq__33158__$1);
-var G__33197 = c__5525__auto__;
-var G__33198 = cljs.core.count(c__5525__auto__);
-var G__33199 = (0);
-seq__33158 = G__33196;
-chunk__33159 = G__33197;
-count__33160 = G__33198;
-i__33161 = G__33199;
+var seq__47371__$1 = temp__5823__auto__;
+if(cljs.core.chunked_seq_QMARK_(seq__47371__$1)){
+var c__5525__auto__ = cljs.core.chunk_first(seq__47371__$1);
+var G__47392 = cljs.core.chunk_rest(seq__47371__$1);
+var G__47393 = c__5525__auto__;
+var G__47394 = cljs.core.count(c__5525__auto__);
+var G__47395 = (0);
+seq__47371 = G__47392;
+chunk__47372 = G__47393;
+count__47373 = G__47394;
+i__47374 = G__47395;
 continue;
 } else {
-var n = cljs.core.first(seq__33158__$1);
-var rt_33200 = cljs.core.nth.cljs$core$IFn$_invoke$arity$2(base_rts,n);
-var amount_33201 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(base,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"inv","inv",1526077438),rt_33200], null));
-var width_33202 = (16);
-var height_33203 = (3.6 * amount_33201);
-var x_pos_33204 = ((n * width_33202) - (((5) * width_33202) / (2)));
-var y_pos_33205 = ((36) - height_33203);
-g.beginFill(components.pixi.helpers.resource_color(rt_33200));
+var n = cljs.core.first(seq__47371__$1);
+var rt_47396 = cljs.core.nth.cljs$core$IFn$_invoke$arity$2(base_rts,n);
+var amount_47397 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(base,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"inv","inv",1526077438),rt_47396], null));
+var width_47398 = (16);
+var height_47399 = (3.6 * amount_47397);
+var x_pos_47400 = ((n * width_47398) - (((5) * width_47398) / (2)));
+var y_pos_47401 = ((36) - height_47399);
+g.beginFill(components.pixi.helpers.resource_color(rt_47396));
 
-g.drawRoundedRect(x_pos_33204,y_pos_33205,width_33202,height_33203,(8));
+g.drawRoundedRect(x_pos_47400,y_pos_47401,width_47398,height_47399,(8));
 
 g.endFill();
 
 
-var G__33206 = cljs.core.next(seq__33158__$1);
-var G__33207 = null;
-var G__33208 = (0);
-var G__33209 = (0);
-seq__33158 = G__33206;
-chunk__33159 = G__33207;
-count__33160 = G__33208;
-i__33161 = G__33209;
+var G__47402 = cljs.core.next(seq__47371__$1);
+var G__47403 = null;
+var G__47404 = (0);
+var G__47405 = (0);
+seq__47371 = G__47402;
+chunk__47372 = G__47403;
+count__47373 = G__47404;
+i__47374 = G__47405;
 continue;
 }
 } else {

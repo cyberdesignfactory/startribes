@@ -5,7 +5,7 @@ goog.provide('portfolio.ui.canvas.protocols');
  */
 portfolio.ui.canvas.protocols.ICanvasToolbarButtonData = function(){};
 
-var portfolio$ui$canvas$protocols$ICanvasToolbarButtonData$prepare_toolbar_button$dyn_45258 = (function (self,state,opt){
+var portfolio$ui$canvas$protocols$ICanvasToolbarButtonData$prepare_toolbar_button$dyn_45819 = (function (self,state,opt){
 var x__5350__auto__ = (((self == null))?null:self);
 var m__5351__auto__ = (portfolio.ui.canvas.protocols.prepare_toolbar_button[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -28,7 +28,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$3 ? meta_impl__5352_
 if((((!((self == null)))) && ((!((self.portfolio$ui$canvas$protocols$ICanvasToolbarButtonData$prepare_toolbar_button$arity$3 == null)))))){
 return self.portfolio$ui$canvas$protocols$ICanvasToolbarButtonData$prepare_toolbar_button$arity$3(self,state,opt);
 } else {
-return portfolio$ui$canvas$protocols$ICanvasToolbarButtonData$prepare_toolbar_button$dyn_45258(self,state,opt);
+return portfolio$ui$canvas$protocols$ICanvasToolbarButtonData$prepare_toolbar_button$dyn_45819(self,state,opt);
 }
 }
 });
@@ -39,7 +39,7 @@ return portfolio$ui$canvas$protocols$ICanvasToolbarButtonData$prepare_toolbar_bu
  */
 portfolio.ui.canvas.protocols.ICanvasToolbarButtonView = function(){};
 
-var portfolio$ui$canvas$protocols$ICanvasToolbarButtonView$render_toolbar_button$dyn_45260 = (function (data){
+var portfolio$ui$canvas$protocols$ICanvasToolbarButtonView$render_toolbar_button$dyn_45820 = (function (data){
 var x__5350__auto__ = (((data == null))?null:data);
 var m__5351__auto__ = (portfolio.ui.canvas.protocols.render_toolbar_button[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -62,7 +62,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$1 ? meta_impl__5352_
 if((((!((data == null)))) && ((!((data.portfolio$ui$canvas$protocols$ICanvasToolbarButtonView$render_toolbar_button$arity$1 == null)))))){
 return data.portfolio$ui$canvas$protocols$ICanvasToolbarButtonView$render_toolbar_button$arity$1(data);
 } else {
-return portfolio$ui$canvas$protocols$ICanvasToolbarButtonView$render_toolbar_button$dyn_45260(data);
+return portfolio$ui$canvas$protocols$ICanvasToolbarButtonView$render_toolbar_button$dyn_45820(data);
 }
 }
 });
@@ -73,7 +73,7 @@ return portfolio$ui$canvas$protocols$ICanvasToolbarButtonView$render_toolbar_but
  */
 portfolio.ui.canvas.protocols.ICanvasTool = function(){};
 
-var portfolio$ui$canvas$protocols$ICanvasTool$prepare_canvas$dyn_45265 = (function (self,el,opt){
+var portfolio$ui$canvas$protocols$ICanvasTool$prepare_canvas$dyn_45821 = (function (self,el,opt){
 var x__5350__auto__ = (((self == null))?null:self);
 var m__5351__auto__ = (portfolio.ui.canvas.protocols.prepare_canvas[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -96,12 +96,12 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$3 ? meta_impl__5352_
 if((((!((self == null)))) && ((!((self.portfolio$ui$canvas$protocols$ICanvasTool$prepare_canvas$arity$3 == null)))))){
 return self.portfolio$ui$canvas$protocols$ICanvasTool$prepare_canvas$arity$3(self,el,opt);
 } else {
-return portfolio$ui$canvas$protocols$ICanvasTool$prepare_canvas$dyn_45265(self,el,opt);
+return portfolio$ui$canvas$protocols$ICanvasTool$prepare_canvas$dyn_45821(self,el,opt);
 }
 }
 });
 
-var portfolio$ui$canvas$protocols$ICanvasTool$finalize_canvas$dyn_45267 = (function (self,el,opt){
+var portfolio$ui$canvas$protocols$ICanvasTool$finalize_canvas$dyn_45822 = (function (self,el,opt){
 var x__5350__auto__ = (((self == null))?null:self);
 var m__5351__auto__ = (portfolio.ui.canvas.protocols.finalize_canvas[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -124,7 +124,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$3 ? meta_impl__5352_
 if((((!((self == null)))) && ((!((self.portfolio$ui$canvas$protocols$ICanvasTool$finalize_canvas$arity$3 == null)))))){
 return self.portfolio$ui$canvas$protocols$ICanvasTool$finalize_canvas$arity$3(self,el,opt);
 } else {
-return portfolio$ui$canvas$protocols$ICanvasTool$finalize_canvas$dyn_45267(self,el,opt);
+return portfolio$ui$canvas$protocols$ICanvasTool$finalize_canvas$dyn_45822(self,el,opt);
 }
 }
 });
@@ -135,7 +135,7 @@ return portfolio$ui$canvas$protocols$ICanvasTool$finalize_canvas$dyn_45267(self,
  */
 portfolio.ui.canvas.protocols.ICanvasToolValue = function(){};
 
-var portfolio$ui$canvas$protocols$ICanvasToolValue$get_tool_value$dyn_45269 = (function (self,state,pane_id){
+var portfolio$ui$canvas$protocols$ICanvasToolValue$get_tool_value$dyn_45827 = (function (self,state,pane_id){
 var x__5350__auto__ = (((self == null))?null:self);
 var m__5351__auto__ = (portfolio.ui.canvas.protocols.get_tool_value[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -158,7 +158,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$3 ? meta_impl__5352_
 if((((!((self == null)))) && ((!((self.portfolio$ui$canvas$protocols$ICanvasToolValue$get_tool_value$arity$3 == null)))))){
 return self.portfolio$ui$canvas$protocols$ICanvasToolValue$get_tool_value$arity$3(self,state,pane_id);
 } else {
-return portfolio$ui$canvas$protocols$ICanvasToolValue$get_tool_value$dyn_45269(self,state,pane_id);
+return portfolio$ui$canvas$protocols$ICanvasToolValue$get_tool_value$dyn_45827(self,state,pane_id);
 }
 }
 });
@@ -169,7 +169,7 @@ return portfolio$ui$canvas$protocols$ICanvasToolValue$get_tool_value$dyn_45269(s
  */
 portfolio.ui.canvas.protocols.ICanvasToolMiddleware = function(){};
 
-var portfolio$ui$canvas$protocols$ICanvasToolMiddleware$prepare_view$dyn_45272 = (function (self,f,state,location,view){
+var portfolio$ui$canvas$protocols$ICanvasToolMiddleware$prepare_view$dyn_45829 = (function (self,f,state,location,view){
 var x__5350__auto__ = (((self == null))?null:self);
 var m__5351__auto__ = (portfolio.ui.canvas.protocols.prepare_view[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -192,7 +192,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$5 ? meta_impl__5352_
 if((((!((self == null)))) && ((!((self.portfolio$ui$canvas$protocols$ICanvasToolMiddleware$prepare_view$arity$5 == null)))))){
 return self.portfolio$ui$canvas$protocols$ICanvasToolMiddleware$prepare_view$arity$5(self,f,state,location,view);
 } else {
-return portfolio$ui$canvas$protocols$ICanvasToolMiddleware$prepare_view$dyn_45272(self,f,state,location,view);
+return portfolio$ui$canvas$protocols$ICanvasToolMiddleware$prepare_view$dyn_45829(self,f,state,location,view);
 }
 }
 });
@@ -203,7 +203,7 @@ return portfolio$ui$canvas$protocols$ICanvasToolMiddleware$prepare_view$dyn_4527
  */
 portfolio.ui.canvas.protocols.ICanvasToolPaneMiddleware = function(){};
 
-var portfolio$ui$canvas$protocols$ICanvasToolPaneMiddleware$prepare_pane$dyn_45284 = (function (self,f,state,view,ctx){
+var portfolio$ui$canvas$protocols$ICanvasToolPaneMiddleware$prepare_pane$dyn_45831 = (function (self,f,state,view,ctx){
 var x__5350__auto__ = (((self == null))?null:self);
 var m__5351__auto__ = (portfolio.ui.canvas.protocols.prepare_pane[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -226,7 +226,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$5 ? meta_impl__5352_
 if((((!((self == null)))) && ((!((self.portfolio$ui$canvas$protocols$ICanvasToolPaneMiddleware$prepare_pane$arity$5 == null)))))){
 return self.portfolio$ui$canvas$protocols$ICanvasToolPaneMiddleware$prepare_pane$arity$5(self,f,state,view,ctx);
 } else {
-return portfolio$ui$canvas$protocols$ICanvasToolPaneMiddleware$prepare_pane$dyn_45284(self,f,state,view,ctx);
+return portfolio$ui$canvas$protocols$ICanvasToolPaneMiddleware$prepare_pane$dyn_45831(self,f,state,view,ctx);
 }
 }
 });
@@ -237,7 +237,7 @@ return portfolio$ui$canvas$protocols$ICanvasToolPaneMiddleware$prepare_pane$dyn_
  */
 portfolio.ui.canvas.protocols.ICanvasPanelAddon = function(){};
 
-var portfolio$ui$canvas$protocols$ICanvasPanelAddon$prepare_panel_content$dyn_45285 = (function (panel,state,scene){
+var portfolio$ui$canvas$protocols$ICanvasPanelAddon$prepare_panel_content$dyn_45836 = (function (panel,state,scene){
 var x__5350__auto__ = (((panel == null))?null:panel);
 var m__5351__auto__ = (portfolio.ui.canvas.protocols.prepare_panel_content[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -260,7 +260,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$3 ? meta_impl__5352_
 if((((!((panel == null)))) && ((!((panel.portfolio$ui$canvas$protocols$ICanvasPanelAddon$prepare_panel_content$arity$3 == null)))))){
 return panel.portfolio$ui$canvas$protocols$ICanvasPanelAddon$prepare_panel_content$arity$3(panel,state,scene);
 } else {
-return portfolio$ui$canvas$protocols$ICanvasPanelAddon$prepare_panel_content$dyn_45285(panel,state,scene);
+return portfolio$ui$canvas$protocols$ICanvasPanelAddon$prepare_panel_content$dyn_45836(panel,state,scene);
 }
 }
 });

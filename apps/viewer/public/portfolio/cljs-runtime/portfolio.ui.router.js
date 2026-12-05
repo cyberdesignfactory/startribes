@@ -37,41 +37,41 @@ return cljs.core.keyword.cljs$core$IFn$_invoke$arity$1(k);
  *   value (e.g. `...&key&other-key`) will be parsed with `true` as the value.
  */
 portfolio.ui.router.parse_query_params = (function portfolio$ui$router$parse_query_params(query_string){
-var G__42213 = clojure.string.split.cljs$core$IFn$_invoke$arity$2(query_string,/&/);
-var G__42213__$1 = (((G__42213 == null))?null:cljs.core.remove.cljs$core$IFn$_invoke$arity$2(cljs.core.empty_QMARK_,G__42213));
-var G__42213__$2 = (((G__42213__$1 == null))?null:cljs.core.seq(G__42213__$1));
-var G__42213__$3 = (((G__42213__$2 == null))?null:cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (s){
+var G__42714 = clojure.string.split.cljs$core$IFn$_invoke$arity$2(query_string,/&/);
+var G__42714__$1 = (((G__42714 == null))?null:cljs.core.remove.cljs$core$IFn$_invoke$arity$2(cljs.core.empty_QMARK_,G__42714));
+var G__42714__$2 = (((G__42714__$1 == null))?null:cljs.core.seq(G__42714__$1));
+var G__42714__$3 = (((G__42714__$2 == null))?null:cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (s){
 if(cljs.core.truth_(cljs.core.re_find(/=/,s))){
-var vec__42217 = clojure.string.split.cljs$core$IFn$_invoke$arity$2(s,/=/);
-var seq__42218 = cljs.core.seq(vec__42217);
-var first__42219 = cljs.core.first(seq__42218);
-var seq__42218__$1 = cljs.core.next(seq__42218);
-var k = first__42219;
-var v = seq__42218__$1;
+var vec__42716 = clojure.string.split.cljs$core$IFn$_invoke$arity$2(s,/=/);
+var seq__42717 = cljs.core.seq(vec__42716);
+var first__42718 = cljs.core.first(seq__42717);
+var seq__42717__$1 = cljs.core.next(seq__42717);
+var k = first__42718;
+var v = seq__42717__$1;
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [portfolio.ui.router.parse_key(k),portfolio.ui.router.parse_qs_val(clojure.string.join.cljs$core$IFn$_invoke$arity$2("=",v))], null);
 } else {
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [portfolio.ui.router.parse_key(s),true], null);
 }
-}),G__42213__$2));
-if((G__42213__$3 == null)){
+}),G__42714__$2));
+if((G__42714__$3 == null)){
 return null;
 } else {
-return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,G__42213__$3);
+return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,G__42714__$3);
 }
 });
 portfolio.ui.router.get_location = (function portfolio$ui$router$get_location(url){
-var vec__42226 = clojure.string.split.cljs$core$IFn$_invoke$arity$2(url,/#/);
-var url__$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42226,(0),null);
-var hash = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42226,(1),null);
-var vec__42229 = clojure.string.split.cljs$core$IFn$_invoke$arity$2(url__$1,/\?/);
-var path = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42229,(0),null);
-var query = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42229,(1),null);
-var G__42232 = new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"path","path",-188191168),path], null);
-var G__42232__$1 = ((typeof query === 'string')?cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42232,new cljs.core.Keyword(null,"query-params","query-params",900640534),portfolio.ui.router.parse_query_params(query)):G__42232);
+var vec__42719 = clojure.string.split.cljs$core$IFn$_invoke$arity$2(url,/#/);
+var url__$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42719,(0),null);
+var hash = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42719,(1),null);
+var vec__42722 = clojure.string.split.cljs$core$IFn$_invoke$arity$2(url__$1,/\?/);
+var path = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42722,(0),null);
+var query = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42722,(1),null);
+var G__42725 = new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"path","path",-188191168),path], null);
+var G__42725__$1 = ((typeof query === 'string')?cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42725,new cljs.core.Keyword(null,"query-params","query-params",900640534),portfolio.ui.router.parse_query_params(query)):G__42725);
 if(typeof hash === 'string'){
-return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42232__$1,new cljs.core.Keyword(null,"hash","hash",-13781596),hash);
+return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42725__$1,new cljs.core.Keyword(null,"hash","hash",-13781596),hash);
 } else {
-return G__42232__$1;
+return G__42725__$1;
 }
 });
 portfolio.ui.router.blank_QMARK_ = (function portfolio$ui$router$blank_QMARK_(v){
@@ -104,10 +104,10 @@ portfolio.ui.router.encode_query_params = (function portfolio$ui$router$encode_q
 if(cljs.core.empty_QMARK_(params)){
 return "";
 } else {
-return clojure.string.join.cljs$core$IFn$_invoke$arity$2("&",cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p__42240){
-var vec__42242 = p__42240;
-var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42242,(0),null);
-var v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42242,(1),null);
+return clojure.string.join.cljs$core$IFn$_invoke$arity$2("&",cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p__42747){
+var vec__42749 = p__42747;
+var k = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42749,(0),null);
+var v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42749,(1),null);
 var k__$1 = portfolio.ui.router.stringify_key(k);
 if(v === true){
 return k__$1;

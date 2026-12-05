@@ -1,14 +1,14 @@
 goog.provide('portfolio.ui.canvas.viewport');
 portfolio.ui.canvas.viewport.get_width = (function portfolio$ui$canvas$viewport$get_width(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___46437 = arguments.length;
-var i__5727__auto___46441 = (0);
+var len__5726__auto___46995 = arguments.length;
+var i__5727__auto___46996 = (0);
 while(true){
-if((i__5727__auto___46441 < len__5726__auto___46437)){
-args__5732__auto__.push((arguments[i__5727__auto___46441]));
+if((i__5727__auto___46996 < len__5726__auto___46995)){
+args__5732__auto__.push((arguments[i__5727__auto___46996]));
 
-var G__46443 = (i__5727__auto___46441 + (1));
-i__5727__auto___46441 = G__46443;
+var G__46997 = (i__5727__auto___46996 + (1));
+i__5727__auto___46996 = G__46997;
 continue;
 } else {
 }
@@ -19,11 +19,11 @@ var argseq__5733__auto__ = ((((3) < args__5732__auto__.length))?(new cljs.core.I
 return portfolio.ui.canvas.viewport.get_width.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),(arguments[(2)]),argseq__5733__auto__);
 });
 
-(portfolio.ui.canvas.viewport.get_width.cljs$core$IFn$_invoke$arity$variadic = (function (frame,frame_body,width,p__46195){
-var vec__46197 = p__46195;
-var map__46200 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46197,(0),null);
-var map__46200__$1 = cljs.core.__destructure_map(map__46200);
-var level = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46200__$1,new cljs.core.Keyword("zoom","level","zoom/level",1294076441));
+(portfolio.ui.canvas.viewport.get_width.cljs$core$IFn$_invoke$arity$variadic = (function (frame,frame_body,width,p__46839){
+var vec__46840 = p__46839;
+var map__46843 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46840,(0),null);
+var map__46843__$1 = cljs.core.__destructure_map(map__46843);
+var level = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46843__$1,new cljs.core.Keyword("zoom","level","zoom/level",1294076441));
 var level__$1 = (function (){var or__5002__auto__ = level;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
@@ -51,24 +51,24 @@ return width;
 (portfolio.ui.canvas.viewport.get_width.cljs$lang$maxFixedArity = (3));
 
 /** @this {Function} */
-(portfolio.ui.canvas.viewport.get_width.cljs$lang$applyTo = (function (seq46136){
-var G__46137 = cljs.core.first(seq46136);
-var seq46136__$1 = cljs.core.next(seq46136);
-var G__46138 = cljs.core.first(seq46136__$1);
-var seq46136__$2 = cljs.core.next(seq46136__$1);
-var G__46139 = cljs.core.first(seq46136__$2);
-var seq46136__$3 = cljs.core.next(seq46136__$2);
+(portfolio.ui.canvas.viewport.get_width.cljs$lang$applyTo = (function (seq46792){
+var G__46793 = cljs.core.first(seq46792);
+var seq46792__$1 = cljs.core.next(seq46792);
+var G__46794 = cljs.core.first(seq46792__$1);
+var seq46792__$2 = cljs.core.next(seq46792__$1);
+var G__46795 = cljs.core.first(seq46792__$2);
+var seq46792__$3 = cljs.core.next(seq46792__$2);
 var self__5711__auto__ = this;
-return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__46137,G__46138,G__46139,seq46136__$3);
+return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__46793,G__46794,G__46795,seq46792__$3);
 }));
 
 portfolio.ui.canvas.viewport.get_style_px = (function portfolio$ui$canvas$viewport$get_style_px(style,prop){
-var temp__5821__auto__ = (function (){var G__46244 = style;
-var G__46244__$1 = (((G__46244 == null))?null:G__46244.getPropertyValue(prop));
-if((G__46244__$1 == null)){
+var temp__5821__auto__ = (function (){var G__46856 = style;
+var G__46856__$1 = (((G__46856 == null))?null:G__46856.getPropertyValue(prop));
+if((G__46856__$1 == null)){
 return null;
 } else {
-return cljs.core.not_empty(G__46244__$1);
+return cljs.core.not_empty(G__46856__$1);
 }
 })();
 if(cljs.core.truth_(temp__5821__auto__)){
@@ -80,14 +80,14 @@ return (0);
 });
 portfolio.ui.canvas.viewport.get_height = (function portfolio$ui$canvas$viewport$get_height(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___46450 = arguments.length;
-var i__5727__auto___46451 = (0);
+var len__5726__auto___47004 = arguments.length;
+var i__5727__auto___47007 = (0);
 while(true){
-if((i__5727__auto___46451 < len__5726__auto___46450)){
-args__5732__auto__.push((arguments[i__5727__auto___46451]));
+if((i__5727__auto___47007 < len__5726__auto___47004)){
+args__5732__auto__.push((arguments[i__5727__auto___47007]));
 
-var G__46452 = (i__5727__auto___46451 + (1));
-i__5727__auto___46451 = G__46452;
+var G__47008 = (i__5727__auto___47007 + (1));
+i__5727__auto___47007 = G__47008;
 continue;
 } else {
 }
@@ -98,11 +98,11 @@ var argseq__5733__auto__ = ((((3) < args__5732__auto__.length))?(new cljs.core.I
 return portfolio.ui.canvas.viewport.get_height.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),(arguments[(2)]),argseq__5733__auto__);
 });
 
-(portfolio.ui.canvas.viewport.get_height.cljs$core$IFn$_invoke$arity$variadic = (function (_frame,frame_body,height,p__46292){
-var vec__46293 = p__46292;
-var map__46296 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46293,(0),null);
-var map__46296__$1 = cljs.core.__destructure_map(map__46296);
-var level = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46296__$1,new cljs.core.Keyword("zoom","level","zoom/level",1294076441));
+(portfolio.ui.canvas.viewport.get_height.cljs$core$IFn$_invoke$arity$variadic = (function (_frame,frame_body,height,p__46883){
+var vec__46884 = p__46883;
+var map__46887 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46884,(0),null);
+var map__46887__$1 = cljs.core.__destructure_map(map__46887);
+var level = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46887__$1,new cljs.core.Keyword("zoom","level","zoom/level",1294076441));
 var level__$1 = (function (){var or__5002__auto__ = level;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
@@ -125,26 +125,26 @@ return height;
 (portfolio.ui.canvas.viewport.get_height.cljs$lang$maxFixedArity = (3));
 
 /** @this {Function} */
-(portfolio.ui.canvas.viewport.get_height.cljs$lang$applyTo = (function (seq46266){
-var G__46267 = cljs.core.first(seq46266);
-var seq46266__$1 = cljs.core.next(seq46266);
-var G__46268 = cljs.core.first(seq46266__$1);
-var seq46266__$2 = cljs.core.next(seq46266__$1);
-var G__46269 = cljs.core.first(seq46266__$2);
-var seq46266__$3 = cljs.core.next(seq46266__$2);
+(portfolio.ui.canvas.viewport.get_height.cljs$lang$applyTo = (function (seq46870){
+var G__46871 = cljs.core.first(seq46870);
+var seq46870__$1 = cljs.core.next(seq46870);
+var G__46872 = cljs.core.first(seq46870__$1);
+var seq46870__$2 = cljs.core.next(seq46870__$1);
+var G__46873 = cljs.core.first(seq46870__$2);
+var seq46870__$3 = cljs.core.next(seq46870__$2);
 var self__5711__auto__ = this;
-return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__46267,G__46268,G__46269,seq46266__$3);
+return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__46871,G__46872,G__46873,seq46870__$3);
 }));
 
 portfolio.ui.canvas.viewport.get_available_width = (function portfolio$ui$canvas$viewport$get_available_width(el){
 return el.parentNode.getBoundingClientRect().width;
 });
-portfolio.ui.canvas.viewport.prepare_canvas = (function portfolio$ui$canvas$viewport$prepare_canvas(_,el,p__46332){
-var map__46334 = p__46332;
-var map__46334__$1 = cljs.core.__destructure_map(map__46334);
-var opt = map__46334__$1;
-var width = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46334__$1,new cljs.core.Keyword("viewport","width","viewport/width",809992237));
-var height = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46334__$1,new cljs.core.Keyword("viewport","height","viewport/height",1951335772));
+portfolio.ui.canvas.viewport.prepare_canvas = (function portfolio$ui$canvas$viewport$prepare_canvas(_,el,p__46898){
+var map__46899 = p__46898;
+var map__46899__$1 = cljs.core.__destructure_map(map__46899);
+var opt = map__46899__$1;
+var width = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46899__$1,new cljs.core.Keyword("viewport","width","viewport/width",809992237));
+var height = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46899__$1,new cljs.core.Keyword("viewport","height","viewport/height",1951335772));
 var frame = portfolio.ui.components.canvas.get_iframe(el);
 var frame_body = portfolio.ui.components.canvas.get_iframe_body(el);
 var w = portfolio.ui.canvas.viewport.get_width.cljs$core$IFn$_invoke$arity$variadic(frame,frame_body,width,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([opt], 0));
@@ -157,21 +157,21 @@ return "100%";
 })()))))?"calc(100% - 40px)":(cljs.core.truth_(((typeof w === 'number')?(portfolio.ui.canvas.viewport.get_available_width(el) <= w):null))?"100%":w
 )));
 });
-portfolio.ui.canvas.viewport.finalize_canvas = (function portfolio$ui$canvas$viewport$finalize_canvas(_,el,p__46357){
-var map__46358 = p__46357;
-var map__46358__$1 = cljs.core.__destructure_map(map__46358);
-var opt = map__46358__$1;
-var width = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46358__$1,new cljs.core.Keyword("viewport","width","viewport/width",809992237));
-var height = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46358__$1,new cljs.core.Keyword("viewport","height","viewport/height",1951335772));
+portfolio.ui.canvas.viewport.finalize_canvas = (function portfolio$ui$canvas$viewport$finalize_canvas(_,el,p__46913){
+var map__46914 = p__46913;
+var map__46914__$1 = cljs.core.__destructure_map(map__46914);
+var opt = map__46914__$1;
+var width = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46914__$1,new cljs.core.Keyword("viewport","width","viewport/width",809992237));
+var height = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__46914__$1,new cljs.core.Keyword("viewport","height","viewport/height",1951335772));
 var temp__5823__auto__ = portfolio.ui.components.canvas.get_iframe_body(el);
 if(cljs.core.truth_(temp__5823__auto__)){
 var frame_body = temp__5823__auto__;
 var frame = portfolio.ui.components.canvas.get_iframe(el);
 var w = portfolio.ui.canvas.viewport.get_width.cljs$core$IFn$_invoke$arity$variadic(frame,frame_body,width,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([opt], 0));
 var h = portfolio.ui.canvas.viewport.get_height.cljs$core$IFn$_invoke$arity$variadic(frame,frame_body,height,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([opt], 0));
-var vec__46362 = ((((((cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2("100%",w)) || (cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2("100%",height)))) && ((((!(typeof width === 'number'))) || ((((40) + width) < portfolio.ui.canvas.viewport.get_available_width(el)))))))?new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["20px","rgba(0, 0, 0, 0.1) 0px 1px 5px 0px"], null):new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["0","none"], null));
-var margin = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46362,(0),null);
-var shadow__$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46362,(1),null);
+var vec__46915 = ((((((cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2("100%",w)) || (cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2("100%",height)))) && ((((!(typeof width === 'number'))) || ((((40) + width) < portfolio.ui.canvas.viewport.get_available_width(el)))))))?new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["20px","rgba(0, 0, 0, 0.1) 0px 1px 5px 0px"], null):new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, ["0","none"], null));
+var margin = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46915,(0),null);
+var shadow__$1 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46915,(1),null);
 (el.style.height = h);
 
 (el.style.margin = [cljs.core.str.cljs$core$IFn$_invoke$arity$1(margin)," auto"].join(''));
@@ -182,8 +182,8 @@ return null;
 }
 });
 portfolio.ui.canvas.viewport.get_padding = (function portfolio$ui$canvas$viewport$get_padding(var_args){
-var G__46374 = arguments.length;
-switch (G__46374) {
+var G__46936 = arguments.length;
+switch (G__46936) {
 case 1:
 return portfolio.ui.canvas.viewport.get_padding.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -215,9 +215,9 @@ var x = cljs.core.first(xs__$1);
 return new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [x,x,x,x], null);
 } else {
 if(cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2((2),cljs.core.count(xs__$1))){
-var vec__46391 = xs__$1;
-var v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46391,(0),null);
-var h = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46391,(1),null);
+var vec__46946 = xs__$1;
+var v = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46946,(0),null);
+var h = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__46946,(1),null);
 return new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [v,h,v,h], null);
 } else {
 return xs__$1;
@@ -231,15 +231,15 @@ return xs__$1;
 (portfolio.ui.canvas.viewport.get_padding.cljs$lang$maxFixedArity = 2);
 
 portfolio.ui.canvas.viewport.create_viewport_tool = (function portfolio$ui$canvas$viewport$create_viewport_tool(config){
-var default_value = cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.update.cljs$core$IFn$_invoke$arity$3(new cljs.core.Keyword("viewport","defaults","viewport/defaults",2054751788).cljs$core$IFn$_invoke$arity$1(config),new cljs.core.Keyword("viewport","width","viewport/width",809992237),(function (p1__46401_SHARP_){
-var or__5002__auto__ = p1__46401_SHARP_;
+var default_value = cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.update.cljs$core$IFn$_invoke$arity$3(cljs.core.update.cljs$core$IFn$_invoke$arity$3(new cljs.core.Keyword("viewport","defaults","viewport/defaults",2054751788).cljs$core$IFn$_invoke$arity$1(config),new cljs.core.Keyword("viewport","width","viewport/width",809992237),(function (p1__46957_SHARP_){
+var or__5002__auto__ = p1__46957_SHARP_;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
 } else {
 return "100%";
 }
-})),new cljs.core.Keyword("viewport","height","viewport/height",1951335772),(function (p1__46402_SHARP_){
-var or__5002__auto__ = p1__46402_SHARP_;
+})),new cljs.core.Keyword("viewport","height","viewport/height",1951335772),(function (p1__46958_SHARP_){
+var or__5002__auto__ = p1__46958_SHARP_;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
 } else {
@@ -251,8 +251,8 @@ phosphor.icons.load_icon_BANG_(new cljs.core.Keyword("phosphor.regular","browser
 
 return new cljs.core.Keyword("phosphor.regular","browsers","phosphor.regular/browsers",1912891256);
 })()
-,new cljs.core.Keyword(null,"default-value","default-value",232220170),default_value,new cljs.core.Keyword(null,"options","options",99638489),cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__46407_SHARP_){
-return cljs.core.update_in.cljs$core$IFn$_invoke$arity$3(p1__46407_SHARP_,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"value","value",305978217),new cljs.core.Keyword("viewport","padding","viewport/padding",-1583726021)], null),cljs.core.partial.cljs$core$IFn$_invoke$arity$2(portfolio.ui.canvas.viewport.get_padding,default_value));
+,new cljs.core.Keyword(null,"default-value","default-value",232220170),default_value,new cljs.core.Keyword(null,"options","options",99638489),cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__46959_SHARP_){
+return cljs.core.update_in.cljs$core$IFn$_invoke$arity$3(p1__46959_SHARP_,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"value","value",305978217),new cljs.core.Keyword("viewport","padding","viewport/padding",-1583726021)], null),cljs.core.partial.cljs$core$IFn$_invoke$arity$2(portfolio.ui.canvas.viewport.get_padding,default_value));
 }),(function (){var or__5002__auto__ = new cljs.core.Keyword("viewport","options","viewport/options",-576953325).cljs$core$IFn$_invoke$arity$1(config);
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;

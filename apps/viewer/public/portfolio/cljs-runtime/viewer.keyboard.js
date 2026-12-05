@@ -7,8 +7,8 @@ var module$node_modules$react$index=shadow.js.require("module$node_modules$react
  * Returns {:held-keys <ratom>, :dispose! <cleanup-fn>}.
  */
 viewer.keyboard.create_held_keys = (function viewer$keyboard$create_held_keys(var_args){
-var G__33218 = arguments.length;
-switch (G__33218) {
+var G__47770 = arguments.length;
+switch (G__47770) {
 case 0:
 return viewer.keyboard.create_held_keys.cljs$core$IFn$_invoke$arity$0();
 
@@ -64,8 +64,8 @@ return cljs.core.reset_BANG_(held_keys,cljs.core.PersistentHashSet.EMPTY);
  * Returns the `held-keys` ratom.
  */
 viewer.keyboard.use_held_keys = (function viewer$keyboard$use_held_keys(var_args){
-var G__33223 = arguments.length;
-switch (G__33223) {
+var G__47773 = arguments.length;
+switch (G__47773) {
 case 0:
 return viewer.keyboard.use_held_keys.cljs$core$IFn$_invoke$arity$0();
 
@@ -85,13 +85,13 @@ return viewer.keyboard.use_held_keys.cljs$core$IFn$_invoke$arity$1(document);
 }));
 
 (viewer.keyboard.use_held_keys.cljs$core$IFn$_invoke$arity$1 = (function (target){
-var vec__33224 = module$node_modules$react$index.useState((function (){
+var vec__47776 = module$node_modules$react$index.useState((function (){
 return viewer.keyboard.create_held_keys.cljs$core$IFn$_invoke$arity$1(target);
 }));
-var map__33227 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__33224,(0),null);
-var map__33227__$1 = cljs.core.__destructure_map(map__33227);
-var held_keys = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__33227__$1,new cljs.core.Keyword(null,"held-keys","held-keys",123907055));
-var dispose_BANG_ = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__33227__$1,new cljs.core.Keyword(null,"dispose!","dispose!",-2036225024));
+var map__47779 = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__47776,(0),null);
+var map__47779__$1 = cljs.core.__destructure_map(map__47779);
+var held_keys = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__47779__$1,new cljs.core.Keyword(null,"held-keys","held-keys",123907055));
+var dispose_BANG_ = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__47779__$1,new cljs.core.Keyword(null,"dispose!","dispose!",-2036225024));
 module$node_modules$react$index.useEffect((function (){
 return dispose_BANG_;
 }),[dispose_BANG_]);
@@ -110,8 +110,8 @@ return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMP
  * [render-fn held-keys]. Automatically cleans up on unmount.
  */
 viewer.keyboard.with_held_keys = (function viewer$keyboard$with_held_keys(var_args){
-var G__33229 = arguments.length;
-switch (G__33229) {
+var G__47785 = arguments.length;
+switch (G__47785) {
 case 1:
 return viewer.keyboard.with_held_keys.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 

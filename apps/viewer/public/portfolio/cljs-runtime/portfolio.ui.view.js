@@ -5,7 +5,7 @@ goog.provide('portfolio.ui.view');
  */
 portfolio.ui.view.IViewData = function(){};
 
-var portfolio$ui$view$IViewData$prepare_data$dyn_42392 = (function (view,state,location){
+var portfolio$ui$view$IViewData$prepare_data$dyn_43426 = (function (view,state,location){
 var x__5350__auto__ = (((view == null))?null:view);
 var m__5351__auto__ = (portfolio.ui.view.prepare_data[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -28,7 +28,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$3 ? meta_impl__5352_
 if((((!((view == null)))) && ((!((view.portfolio$ui$view$IViewData$prepare_data$arity$3 == null)))))){
 return view.portfolio$ui$view$IViewData$prepare_data$arity$3(view,state,location);
 } else {
-return portfolio$ui$view$IViewData$prepare_data$dyn_42392(view,state,location);
+return portfolio$ui$view$IViewData$prepare_data$dyn_43426(view,state,location);
 }
 }
 });
@@ -39,7 +39,7 @@ return portfolio$ui$view$IViewData$prepare_data$dyn_42392(view,state,location);
  */
 portfolio.ui.view.IView = function(){};
 
-var portfolio$ui$view$IView$render_view$dyn_42399 = (function (self){
+var portfolio$ui$view$IView$render_view$dyn_43427 = (function (self){
 var x__5350__auto__ = (((self == null))?null:self);
 var m__5351__auto__ = (portfolio.ui.view.render_view[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -62,7 +62,7 @@ return (meta_impl__5352__auto__.cljs$core$IFn$_invoke$arity$1 ? meta_impl__5352_
 if((((!((self == null)))) && ((!((self.portfolio$ui$view$IView$render_view$arity$1 == null)))))){
 return self.portfolio$ui$view$IView$render_view$arity$1(self);
 } else {
-return portfolio$ui$view$IView$render_view$dyn_42399(self);
+return portfolio$ui$view$IView$render_view$dyn_43427(self);
 }
 }
 });

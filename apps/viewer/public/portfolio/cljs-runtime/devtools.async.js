@@ -26,12 +26,12 @@ throw e;
 }),(0));
 });
 devtools.async.promise_based_set_immediate = (function devtools$async$promise_based_set_immediate(callback){
-var o__32309__auto___34691 = (function (){var o__32309__auto___34691 = (function (){var o__32309__auto___34691 = Promise;
-return (o__32309__auto___34691["resolve"]).call(o__32309__auto___34691);
+var o__32294__auto___34510 = (function (){var o__32294__auto___34510 = (function (){var o__32294__auto___34510 = Promise;
+return (o__32294__auto___34510["resolve"]).call(o__32294__auto___34510);
 })();
-return (o__32309__auto___34691["then"]).call(o__32309__auto___34691,callback);
+return (o__32294__auto___34510["then"]).call(o__32294__auto___34510,callback);
 })();
-(o__32309__auto___34691["catch"]).call(o__32309__auto___34691,devtools.async.rethrow_outside_promise);
+(o__32294__auto___34510["catch"]).call(o__32294__auto___34510,devtools.async.rethrow_outside_promise);
 
 return null;
 });
@@ -52,14 +52,14 @@ return null;
 } else {
 (devtools.async._STAR_installed_STAR_ = true);
 
-var G__34667_34694 = Error;
-var target__32316__auto___34697 = G__34667_34694;
-if(cljs.core.truth_(target__32316__auto___34697)){
+var G__34504_34511 = Error;
+var target__32307__auto___34512 = G__34504_34511;
+if(cljs.core.truth_(target__32307__auto___34512)){
 } else {
-throw (new Error(["Assert failed: ",["unable to locate object path ",null," in ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__34667_34694)].join(''),"\n","target__32316__auto__"].join('')));
+throw (new Error(["Assert failed: ",["unable to locate object path ",null," in ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__34504_34511)].join(''),"\n","target__32307__auto__"].join('')));
 }
 
-(target__32316__auto___34697["stackTraceLimit"] = Infinity);
+(target__32307__auto___34512["stackTraceLimit"] = Infinity);
 
 
 devtools.async.install_async_set_immediate_BANG_();

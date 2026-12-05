@@ -5,7 +5,7 @@ goog.provide('portfolio.ui.search.protocols');
  */
 portfolio.ui.search.protocols.Index = function(){};
 
-var portfolio$ui$search$protocols$Index$index$dyn_45209 = (function (self,document){
+var portfolio$ui$search$protocols$Index$index$dyn_45797 = (function (self,document){
 var x__5350__auto__ = (((self == null))?null:self);
 var m__5351__auto__ = (portfolio.ui.search.protocols.index[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -23,11 +23,11 @@ portfolio.ui.search.protocols.index = (function portfolio$ui$search$protocols$in
 if((((!((self == null)))) && ((!((self.portfolio$ui$search$protocols$Index$index$arity$2 == null)))))){
 return self.portfolio$ui$search$protocols$Index$index$arity$2(self,document);
 } else {
-return portfolio$ui$search$protocols$Index$index$dyn_45209(self,document);
+return portfolio$ui$search$protocols$Index$index$dyn_45797(self,document);
 }
 });
 
-var portfolio$ui$search$protocols$Index$query$dyn_45210 = (function (self,q){
+var portfolio$ui$search$protocols$Index$query$dyn_45798 = (function (self,q){
 var x__5350__auto__ = (((self == null))?null:self);
 var m__5351__auto__ = (portfolio.ui.search.protocols.query[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -45,7 +45,7 @@ portfolio.ui.search.protocols.query = (function portfolio$ui$search$protocols$qu
 if((((!((self == null)))) && ((!((self.portfolio$ui$search$protocols$Index$query$arity$2 == null)))))){
 return self.portfolio$ui$search$protocols$Index$query$arity$2(self,q);
 } else {
-return portfolio$ui$search$protocols$Index$query$dyn_45210(self,q);
+return portfolio$ui$search$protocols$Index$query$dyn_45798(self,q);
 }
 });
 
@@ -55,7 +55,7 @@ return portfolio$ui$search$protocols$Index$query$dyn_45210(self,q);
  */
 portfolio.ui.search.protocols.SearchResult = function(){};
 
-var portfolio$ui$search$protocols$SearchResult$prepare_result$dyn_45215 = (function (self,state,location,result){
+var portfolio$ui$search$protocols$SearchResult$prepare_result$dyn_45799 = (function (self,state,location,result){
 var x__5350__auto__ = (((self == null))?null:self);
 var m__5351__auto__ = (portfolio.ui.search.protocols.prepare_result[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -73,7 +73,7 @@ portfolio.ui.search.protocols.prepare_result = (function portfolio$ui$search$pro
 if((((!((self == null)))) && ((!((self.portfolio$ui$search$protocols$SearchResult$prepare_result$arity$4 == null)))))){
 return self.portfolio$ui$search$protocols$SearchResult$prepare_result$arity$4(self,state,location,result);
 } else {
-return portfolio$ui$search$protocols$SearchResult$prepare_result$dyn_45215(self,state,location,result);
+return portfolio$ui$search$protocols$SearchResult$prepare_result$dyn_45799(self,state,location,result);
 }
 });
 

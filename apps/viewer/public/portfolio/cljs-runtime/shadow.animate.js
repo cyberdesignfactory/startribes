@@ -5,7 +5,7 @@ goog.provide('shadow.animate');
  */
 shadow.animate.Animation = function(){};
 
-var shadow$animate$Animation$_animate_from$dyn_42261 = (function (this$){
+var shadow$animate$Animation$_animate_from$dyn_42418 = (function (this$){
 var x__5350__auto__ = (((this$ == null))?null:this$);
 var m__5351__auto__ = (shadow.animate._animate_from[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -26,11 +26,11 @@ shadow.animate._animate_from = (function shadow$animate$_animate_from(this$){
 if((((!((this$ == null)))) && ((!((this$.shadow$animate$Animation$_animate_from$arity$1 == null)))))){
 return this$.shadow$animate$Animation$_animate_from$arity$1(this$);
 } else {
-return shadow$animate$Animation$_animate_from$dyn_42261(this$);
+return shadow$animate$Animation$_animate_from$dyn_42418(this$);
 }
 });
 
-var shadow$animate$Animation$_animate_to$dyn_42262 = (function (this$){
+var shadow$animate$Animation$_animate_to$dyn_42421 = (function (this$){
 var x__5350__auto__ = (((this$ == null))?null:this$);
 var m__5351__auto__ = (shadow.animate._animate_to[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -51,11 +51,11 @@ shadow.animate._animate_to = (function shadow$animate$_animate_to(this$){
 if((((!((this$ == null)))) && ((!((this$.shadow$animate$Animation$_animate_to$arity$1 == null)))))){
 return this$.shadow$animate$Animation$_animate_to$arity$1(this$);
 } else {
-return shadow$animate$Animation$_animate_to$dyn_42262(this$);
+return shadow$animate$Animation$_animate_to$dyn_42421(this$);
 }
 });
 
-var shadow$animate$Animation$_animate_toggles$dyn_42263 = (function (this$){
+var shadow$animate$Animation$_animate_toggles$dyn_42422 = (function (this$){
 var x__5350__auto__ = (((this$ == null))?null:this$);
 var m__5351__auto__ = (shadow.animate._animate_toggles[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -76,11 +76,11 @@ shadow.animate._animate_toggles = (function shadow$animate$_animate_toggles(this
 if((((!((this$ == null)))) && ((!((this$.shadow$animate$Animation$_animate_toggles$arity$1 == null)))))){
 return this$.shadow$animate$Animation$_animate_toggles$arity$1(this$);
 } else {
-return shadow$animate$Animation$_animate_toggles$dyn_42263(this$);
+return shadow$animate$Animation$_animate_toggles$dyn_42422(this$);
 }
 });
 
-var shadow$animate$Animation$_animate_timings$dyn_42267 = (function (this$){
+var shadow$animate$Animation$_animate_timings$dyn_42423 = (function (this$){
 var x__5350__auto__ = (((this$ == null))?null:this$);
 var m__5351__auto__ = (shadow.animate._animate_timings[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -101,11 +101,11 @@ shadow.animate._animate_timings = (function shadow$animate$_animate_timings(this
 if((((!((this$ == null)))) && ((!((this$.shadow$animate$Animation$_animate_timings$arity$1 == null)))))){
 return this$.shadow$animate$Animation$_animate_timings$arity$1(this$);
 } else {
-return shadow$animate$Animation$_animate_timings$dyn_42267(this$);
+return shadow$animate$Animation$_animate_timings$dyn_42423(this$);
 }
 });
 
-var shadow$animate$Animation$_animate_delays$dyn_42268 = (function (this$){
+var shadow$animate$Animation$_animate_delays$dyn_42424 = (function (this$){
 var x__5350__auto__ = (((this$ == null))?null:this$);
 var m__5351__auto__ = (shadow.animate._animate_delays[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -126,17 +126,17 @@ shadow.animate._animate_delays = (function shadow$animate$_animate_delays(this$)
 if((((!((this$ == null)))) && ((!((this$.shadow$animate$Animation$_animate_delays$arity$1 == null)))))){
 return this$.shadow$animate$Animation$_animate_delays$arity$1(this$);
 } else {
-return shadow$animate$Animation$_animate_delays$dyn_42268(this$);
+return shadow$animate$Animation$_animate_delays$dyn_42424(this$);
 }
 });
 
 shadow.animate.transition_string = (function shadow$animate$transition_string(duration,adef){
 var timings = shadow.animate._animate_timings(adef);
 var delays = shadow.animate._animate_delays(adef);
-return clojure.string.join.cljs$core$IFn$_invoke$arity$2(", ",cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p__41683){
-var vec__41684 = p__41683;
-var attr = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41684,(0),null);
-var timing = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41684,(1),null);
+return clojure.string.join.cljs$core$IFn$_invoke$arity$2(", ",cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p__42154){
+var vec__42156 = p__42154;
+var attr = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42156,(0),null);
+var timing = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42156,(1),null);
 return [cljs.core.name(attr)," ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(duration),"ms"," ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(timing),(function (){var delay = cljs.core.get.cljs$core$IFn$_invoke$arity$2(delays,attr);
 if(cljs.core.truth_((function (){var and__5000__auto__ = delay;
 if(cljs.core.truth_(and__5000__auto__)){
@@ -158,7 +158,7 @@ return null;
  */
 shadow.animate.IAnimator = function(){};
 
-var shadow$animate$IAnimator$get_duration$dyn_42271 = (function (animator){
+var shadow$animate$IAnimator$get_duration$dyn_42425 = (function (animator){
 var x__5350__auto__ = (((animator == null))?null:animator);
 var m__5351__auto__ = (shadow.animate.get_duration[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -176,11 +176,11 @@ shadow.animate.get_duration = (function shadow$animate$get_duration(animator){
 if((((!((animator == null)))) && ((!((animator.shadow$animate$IAnimator$get_duration$arity$1 == null)))))){
 return animator.shadow$animate$IAnimator$get_duration$arity$1(animator);
 } else {
-return shadow$animate$IAnimator$get_duration$dyn_42271(animator);
+return shadow$animate$IAnimator$get_duration$dyn_42425(animator);
 }
 });
 
-var shadow$animate$IAnimator$init_BANG_$dyn_42273 = (function (animator){
+var shadow$animate$IAnimator$init_BANG_$dyn_42426 = (function (animator){
 var x__5350__auto__ = (((animator == null))?null:animator);
 var m__5351__auto__ = (shadow.animate.init_BANG_[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -201,11 +201,11 @@ shadow.animate.init_BANG_ = (function shadow$animate$init_BANG_(animator){
 if((((!((animator == null)))) && ((!((animator.shadow$animate$IAnimator$init_BANG_$arity$1 == null)))))){
 return animator.shadow$animate$IAnimator$init_BANG_$arity$1(animator);
 } else {
-return shadow$animate$IAnimator$init_BANG_$dyn_42273(animator);
+return shadow$animate$IAnimator$init_BANG_$dyn_42426(animator);
 }
 });
 
-var shadow$animate$IAnimator$start_BANG_$dyn_42279 = (function (animator){
+var shadow$animate$IAnimator$start_BANG_$dyn_42427 = (function (animator){
 var x__5350__auto__ = (((animator == null))?null:animator);
 var m__5351__auto__ = (shadow.animate.start_BANG_[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -226,11 +226,11 @@ shadow.animate.start_BANG_ = (function shadow$animate$start_BANG_(animator){
 if((((!((animator == null)))) && ((!((animator.shadow$animate$IAnimator$start_BANG_$arity$1 == null)))))){
 return animator.shadow$animate$IAnimator$start_BANG_$arity$1(animator);
 } else {
-return shadow$animate$IAnimator$start_BANG_$dyn_42279(animator);
+return shadow$animate$IAnimator$start_BANG_$dyn_42427(animator);
 }
 });
 
-var shadow$animate$IAnimator$finish_BANG_$dyn_42283 = (function (animator){
+var shadow$animate$IAnimator$finish_BANG_$dyn_42429 = (function (animator){
 var x__5350__auto__ = (((animator == null))?null:animator);
 var m__5351__auto__ = (shadow.animate.finish_BANG_[goog.typeOf(x__5350__auto__)]);
 if((!((m__5351__auto__ == null)))){
@@ -251,7 +251,7 @@ shadow.animate.finish_BANG_ = (function shadow$animate$finish_BANG_(animator){
 if((((!((animator == null)))) && ((!((animator.shadow$animate$IAnimator$finish_BANG_$arity$1 == null)))))){
 return animator.shadow$animate$IAnimator$finish_BANG_$arity$1(animator);
 } else {
-return shadow$animate$IAnimator$finish_BANG_$dyn_42283(animator);
+return shadow$animate$IAnimator$finish_BANG_$dyn_42429(animator);
 }
 });
 
@@ -276,17 +276,17 @@ return self__.duration;
 var self__ = this;
 var ___$1 = this;
 var n__5593__auto__ = self__.items.length;
-var i__37844__auto__ = (0);
+var i__37962__auto__ = (0);
 while(true){
-if((i__37844__auto__ < n__5593__auto__)){
-var map__41723_42286 = (self__.items[i__37844__auto__]);
-var map__41723_42287__$1 = cljs.core.__destructure_map(map__41723_42286);
-var el_42288 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41723_42287__$1,new cljs.core.Keyword(null,"el","el",-1618201118));
-var from_42289 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41723_42287__$1,new cljs.core.Keyword(null,"from","from",1815293044));
-goog.style.setStyle(el_42288,from_42289);
+if((i__37962__auto__ < n__5593__auto__)){
+var map__42287_42431 = (self__.items[i__37962__auto__]);
+var map__42287_42432__$1 = cljs.core.__destructure_map(map__42287_42431);
+var el_42433 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42287_42432__$1,new cljs.core.Keyword(null,"el","el",-1618201118));
+var from_42434 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42287_42432__$1,new cljs.core.Keyword(null,"from","from",1815293044));
+goog.style.setStyle(el_42433,from_42434);
 
-var G__42290 = (i__37844__auto__ + (1));
-i__37844__auto__ = G__42290;
+var G__42435 = (i__37962__auto__ + (1));
+i__37962__auto__ = G__42435;
 continue;
 } else {
 return null;
@@ -299,20 +299,20 @@ break;
 var self__ = this;
 var ___$1 = this;
 var n__5593__auto__ = self__.items.length;
-var i__37844__auto__ = (0);
+var i__37962__auto__ = (0);
 while(true){
-if((i__37844__auto__ < n__5593__auto__)){
-var map__41725_42291 = (self__.items[i__37844__auto__]);
-var map__41725_42292__$1 = cljs.core.__destructure_map(map__41725_42291);
-var el_42293 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41725_42292__$1,new cljs.core.Keyword(null,"el","el",-1618201118));
-var to_42294 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41725_42292__$1,new cljs.core.Keyword(null,"to","to",192099007));
-var transition_42295 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41725_42292__$1,new cljs.core.Keyword(null,"transition","transition",765692007));
-(to_42294["transition"] = transition_42295);
+if((i__37962__auto__ < n__5593__auto__)){
+var map__42288_42436 = (self__.items[i__37962__auto__]);
+var map__42288_42437__$1 = cljs.core.__destructure_map(map__42288_42436);
+var el_42438 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42288_42437__$1,new cljs.core.Keyword(null,"el","el",-1618201118));
+var to_42439 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42288_42437__$1,new cljs.core.Keyword(null,"to","to",192099007));
+var transition_42440 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42288_42437__$1,new cljs.core.Keyword(null,"transition","transition",765692007));
+(to_42439["transition"] = transition_42440);
 
-goog.style.setStyle(el_42293,to_42294);
+goog.style.setStyle(el_42438,to_42439);
 
-var G__42297 = (i__37844__auto__ + (1));
-i__37844__auto__ = G__42297;
+var G__42441 = (i__37962__auto__ + (1));
+i__37962__auto__ = G__42441;
 continue;
 } else {
 return null;
@@ -325,19 +325,19 @@ break;
 var self__ = this;
 var ___$1 = this;
 var n__5593__auto__ = self__.items.length;
-var i__37844__auto__ = (0);
+var i__37962__auto__ = (0);
 while(true){
-if((i__37844__auto__ < n__5593__auto__)){
-var map__41734_42310 = (self__.items[i__37844__auto__]);
-var map__41734_42311__$1 = cljs.core.__destructure_map(map__41734_42310);
-var el_42312 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41734_42311__$1,new cljs.core.Keyword(null,"el","el",-1618201118));
-var toggles_42313 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41734_42311__$1,new cljs.core.Keyword(null,"toggles","toggles",1077909479));
-(toggles_42313["transition"] = null);
+if((i__37962__auto__ < n__5593__auto__)){
+var map__42295_42442 = (self__.items[i__37962__auto__]);
+var map__42295_42443__$1 = cljs.core.__destructure_map(map__42295_42442);
+var el_42444 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42295_42443__$1,new cljs.core.Keyword(null,"el","el",-1618201118));
+var toggles_42445 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42295_42443__$1,new cljs.core.Keyword(null,"toggles","toggles",1077909479));
+(toggles_42445["transition"] = null);
 
-goog.style.setStyle(el_42312,toggles_42313);
+goog.style.setStyle(el_42444,toggles_42445);
 
-var G__42317 = (i__37844__auto__ + (1));
-i__37844__auto__ = G__42317;
+var G__42447 = (i__37962__auto__ + (1));
+i__37962__auto__ = G__42447;
 continue;
 } else {
 return null;
@@ -402,12 +402,12 @@ var this__5300__auto____$1 = this;
 return this__5300__auto____$1.cljs$core$ILookup$_lookup$arity$3(null, k__5301__auto__,null);
 }));
 
-(shadow.animate.AnimationStep.prototype.cljs$core$ILookup$_lookup$arity$3 = (function (this__5302__auto__,k41765,else__5303__auto__){
+(shadow.animate.AnimationStep.prototype.cljs$core$ILookup$_lookup$arity$3 = (function (this__5302__auto__,k42298,else__5303__auto__){
 var self__ = this;
 var this__5302__auto____$1 = this;
-var G__41814 = k41765;
-var G__41814__$1 = (((G__41814 instanceof cljs.core.Keyword))?G__41814.fqn:null);
-switch (G__41814__$1) {
+var G__42304 = k42298;
+var G__42304__$1 = (((G__42304 instanceof cljs.core.Keyword))?G__42304.fqn:null);
+switch (G__42304__$1) {
 case "el":
 return self__.el;
 
@@ -429,7 +429,7 @@ return self__.transition;
 
 break;
 default:
-return cljs.core.get.cljs$core$IFn$_invoke$arity$3(self__.__extmap,k41765,else__5303__auto__);
+return cljs.core.get.cljs$core$IFn$_invoke$arity$3(self__.__extmap,k42298,else__5303__auto__);
 
 }
 }));
@@ -437,10 +437,10 @@ return cljs.core.get.cljs$core$IFn$_invoke$arity$3(self__.__extmap,k41765,else__
 (shadow.animate.AnimationStep.prototype.cljs$core$IKVReduce$_kv_reduce$arity$3 = (function (this__5320__auto__,f__5321__auto__,init__5322__auto__){
 var self__ = this;
 var this__5320__auto____$1 = this;
-return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (ret__5323__auto__,p__41820){
-var vec__41821 = p__41820;
-var k__5324__auto__ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41821,(0),null);
-var v__5325__auto__ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41821,(1),null);
+return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (ret__5323__auto__,p__42305){
+var vec__42306 = p__42305;
+var k__5324__auto__ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42306,(0),null);
+var v__5325__auto__ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42306,(1),null);
 return (f__5321__auto__.cljs$core$IFn$_invoke$arity$3 ? f__5321__auto__.cljs$core$IFn$_invoke$arity$3(ret__5323__auto__,k__5324__auto__,v__5325__auto__) : f__5321__auto__.call(null, ret__5323__auto__,k__5324__auto__,v__5325__auto__));
 }),init__5322__auto__,this__5320__auto____$1);
 }));
@@ -454,10 +454,10 @@ return cljs.core.pr_sequential_writer(writer__5316__auto__,cljs.core.pr_writer,"
 return cljs.core.pr_sequential_writer(writer__5316__auto__,pr_pair__5318__auto__,"#shadow.animate.AnimationStep{",", ","}",opts__5317__auto__,cljs.core.concat.cljs$core$IFn$_invoke$arity$2(new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [(new cljs.core.PersistentVector(null,2,(5),cljs.core.PersistentVector.EMPTY_NODE,[new cljs.core.Keyword(null,"el","el",-1618201118),self__.el],null)),(new cljs.core.PersistentVector(null,2,(5),cljs.core.PersistentVector.EMPTY_NODE,[new cljs.core.Keyword(null,"from","from",1815293044),self__.from],null)),(new cljs.core.PersistentVector(null,2,(5),cljs.core.PersistentVector.EMPTY_NODE,[new cljs.core.Keyword(null,"to","to",192099007),self__.to],null)),(new cljs.core.PersistentVector(null,2,(5),cljs.core.PersistentVector.EMPTY_NODE,[new cljs.core.Keyword(null,"toggles","toggles",1077909479),self__.toggles],null)),(new cljs.core.PersistentVector(null,2,(5),cljs.core.PersistentVector.EMPTY_NODE,[new cljs.core.Keyword(null,"transition","transition",765692007),self__.transition],null))], null),self__.__extmap));
 }));
 
-(shadow.animate.AnimationStep.prototype.cljs$core$IIterable$_iterator$arity$1 = (function (G__41764){
+(shadow.animate.AnimationStep.prototype.cljs$core$IIterable$_iterator$arity$1 = (function (G__42297){
 var self__ = this;
-var G__41764__$1 = this;
-return (new cljs.core.RecordIter((0),G__41764__$1,5,new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"el","el",-1618201118),new cljs.core.Keyword(null,"from","from",1815293044),new cljs.core.Keyword(null,"to","to",192099007),new cljs.core.Keyword(null,"toggles","toggles",1077909479),new cljs.core.Keyword(null,"transition","transition",765692007)], null),(cljs.core.truth_(self__.__extmap)?cljs.core._iterator(self__.__extmap):cljs.core.nil_iter())));
+var G__42297__$1 = this;
+return (new cljs.core.RecordIter((0),G__42297__$1,5,new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"el","el",-1618201118),new cljs.core.Keyword(null,"from","from",1815293044),new cljs.core.Keyword(null,"to","to",192099007),new cljs.core.Keyword(null,"toggles","toggles",1077909479),new cljs.core.Keyword(null,"transition","transition",765692007)], null),(cljs.core.truth_(self__.__extmap)?cljs.core._iterator(self__.__extmap):cljs.core.nil_iter())));
 }));
 
 (shadow.animate.AnimationStep.prototype.cljs$core$IMeta$_meta$arity$1 = (function (this__5298__auto__){
@@ -494,10 +494,10 @@ return h__5111__auto____$1;
 }
 }));
 
-(shadow.animate.AnimationStep.prototype.cljs$core$IEquiv$_equiv$arity$2 = (function (this41766,other41767){
+(shadow.animate.AnimationStep.prototype.cljs$core$IEquiv$_equiv$arity$2 = (function (this42299,other42300){
 var self__ = this;
-var this41766__$1 = this;
-return (((!((other41767 == null)))) && ((((this41766__$1.constructor === other41767.constructor)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41766__$1.el,other41767.el)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41766__$1.from,other41767.from)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41766__$1.to,other41767.to)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41766__$1.toggles,other41767.toggles)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41766__$1.transition,other41767.transition)) && (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41766__$1.__extmap,other41767.__extmap)))))))))))))));
+var this42299__$1 = this;
+return (((!((other42300 == null)))) && ((((this42299__$1.constructor === other42300.constructor)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this42299__$1.el,other42300.el)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this42299__$1.from,other42300.from)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this42299__$1.to,other42300.to)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this42299__$1.toggles,other42300.toggles)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this42299__$1.transition,other42300.transition)) && (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this42299__$1.__extmap,other42300.__extmap)))))))))))))));
 }));
 
 (shadow.animate.AnimationStep.prototype.cljs$core$IMap$_dissoc$arity$2 = (function (this__5310__auto__,k__5311__auto__){
@@ -510,12 +510,12 @@ return (new shadow.animate.AnimationStep(self__.el,self__.from,self__.to,self__.
 }
 }));
 
-(shadow.animate.AnimationStep.prototype.cljs$core$IAssociative$_contains_key_QMARK_$arity$2 = (function (this__5307__auto__,k41765){
+(shadow.animate.AnimationStep.prototype.cljs$core$IAssociative$_contains_key_QMARK_$arity$2 = (function (this__5307__auto__,k42298){
 var self__ = this;
 var this__5307__auto____$1 = this;
-var G__41861 = k41765;
-var G__41861__$1 = (((G__41861 instanceof cljs.core.Keyword))?G__41861.fqn:null);
-switch (G__41861__$1) {
+var G__42313 = k42298;
+var G__42313__$1 = (((G__42313 instanceof cljs.core.Keyword))?G__42313.fqn:null);
+switch (G__42313__$1) {
 case "el":
 case "from":
 case "to":
@@ -525,32 +525,32 @@ return true;
 
 break;
 default:
-return cljs.core.contains_QMARK_(self__.__extmap,k41765);
+return cljs.core.contains_QMARK_(self__.__extmap,k42298);
 
 }
 }));
 
-(shadow.animate.AnimationStep.prototype.cljs$core$IAssociative$_assoc$arity$3 = (function (this__5308__auto__,k__5309__auto__,G__41764){
+(shadow.animate.AnimationStep.prototype.cljs$core$IAssociative$_assoc$arity$3 = (function (this__5308__auto__,k__5309__auto__,G__42297){
 var self__ = this;
 var this__5308__auto____$1 = this;
-var pred__41866 = cljs.core.keyword_identical_QMARK_;
-var expr__41867 = k__5309__auto__;
-if(cljs.core.truth_((pred__41866.cljs$core$IFn$_invoke$arity$2 ? pred__41866.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"el","el",-1618201118),expr__41867) : pred__41866.call(null, new cljs.core.Keyword(null,"el","el",-1618201118),expr__41867)))){
-return (new shadow.animate.AnimationStep(G__41764,self__.from,self__.to,self__.toggles,self__.transition,self__.__meta,self__.__extmap,null));
+var pred__42314 = cljs.core.keyword_identical_QMARK_;
+var expr__42315 = k__5309__auto__;
+if(cljs.core.truth_((pred__42314.cljs$core$IFn$_invoke$arity$2 ? pred__42314.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"el","el",-1618201118),expr__42315) : pred__42314.call(null, new cljs.core.Keyword(null,"el","el",-1618201118),expr__42315)))){
+return (new shadow.animate.AnimationStep(G__42297,self__.from,self__.to,self__.toggles,self__.transition,self__.__meta,self__.__extmap,null));
 } else {
-if(cljs.core.truth_((pred__41866.cljs$core$IFn$_invoke$arity$2 ? pred__41866.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"from","from",1815293044),expr__41867) : pred__41866.call(null, new cljs.core.Keyword(null,"from","from",1815293044),expr__41867)))){
-return (new shadow.animate.AnimationStep(self__.el,G__41764,self__.to,self__.toggles,self__.transition,self__.__meta,self__.__extmap,null));
+if(cljs.core.truth_((pred__42314.cljs$core$IFn$_invoke$arity$2 ? pred__42314.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"from","from",1815293044),expr__42315) : pred__42314.call(null, new cljs.core.Keyword(null,"from","from",1815293044),expr__42315)))){
+return (new shadow.animate.AnimationStep(self__.el,G__42297,self__.to,self__.toggles,self__.transition,self__.__meta,self__.__extmap,null));
 } else {
-if(cljs.core.truth_((pred__41866.cljs$core$IFn$_invoke$arity$2 ? pred__41866.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"to","to",192099007),expr__41867) : pred__41866.call(null, new cljs.core.Keyword(null,"to","to",192099007),expr__41867)))){
-return (new shadow.animate.AnimationStep(self__.el,self__.from,G__41764,self__.toggles,self__.transition,self__.__meta,self__.__extmap,null));
+if(cljs.core.truth_((pred__42314.cljs$core$IFn$_invoke$arity$2 ? pred__42314.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"to","to",192099007),expr__42315) : pred__42314.call(null, new cljs.core.Keyword(null,"to","to",192099007),expr__42315)))){
+return (new shadow.animate.AnimationStep(self__.el,self__.from,G__42297,self__.toggles,self__.transition,self__.__meta,self__.__extmap,null));
 } else {
-if(cljs.core.truth_((pred__41866.cljs$core$IFn$_invoke$arity$2 ? pred__41866.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"toggles","toggles",1077909479),expr__41867) : pred__41866.call(null, new cljs.core.Keyword(null,"toggles","toggles",1077909479),expr__41867)))){
-return (new shadow.animate.AnimationStep(self__.el,self__.from,self__.to,G__41764,self__.transition,self__.__meta,self__.__extmap,null));
+if(cljs.core.truth_((pred__42314.cljs$core$IFn$_invoke$arity$2 ? pred__42314.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"toggles","toggles",1077909479),expr__42315) : pred__42314.call(null, new cljs.core.Keyword(null,"toggles","toggles",1077909479),expr__42315)))){
+return (new shadow.animate.AnimationStep(self__.el,self__.from,self__.to,G__42297,self__.transition,self__.__meta,self__.__extmap,null));
 } else {
-if(cljs.core.truth_((pred__41866.cljs$core$IFn$_invoke$arity$2 ? pred__41866.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"transition","transition",765692007),expr__41867) : pred__41866.call(null, new cljs.core.Keyword(null,"transition","transition",765692007),expr__41867)))){
-return (new shadow.animate.AnimationStep(self__.el,self__.from,self__.to,self__.toggles,G__41764,self__.__meta,self__.__extmap,null));
+if(cljs.core.truth_((pred__42314.cljs$core$IFn$_invoke$arity$2 ? pred__42314.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"transition","transition",765692007),expr__42315) : pred__42314.call(null, new cljs.core.Keyword(null,"transition","transition",765692007),expr__42315)))){
+return (new shadow.animate.AnimationStep(self__.el,self__.from,self__.to,self__.toggles,G__42297,self__.__meta,self__.__extmap,null));
 } else {
-return (new shadow.animate.AnimationStep(self__.el,self__.from,self__.to,self__.toggles,self__.transition,self__.__meta,cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(self__.__extmap,k__5309__auto__,G__41764),null));
+return (new shadow.animate.AnimationStep(self__.el,self__.from,self__.to,self__.toggles,self__.transition,self__.__meta,cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(self__.__extmap,k__5309__auto__,G__42297),null));
 }
 }
 }
@@ -564,10 +564,10 @@ var this__5313__auto____$1 = this;
 return cljs.core.seq(cljs.core.concat.cljs$core$IFn$_invoke$arity$2(new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [(new cljs.core.MapEntry(new cljs.core.Keyword(null,"el","el",-1618201118),self__.el,null)),(new cljs.core.MapEntry(new cljs.core.Keyword(null,"from","from",1815293044),self__.from,null)),(new cljs.core.MapEntry(new cljs.core.Keyword(null,"to","to",192099007),self__.to,null)),(new cljs.core.MapEntry(new cljs.core.Keyword(null,"toggles","toggles",1077909479),self__.toggles,null)),(new cljs.core.MapEntry(new cljs.core.Keyword(null,"transition","transition",765692007),self__.transition,null))], null),self__.__extmap));
 }));
 
-(shadow.animate.AnimationStep.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (this__5299__auto__,G__41764){
+(shadow.animate.AnimationStep.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (this__5299__auto__,G__42297){
 var self__ = this;
 var this__5299__auto____$1 = this;
-return (new shadow.animate.AnimationStep(self__.el,self__.from,self__.to,self__.toggles,self__.transition,G__41764,self__.__extmap,self__.__hash));
+return (new shadow.animate.AnimationStep(self__.el,self__.from,self__.to,self__.toggles,self__.transition,G__42297,self__.__extmap,self__.__hash));
 }));
 
 (shadow.animate.AnimationStep.prototype.cljs$core$ICollection$_conj$arity$2 = (function (this__5305__auto__,entry__5306__auto__){
@@ -604,36 +604,36 @@ return (new shadow.animate.AnimationStep(el,from,to,toggles,transition,null,null
 /**
  * Factory function for shadow.animate/AnimationStep, taking a map of keywords to field values.
  */
-shadow.animate.map__GT_AnimationStep = (function shadow$animate$map__GT_AnimationStep(G__41781){
-var extmap__5342__auto__ = (function (){var G__41884 = cljs.core.dissoc.cljs$core$IFn$_invoke$arity$variadic(G__41781,new cljs.core.Keyword(null,"el","el",-1618201118),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"from","from",1815293044),new cljs.core.Keyword(null,"to","to",192099007),new cljs.core.Keyword(null,"toggles","toggles",1077909479),new cljs.core.Keyword(null,"transition","transition",765692007)], 0));
-if(cljs.core.record_QMARK_(G__41781)){
-return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,G__41884);
+shadow.animate.map__GT_AnimationStep = (function shadow$animate$map__GT_AnimationStep(G__42301){
+var extmap__5342__auto__ = (function (){var G__42317 = cljs.core.dissoc.cljs$core$IFn$_invoke$arity$variadic(G__42301,new cljs.core.Keyword(null,"el","el",-1618201118),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"from","from",1815293044),new cljs.core.Keyword(null,"to","to",192099007),new cljs.core.Keyword(null,"toggles","toggles",1077909479),new cljs.core.Keyword(null,"transition","transition",765692007)], 0));
+if(cljs.core.record_QMARK_(G__42301)){
+return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,G__42317);
 } else {
-return G__41884;
+return G__42317;
 }
 })();
-return (new shadow.animate.AnimationStep(new cljs.core.Keyword(null,"el","el",-1618201118).cljs$core$IFn$_invoke$arity$1(G__41781),new cljs.core.Keyword(null,"from","from",1815293044).cljs$core$IFn$_invoke$arity$1(G__41781),new cljs.core.Keyword(null,"to","to",192099007).cljs$core$IFn$_invoke$arity$1(G__41781),new cljs.core.Keyword(null,"toggles","toggles",1077909479).cljs$core$IFn$_invoke$arity$1(G__41781),new cljs.core.Keyword(null,"transition","transition",765692007).cljs$core$IFn$_invoke$arity$1(G__41781),null,cljs.core.not_empty(extmap__5342__auto__),null));
+return (new shadow.animate.AnimationStep(new cljs.core.Keyword(null,"el","el",-1618201118).cljs$core$IFn$_invoke$arity$1(G__42301),new cljs.core.Keyword(null,"from","from",1815293044).cljs$core$IFn$_invoke$arity$1(G__42301),new cljs.core.Keyword(null,"to","to",192099007).cljs$core$IFn$_invoke$arity$1(G__42301),new cljs.core.Keyword(null,"toggles","toggles",1077909479).cljs$core$IFn$_invoke$arity$1(G__42301),new cljs.core.Keyword(null,"transition","transition",765692007).cljs$core$IFn$_invoke$arity$1(G__42301),null,cljs.core.not_empty(extmap__5342__auto__),null));
 });
 
 shadow.animate.setup = (function shadow$animate$setup(duration,elements){
-var items = cljs.core.into_array.cljs$core$IFn$_invoke$arity$1((function (){var iter__5480__auto__ = (function shadow$animate$setup_$_iter__41905(s__41906){
+var items = cljs.core.into_array.cljs$core$IFn$_invoke$arity$1((function (){var iter__5480__auto__ = (function shadow$animate$setup_$_iter__42318(s__42319){
 return (new cljs.core.LazySeq(null,(function (){
-var s__41906__$1 = s__41906;
+var s__42319__$1 = s__42319;
 while(true){
-var temp__5823__auto__ = cljs.core.seq(s__41906__$1);
+var temp__5823__auto__ = cljs.core.seq(s__42319__$1);
 if(temp__5823__auto__){
-var s__41906__$2 = temp__5823__auto__;
-if(cljs.core.chunked_seq_QMARK_(s__41906__$2)){
-var c__5478__auto__ = cljs.core.chunk_first(s__41906__$2);
+var s__42319__$2 = temp__5823__auto__;
+if(cljs.core.chunked_seq_QMARK_(s__42319__$2)){
+var c__5478__auto__ = cljs.core.chunk_first(s__42319__$2);
 var size__5479__auto__ = cljs.core.count(c__5478__auto__);
-var b__41908 = cljs.core.chunk_buffer(size__5479__auto__);
-if((function (){var i__41907 = (0);
+var b__42321 = cljs.core.chunk_buffer(size__5479__auto__);
+if((function (){var i__42320 = (0);
 while(true){
-if((i__41907 < size__5479__auto__)){
-var vec__41915 = cljs.core._nth(c__5478__auto__,i__41907);
-var el = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41915,(0),null);
-var adef = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41915,(1),null);
-cljs.core.chunk_append(b__41908,(function (){
+if((i__42320 < size__5479__auto__)){
+var vec__42322 = cljs.core._nth(c__5478__auto__,i__42320);
+var el = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42322,(0),null);
+var adef = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42322,(1),null);
+cljs.core.chunk_append(b__42321,(function (){
 if((((!((adef == null))))?((((false) || ((cljs.core.PROTOCOL_SENTINEL === adef.shadow$animate$Animation$))))?true:(((!adef.cljs$lang$protocol_mask$partition$))?cljs.core.native_satisfies_QMARK_(shadow.animate.Animation,adef):false)):cljs.core.native_satisfies_QMARK_(shadow.animate.Animation,adef))){
 } else {
 throw cljs.core.ex_info.cljs$core$IFn$_invoke$arity$2("invalid animation",new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"el","el",-1618201118),el,new cljs.core.Keyword(null,"animation","animation",-1248293244),adef], null));
@@ -646,8 +646,8 @@ return (new shadow.animate.AnimationStep(shadow.dom.dom_node(el),cljs.core.clj__
 })()
 );
 
-var G__42379 = (i__41907 + (1));
-i__41907 = G__42379;
+var G__42453 = (i__42320 + (1));
+i__42320 = G__42453;
 continue;
 } else {
 return true;
@@ -655,14 +655,14 @@ return true;
 break;
 }
 })()){
-return cljs.core.chunk_cons(cljs.core.chunk(b__41908),shadow$animate$setup_$_iter__41905(cljs.core.chunk_rest(s__41906__$2)));
+return cljs.core.chunk_cons(cljs.core.chunk(b__42321),shadow$animate$setup_$_iter__42318(cljs.core.chunk_rest(s__42319__$2)));
 } else {
-return cljs.core.chunk_cons(cljs.core.chunk(b__41908),null);
+return cljs.core.chunk_cons(cljs.core.chunk(b__42321),null);
 }
 } else {
-var vec__41939 = cljs.core.first(s__41906__$2);
-var el = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41939,(0),null);
-var adef = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41939,(1),null);
+var vec__42331 = cljs.core.first(s__42319__$2);
+var el = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42331,(0),null);
+var adef = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42331,(1),null);
 return cljs.core.cons((function (){
 if((((!((adef == null))))?((((false) || ((cljs.core.PROTOCOL_SENTINEL === adef.shadow$animate$Animation$))))?true:(((!adef.cljs$lang$protocol_mask$partition$))?cljs.core.native_satisfies_QMARK_(shadow.animate.Animation,adef):false)):cljs.core.native_satisfies_QMARK_(shadow.animate.Animation,adef))){
 } else {
@@ -674,7 +674,7 @@ var to = shadow.animate._animate_to(adef);
 var toggles = shadow.animate._animate_toggles(adef);
 return (new shadow.animate.AnimationStep(shadow.dom.dom_node(el),cljs.core.clj__GT_js(from),cljs.core.clj__GT_js(to),cljs.core.clj__GT_js(toggles),shadow.animate.transition_string(duration,adef),null,null,null));
 })()
-,shadow$animate$setup_$_iter__41905(cljs.core.rest(s__41906__$2)));
+,shadow$animate$setup_$_iter__42318(cljs.core.rest(s__42319__$2)));
 }
 } else {
 return null;
@@ -690,101 +690,101 @@ return (new shadow.animate.Animator(duration,items));
 shadow.animate.continue_BANG_ = (function shadow$animate$continue_BANG_(animator){
 shadow.animate.start_BANG_(animator);
 
-var c__38027__auto__ = cljs.core.async.chan.cljs$core$IFn$_invoke$arity$1((1));
+var c__38026__auto__ = cljs.core.async.chan.cljs$core$IFn$_invoke$arity$1((1));
 cljs.core.async.impl.dispatch.run((function (){
-var f__38028__auto__ = (function (){var switch__37780__auto__ = (function (state_41988){
-var state_val_41993 = (state_41988[(1)]);
-if((state_val_41993 === (1))){
-var inst_41982 = shadow.animate.get_duration(animator);
-var inst_41983 = cljs.core.async.timeout(inst_41982);
-var state_41988__$1 = state_41988;
-return cljs.core.async.impl.ioc_helpers.take_BANG_(state_41988__$1,(2),inst_41983);
+var f__38027__auto__ = (function (){var switch__37906__auto__ = (function (state_42341){
+var state_val_42342 = (state_42341[(1)]);
+if((state_val_42342 === (1))){
+var inst_42335 = shadow.animate.get_duration(animator);
+var inst_42336 = cljs.core.async.timeout(inst_42335);
+var state_42341__$1 = state_42341;
+return cljs.core.async.impl.ioc_helpers.take_BANG_(state_42341__$1,(2),inst_42336);
 } else {
-if((state_val_41993 === (2))){
-var inst_41985 = (state_41988[(2)]);
-var inst_41986 = shadow.animate.finish_BANG_(animator);
-var state_41988__$1 = (function (){var statearr_42015 = state_41988;
-(statearr_42015[(7)] = inst_41985);
+if((state_val_42342 === (2))){
+var inst_42338 = (state_42341[(2)]);
+var inst_42339 = shadow.animate.finish_BANG_(animator);
+var state_42341__$1 = (function (){var statearr_42343 = state_42341;
+(statearr_42343[(7)] = inst_42338);
 
-(statearr_42015[(8)] = inst_41986);
+(statearr_42343[(8)] = inst_42339);
 
-return statearr_42015;
+return statearr_42343;
 })();
-return cljs.core.async.impl.ioc_helpers.return_chan(state_41988__$1,new cljs.core.Keyword(null,"done","done",-889844188));
+return cljs.core.async.impl.ioc_helpers.return_chan(state_42341__$1,new cljs.core.Keyword(null,"done","done",-889844188));
 } else {
 return null;
 }
 }
 });
 return (function() {
-var shadow$animate$continue_BANG__$_state_machine__37781__auto__ = null;
-var shadow$animate$continue_BANG__$_state_machine__37781__auto____0 = (function (){
-var statearr_42016 = [null,null,null,null,null,null,null,null,null];
-(statearr_42016[(0)] = shadow$animate$continue_BANG__$_state_machine__37781__auto__);
+var shadow$animate$continue_BANG__$_state_machine__37907__auto__ = null;
+var shadow$animate$continue_BANG__$_state_machine__37907__auto____0 = (function (){
+var statearr_42344 = [null,null,null,null,null,null,null,null,null];
+(statearr_42344[(0)] = shadow$animate$continue_BANG__$_state_machine__37907__auto__);
 
-(statearr_42016[(1)] = (1));
+(statearr_42344[(1)] = (1));
 
-return statearr_42016;
+return statearr_42344;
 });
-var shadow$animate$continue_BANG__$_state_machine__37781__auto____1 = (function (state_41988){
+var shadow$animate$continue_BANG__$_state_machine__37907__auto____1 = (function (state_42341){
 while(true){
-var ret_value__37782__auto__ = (function (){try{while(true){
-var result__37783__auto__ = switch__37780__auto__(state_41988);
-if(cljs.core.keyword_identical_QMARK_(result__37783__auto__,new cljs.core.Keyword(null,"recur","recur",-437573268))){
+var ret_value__37908__auto__ = (function (){try{while(true){
+var result__37909__auto__ = switch__37906__auto__(state_42341);
+if(cljs.core.keyword_identical_QMARK_(result__37909__auto__,new cljs.core.Keyword(null,"recur","recur",-437573268))){
 continue;
 } else {
-return result__37783__auto__;
+return result__37909__auto__;
 }
 break;
 }
-}catch (e42018){var ex__37784__auto__ = e42018;
-var statearr_42019_42384 = state_41988;
-(statearr_42019_42384[(2)] = ex__37784__auto__);
+}catch (e42345){var ex__37910__auto__ = e42345;
+var statearr_42346_42456 = state_42341;
+(statearr_42346_42456[(2)] = ex__37910__auto__);
 
 
-if(cljs.core.seq((state_41988[(4)]))){
-var statearr_42020_42385 = state_41988;
-(statearr_42020_42385[(1)] = cljs.core.first((state_41988[(4)])));
+if(cljs.core.seq((state_42341[(4)]))){
+var statearr_42347_42457 = state_42341;
+(statearr_42347_42457[(1)] = cljs.core.first((state_42341[(4)])));
 
 } else {
-throw ex__37784__auto__;
+throw ex__37910__auto__;
 }
 
 return new cljs.core.Keyword(null,"recur","recur",-437573268);
 }})();
-if(cljs.core.keyword_identical_QMARK_(ret_value__37782__auto__,new cljs.core.Keyword(null,"recur","recur",-437573268))){
-var G__42387 = state_41988;
-state_41988 = G__42387;
+if(cljs.core.keyword_identical_QMARK_(ret_value__37908__auto__,new cljs.core.Keyword(null,"recur","recur",-437573268))){
+var G__42458 = state_42341;
+state_42341 = G__42458;
 continue;
 } else {
-return ret_value__37782__auto__;
+return ret_value__37908__auto__;
 }
 break;
 }
 });
-shadow$animate$continue_BANG__$_state_machine__37781__auto__ = function(state_41988){
+shadow$animate$continue_BANG__$_state_machine__37907__auto__ = function(state_42341){
 switch(arguments.length){
 case 0:
-return shadow$animate$continue_BANG__$_state_machine__37781__auto____0.call(this);
+return shadow$animate$continue_BANG__$_state_machine__37907__auto____0.call(this);
 case 1:
-return shadow$animate$continue_BANG__$_state_machine__37781__auto____1.call(this,state_41988);
+return shadow$animate$continue_BANG__$_state_machine__37907__auto____1.call(this,state_42341);
 }
 throw(new Error('Invalid arity: ' + arguments.length));
 };
-shadow$animate$continue_BANG__$_state_machine__37781__auto__.cljs$core$IFn$_invoke$arity$0 = shadow$animate$continue_BANG__$_state_machine__37781__auto____0;
-shadow$animate$continue_BANG__$_state_machine__37781__auto__.cljs$core$IFn$_invoke$arity$1 = shadow$animate$continue_BANG__$_state_machine__37781__auto____1;
-return shadow$animate$continue_BANG__$_state_machine__37781__auto__;
+shadow$animate$continue_BANG__$_state_machine__37907__auto__.cljs$core$IFn$_invoke$arity$0 = shadow$animate$continue_BANG__$_state_machine__37907__auto____0;
+shadow$animate$continue_BANG__$_state_machine__37907__auto__.cljs$core$IFn$_invoke$arity$1 = shadow$animate$continue_BANG__$_state_machine__37907__auto____1;
+return shadow$animate$continue_BANG__$_state_machine__37907__auto__;
 })()
 })();
-var state__38029__auto__ = (function (){var statearr_42040 = f__38028__auto__();
-(statearr_42040[(6)] = c__38027__auto__);
+var state__38028__auto__ = (function (){var statearr_42353 = f__38027__auto__();
+(statearr_42353[(6)] = c__38026__auto__);
 
-return statearr_42040;
+return statearr_42353;
 })();
-return cljs.core.async.impl.ioc_helpers.run_state_machine_wrapped(state__38029__auto__);
+return cljs.core.async.impl.ioc_helpers.run_state_machine_wrapped(state__38028__auto__);
 }));
 
-return c__38027__auto__;
+return c__38026__auto__;
 });
 shadow.animate.start = (function shadow$animate$start(duration,elements){
 var animator = shadow.animate.setup(duration,elements);
@@ -799,77 +799,77 @@ return shadow.animate.continue_BANG_(animator);
  * @implements {cljs.core.IMeta}
  * @implements {cljs.core.IWithMeta}
 */
-shadow.animate.t_shadow$animate42065 = (function (attr,from,to,timing,delay,meta42066){
+shadow.animate.t_shadow$animate42356 = (function (attr,from,to,timing,delay,meta42357){
 this.attr = attr;
 this.from = from;
 this.to = to;
 this.timing = timing;
 this.delay = delay;
-this.meta42066 = meta42066;
+this.meta42357 = meta42357;
 this.cljs$lang$protocol_mask$partition0$ = 393216;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(shadow.animate.t_shadow$animate42065.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42067,meta42066__$1){
+(shadow.animate.t_shadow$animate42356.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42358,meta42357__$1){
 var self__ = this;
-var _42067__$1 = this;
-return (new shadow.animate.t_shadow$animate42065(self__.attr,self__.from,self__.to,self__.timing,self__.delay,meta42066__$1));
+var _42358__$1 = this;
+return (new shadow.animate.t_shadow$animate42356(self__.attr,self__.from,self__.to,self__.timing,self__.delay,meta42357__$1));
 }));
 
-(shadow.animate.t_shadow$animate42065.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42067){
+(shadow.animate.t_shadow$animate42356.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42358){
 var self__ = this;
-var _42067__$1 = this;
-return self__.meta42066;
+var _42358__$1 = this;
+return self__.meta42357;
 }));
 
-(shadow.animate.t_shadow$animate42065.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
+(shadow.animate.t_shadow$animate42356.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
 
-(shadow.animate.t_shadow$animate42065.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42356.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([self__.attr,self__.from]);
 }));
 
-(shadow.animate.t_shadow$animate42065.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42356.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([self__.attr,self__.to]);
 }));
 
-(shadow.animate.t_shadow$animate42065.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42356.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42065.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42356.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([self__.attr,self__.timing]);
 }));
 
-(shadow.animate.t_shadow$animate42065.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42356.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([self__.attr,self__.delay]);
 }));
 
-(shadow.animate.t_shadow$animate42065.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 6, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"attr","attr",1036399174,null),new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.Symbol(null,"timing","timing",-208693668,null),new cljs.core.Symbol(null,"delay","delay",1066306308,null),new cljs.core.Symbol(null,"meta42066","meta42066",-1198583904,null)], null);
+(shadow.animate.t_shadow$animate42356.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 6, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"attr","attr",1036399174,null),new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.Symbol(null,"timing","timing",-208693668,null),new cljs.core.Symbol(null,"delay","delay",1066306308,null),new cljs.core.Symbol(null,"meta42357","meta42357",-1035461154,null)], null);
 }));
 
-(shadow.animate.t_shadow$animate42065.cljs$lang$type = true);
+(shadow.animate.t_shadow$animate42356.cljs$lang$type = true);
 
-(shadow.animate.t_shadow$animate42065.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42065");
+(shadow.animate.t_shadow$animate42356.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42356");
 
-(shadow.animate.t_shadow$animate42065.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
-return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42065");
+(shadow.animate.t_shadow$animate42356.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
+return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42356");
 }));
 
 /**
- * Positional factory function for shadow.animate/t_shadow$animate42065.
+ * Positional factory function for shadow.animate/t_shadow$animate42356.
  */
-shadow.animate.__GT_t_shadow$animate42065 = (function shadow$animate$__GT_t_shadow$animate42065(attr,from,to,timing,delay,meta42066){
-return (new shadow.animate.t_shadow$animate42065(attr,from,to,timing,delay,meta42066));
+shadow.animate.__GT_t_shadow$animate42356 = (function shadow$animate$__GT_t_shadow$animate42356(attr,from,to,timing,delay,meta42357){
+return (new shadow.animate.t_shadow$animate42356(attr,from,to,timing,delay,meta42357));
 });
 
 
@@ -878,8 +878,8 @@ return (new shadow.animate.t_shadow$animate42065(attr,from,to,timing,delay,meta4
  * timing defaults to ease, delay to 0
  */
 shadow.animate.transition = (function shadow$animate$transition(var_args){
-var G__42061 = arguments.length;
-switch (G__42061) {
+var G__42355 = arguments.length;
+switch (G__42355) {
 case 3:
 return shadow.animate.transition.cljs$core$IFn$_invoke$arity$3((arguments[(0)]),(arguments[(1)]),(arguments[(2)]));
 
@@ -907,7 +907,7 @@ return shadow.animate.transition.cljs$core$IFn$_invoke$arity$5(attr,from,to,timi
 }));
 
 (shadow.animate.transition.cljs$core$IFn$_invoke$arity$5 = (function (attr,from,to,timing,delay){
-return (new shadow.animate.t_shadow$animate42065(attr,from,to,timing,delay,cljs.core.PersistentArrayMap.EMPTY));
+return (new shadow.animate.t_shadow$animate42356(attr,from,to,timing,delay,cljs.core.PersistentArrayMap.EMPTY));
 }));
 
 (shadow.animate.transition.cljs$lang$maxFixedArity = 5);
@@ -919,80 +919,80 @@ return (new shadow.animate.t_shadow$animate42065(attr,from,to,timing,delay,cljs.
  * @implements {cljs.core.IMeta}
  * @implements {cljs.core.IWithMeta}
 */
-shadow.animate.t_shadow$animate42076 = (function (attr,from,to,meta42077){
+shadow.animate.t_shadow$animate42359 = (function (attr,from,to,meta42360){
 this.attr = attr;
 this.from = from;
 this.to = to;
-this.meta42077 = meta42077;
+this.meta42360 = meta42360;
 this.cljs$lang$protocol_mask$partition0$ = 393216;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(shadow.animate.t_shadow$animate42076.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42078,meta42077__$1){
+(shadow.animate.t_shadow$animate42359.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42361,meta42360__$1){
 var self__ = this;
-var _42078__$1 = this;
-return (new shadow.animate.t_shadow$animate42076(self__.attr,self__.from,self__.to,meta42077__$1));
+var _42361__$1 = this;
+return (new shadow.animate.t_shadow$animate42359(self__.attr,self__.from,self__.to,meta42360__$1));
 }));
 
-(shadow.animate.t_shadow$animate42076.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42078){
+(shadow.animate.t_shadow$animate42359.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42361){
 var self__ = this;
-var _42078__$1 = this;
-return self__.meta42077;
+var _42361__$1 = this;
+return self__.meta42360;
 }));
 
-(shadow.animate.t_shadow$animate42076.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
+(shadow.animate.t_shadow$animate42359.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
 
-(shadow.animate.t_shadow$animate42076.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42359.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42076.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42359.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([self__.attr,self__.from]);
 }));
 
-(shadow.animate.t_shadow$animate42076.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42359.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([self__.attr,self__.to]);
 }));
 
-(shadow.animate.t_shadow$animate42076.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42359.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42076.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42359.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42076.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"attr","attr",1036399174,null),new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.Symbol(null,"meta42077","meta42077",-1658043547,null)], null);
+(shadow.animate.t_shadow$animate42359.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"attr","attr",1036399174,null),new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.Symbol(null,"meta42360","meta42360",2052518135,null)], null);
 }));
 
-(shadow.animate.t_shadow$animate42076.cljs$lang$type = true);
+(shadow.animate.t_shadow$animate42359.cljs$lang$type = true);
 
-(shadow.animate.t_shadow$animate42076.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42076");
+(shadow.animate.t_shadow$animate42359.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42359");
 
-(shadow.animate.t_shadow$animate42076.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
-return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42076");
+(shadow.animate.t_shadow$animate42359.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
+return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42359");
 }));
 
 /**
- * Positional factory function for shadow.animate/t_shadow$animate42076.
+ * Positional factory function for shadow.animate/t_shadow$animate42359.
  */
-shadow.animate.__GT_t_shadow$animate42076 = (function shadow$animate$__GT_t_shadow$animate42076(attr,from,to,meta42077){
-return (new shadow.animate.t_shadow$animate42076(attr,from,to,meta42077));
+shadow.animate.__GT_t_shadow$animate42359 = (function shadow$animate$__GT_t_shadow$animate42359(attr,from,to,meta42360){
+return (new shadow.animate.t_shadow$animate42359(attr,from,to,meta42360));
 });
 
 
 shadow.animate.toggle = (function shadow$animate$toggle(attr,from,to){
-return (new shadow.animate.t_shadow$animate42076(attr,from,to,cljs.core.PersistentArrayMap.EMPTY));
+return (new shadow.animate.t_shadow$animate42359(attr,from,to,cljs.core.PersistentArrayMap.EMPTY));
 });
 
 /**
@@ -1001,73 +1001,73 @@ return (new shadow.animate.t_shadow$animate42076(attr,from,to,cljs.core.Persiste
  * @implements {cljs.core.IMeta}
  * @implements {cljs.core.IWithMeta}
 */
-shadow.animate.t_shadow$animate42098 = (function (attrs,meta42099){
+shadow.animate.t_shadow$animate42364 = (function (attrs,meta42365){
 this.attrs = attrs;
-this.meta42099 = meta42099;
+this.meta42365 = meta42365;
 this.cljs$lang$protocol_mask$partition0$ = 393216;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(shadow.animate.t_shadow$animate42098.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42100,meta42099__$1){
+(shadow.animate.t_shadow$animate42364.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42366,meta42365__$1){
 var self__ = this;
-var _42100__$1 = this;
-return (new shadow.animate.t_shadow$animate42098(self__.attrs,meta42099__$1));
+var _42366__$1 = this;
+return (new shadow.animate.t_shadow$animate42364(self__.attrs,meta42365__$1));
 }));
 
-(shadow.animate.t_shadow$animate42098.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42100){
+(shadow.animate.t_shadow$animate42364.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42366){
 var self__ = this;
-var _42100__$1 = this;
-return self__.meta42099;
+var _42366__$1 = this;
+return self__.meta42365;
 }));
 
-(shadow.animate.t_shadow$animate42098.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
+(shadow.animate.t_shadow$animate42364.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
 
-(shadow.animate.t_shadow$animate42098.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42364.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42098.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42364.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.attrs;
 }));
 
-(shadow.animate.t_shadow$animate42098.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42364.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42098.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42364.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42098.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42364.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42098.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"attrs","attrs",-450137186,null),new cljs.core.Symbol(null,"meta42099","meta42099",636765990,null)], null);
+(shadow.animate.t_shadow$animate42364.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"attrs","attrs",-450137186,null),new cljs.core.Symbol(null,"meta42365","meta42365",-590097089,null)], null);
 }));
 
-(shadow.animate.t_shadow$animate42098.cljs$lang$type = true);
+(shadow.animate.t_shadow$animate42364.cljs$lang$type = true);
 
-(shadow.animate.t_shadow$animate42098.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42098");
+(shadow.animate.t_shadow$animate42364.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42364");
 
-(shadow.animate.t_shadow$animate42098.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
-return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42098");
+(shadow.animate.t_shadow$animate42364.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
+return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42364");
 }));
 
 /**
- * Positional factory function for shadow.animate/t_shadow$animate42098.
+ * Positional factory function for shadow.animate/t_shadow$animate42364.
  */
-shadow.animate.__GT_t_shadow$animate42098 = (function shadow$animate$__GT_t_shadow$animate42098(attrs,meta42099){
-return (new shadow.animate.t_shadow$animate42098(attrs,meta42099));
+shadow.animate.__GT_t_shadow$animate42364 = (function shadow$animate$__GT_t_shadow$animate42364(attrs,meta42365){
+return (new shadow.animate.t_shadow$animate42364(attrs,meta42365));
 });
 
 
@@ -1075,8 +1075,8 @@ return (new shadow.animate.t_shadow$animate42098(attrs,meta42099));
  * set attr to value when the animation starts
  */
 shadow.animate.set_attr = (function shadow$animate$set_attr(var_args){
-var G__42092 = arguments.length;
-switch (G__42092) {
+var G__42363 = arguments.length;
+switch (G__42363) {
 case 1:
 return shadow.animate.set_attr.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -1092,7 +1092,7 @@ throw (new Error(["Invalid arity: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(
 });
 
 (shadow.animate.set_attr.cljs$core$IFn$_invoke$arity$1 = (function (attrs){
-return (new shadow.animate.t_shadow$animate42098(attrs,cljs.core.PersistentArrayMap.EMPTY));
+return (new shadow.animate.t_shadow$animate42364(attrs,cljs.core.PersistentArrayMap.EMPTY));
 }));
 
 (shadow.animate.set_attr.cljs$core$IFn$_invoke$arity$2 = (function (attr,value){
@@ -1108,73 +1108,73 @@ return shadow.animate.set_attr.cljs$core$IFn$_invoke$arity$1(cljs.core.Persisten
  * @implements {cljs.core.IMeta}
  * @implements {cljs.core.IWithMeta}
 */
-shadow.animate.t_shadow$animate42118 = (function (attr,meta42119){
+shadow.animate.t_shadow$animate42370 = (function (attr,meta42371){
 this.attr = attr;
-this.meta42119 = meta42119;
+this.meta42371 = meta42371;
 this.cljs$lang$protocol_mask$partition0$ = 393216;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(shadow.animate.t_shadow$animate42118.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42120,meta42119__$1){
+(shadow.animate.t_shadow$animate42370.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42372,meta42371__$1){
 var self__ = this;
-var _42120__$1 = this;
-return (new shadow.animate.t_shadow$animate42118(self__.attr,meta42119__$1));
+var _42372__$1 = this;
+return (new shadow.animate.t_shadow$animate42370(self__.attr,meta42371__$1));
 }));
 
-(shadow.animate.t_shadow$animate42118.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42120){
+(shadow.animate.t_shadow$animate42370.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42372){
 var self__ = this;
-var _42120__$1 = this;
-return self__.meta42119;
+var _42372__$1 = this;
+return self__.meta42371;
 }));
 
-(shadow.animate.t_shadow$animate42118.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
+(shadow.animate.t_shadow$animate42370.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
 
-(shadow.animate.t_shadow$animate42118.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
-var self__ = this;
-var ___$1 = this;
-return cljs.core.PersistentArrayMap.EMPTY;
-}));
-
-(shadow.animate.t_shadow$animate42118.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42370.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42118.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42370.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
+var self__ = this;
+var ___$1 = this;
+return cljs.core.PersistentArrayMap.EMPTY;
+}));
+
+(shadow.animate.t_shadow$animate42370.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([self__.attr,null]);
 }));
 
-(shadow.animate.t_shadow$animate42118.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42370.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42118.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42370.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42118.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"attr","attr",1036399174,null),new cljs.core.Symbol(null,"meta42119","meta42119",1125471295,null)], null);
+(shadow.animate.t_shadow$animate42370.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"attr","attr",1036399174,null),new cljs.core.Symbol(null,"meta42371","meta42371",1707865501,null)], null);
 }));
 
-(shadow.animate.t_shadow$animate42118.cljs$lang$type = true);
+(shadow.animate.t_shadow$animate42370.cljs$lang$type = true);
 
-(shadow.animate.t_shadow$animate42118.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42118");
+(shadow.animate.t_shadow$animate42370.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42370");
 
-(shadow.animate.t_shadow$animate42118.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
-return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42118");
+(shadow.animate.t_shadow$animate42370.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
+return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42370");
 }));
 
 /**
- * Positional factory function for shadow.animate/t_shadow$animate42118.
+ * Positional factory function for shadow.animate/t_shadow$animate42370.
  */
-shadow.animate.__GT_t_shadow$animate42118 = (function shadow$animate$__GT_t_shadow$animate42118(attr,meta42119){
-return (new shadow.animate.t_shadow$animate42118(attr,meta42119));
+shadow.animate.__GT_t_shadow$animate42370 = (function shadow$animate$__GT_t_shadow$animate42370(attr,meta42371){
+return (new shadow.animate.t_shadow$animate42370(attr,meta42371));
 });
 
 
@@ -1184,7 +1184,7 @@ return (new shadow.animate.t_shadow$animate42118(attr,meta42119));
  * inherited and we only used for previous transitions
  */
 shadow.animate.delete_attr = (function shadow$animate$delete_attr(attr){
-return (new shadow.animate.t_shadow$animate42118(attr,cljs.core.PersistentArrayMap.EMPTY));
+return (new shadow.animate.t_shadow$animate42370(attr,cljs.core.PersistentArrayMap.EMPTY));
 });
 
 /**
@@ -1193,7 +1193,7 @@ return (new shadow.animate.t_shadow$animate42118(attr,cljs.core.PersistentArrayM
  * @implements {cljs.core.IMeta}
  * @implements {cljs.core.IWithMeta}
 */
-shadow.animate.t_shadow$animate42167 = (function (transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42168){
+shadow.animate.t_shadow$animate42380 = (function (transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42381){
 this.transitions = transitions;
 this.to = to;
 this.from = from;
@@ -1201,71 +1201,71 @@ this.toggles = toggles;
 this.timings = timings;
 this.delays = delays;
 this.temp__5821__auto__ = temp__5821__auto__;
-this.meta42168 = meta42168;
+this.meta42381 = meta42381;
 this.cljs$lang$protocol_mask$partition0$ = 393216;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(shadow.animate.t_shadow$animate42167.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42169,meta42168__$1){
+(shadow.animate.t_shadow$animate42380.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42382,meta42381__$1){
 var self__ = this;
-var _42169__$1 = this;
-return (new shadow.animate.t_shadow$animate42167(self__.transitions,self__.to,self__.from,self__.toggles,self__.timings,self__.delays,self__.temp__5821__auto__,meta42168__$1));
+var _42382__$1 = this;
+return (new shadow.animate.t_shadow$animate42380(self__.transitions,self__.to,self__.from,self__.toggles,self__.timings,self__.delays,self__.temp__5821__auto__,meta42381__$1));
 }));
 
-(shadow.animate.t_shadow$animate42167.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42169){
+(shadow.animate.t_shadow$animate42380.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42382){
 var self__ = this;
-var _42169__$1 = this;
-return self__.meta42168;
+var _42382__$1 = this;
+return self__.meta42381;
 }));
 
-(shadow.animate.t_shadow$animate42167.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
+(shadow.animate.t_shadow$animate42380.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
 
-(shadow.animate.t_shadow$animate42167.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42380.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.from;
 }));
 
-(shadow.animate.t_shadow$animate42167.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42380.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.to;
 }));
 
-(shadow.animate.t_shadow$animate42167.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42380.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.toggles;
 }));
 
-(shadow.animate.t_shadow$animate42167.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42380.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.timings;
 }));
 
-(shadow.animate.t_shadow$animate42167.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42380.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.delays;
 }));
 
-(shadow.animate.t_shadow$animate42167.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 8, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"transitions","transitions",-405684594,null),new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.Symbol(null,"toggles","toggles",-1576526290,null),new cljs.core.Symbol(null,"timings","timings",-569636600,null),new cljs.core.Symbol(null,"delays","delays",-873843187,null),new cljs.core.Symbol(null,"temp__5821__auto__","temp__5821__auto__",-711172737,null),new cljs.core.Symbol(null,"meta42168","meta42168",-1126733329,null)], null);
+(shadow.animate.t_shadow$animate42380.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 8, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"transitions","transitions",-405684594,null),new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.Symbol(null,"toggles","toggles",-1576526290,null),new cljs.core.Symbol(null,"timings","timings",-569636600,null),new cljs.core.Symbol(null,"delays","delays",-873843187,null),new cljs.core.Symbol(null,"temp__5821__auto__","temp__5821__auto__",-711172737,null),new cljs.core.Symbol(null,"meta42381","meta42381",1226122768,null)], null);
 }));
 
-(shadow.animate.t_shadow$animate42167.cljs$lang$type = true);
+(shadow.animate.t_shadow$animate42380.cljs$lang$type = true);
 
-(shadow.animate.t_shadow$animate42167.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42167");
+(shadow.animate.t_shadow$animate42380.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42380");
 
-(shadow.animate.t_shadow$animate42167.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
-return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42167");
+(shadow.animate.t_shadow$animate42380.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
+return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42380");
 }));
 
 /**
- * Positional factory function for shadow.animate/t_shadow$animate42167.
+ * Positional factory function for shadow.animate/t_shadow$animate42380.
  */
-shadow.animate.__GT_t_shadow$animate42167 = (function shadow$animate$__GT_t_shadow$animate42167(transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42168){
-return (new shadow.animate.t_shadow$animate42167(transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42168));
+shadow.animate.__GT_t_shadow$animate42380 = (function shadow$animate$__GT_t_shadow$animate42380(transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42381){
+return (new shadow.animate.t_shadow$animate42380(transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42381));
 });
 
 
@@ -1276,7 +1276,7 @@ return (new shadow.animate.t_shadow$animate42167(transitions,to,from,toggles,tim
  * @implements {cljs.core.IMeta}
  * @implements {cljs.core.IWithMeta}
 */
-shadow.animate.t_shadow$animate42188 = (function (transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42189){
+shadow.animate.t_shadow$animate42384 = (function (transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42385){
 this.transitions = transitions;
 this.to = to;
 this.from = from;
@@ -1284,84 +1284,84 @@ this.toggles = toggles;
 this.timings = timings;
 this.delays = delays;
 this.temp__5821__auto__ = temp__5821__auto__;
-this.meta42189 = meta42189;
+this.meta42385 = meta42385;
 this.cljs$lang$protocol_mask$partition0$ = 393216;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(shadow.animate.t_shadow$animate42188.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42190,meta42189__$1){
+(shadow.animate.t_shadow$animate42384.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42386,meta42385__$1){
 var self__ = this;
-var _42190__$1 = this;
-return (new shadow.animate.t_shadow$animate42188(self__.transitions,self__.to,self__.from,self__.toggles,self__.timings,self__.delays,self__.temp__5821__auto__,meta42189__$1));
+var _42386__$1 = this;
+return (new shadow.animate.t_shadow$animate42384(self__.transitions,self__.to,self__.from,self__.toggles,self__.timings,self__.delays,self__.temp__5821__auto__,meta42385__$1));
 }));
 
-(shadow.animate.t_shadow$animate42188.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42190){
+(shadow.animate.t_shadow$animate42384.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42386){
 var self__ = this;
-var _42190__$1 = this;
-return self__.meta42189;
+var _42386__$1 = this;
+return self__.meta42385;
 }));
 
-(shadow.animate.t_shadow$animate42188.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
+(shadow.animate.t_shadow$animate42384.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
 
-(shadow.animate.t_shadow$animate42188.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42384.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.from;
 }));
 
-(shadow.animate.t_shadow$animate42188.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42384.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.to;
 }));
 
-(shadow.animate.t_shadow$animate42188.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42384.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.toggles;
 }));
 
-(shadow.animate.t_shadow$animate42188.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42384.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.timings;
 }));
 
-(shadow.animate.t_shadow$animate42188.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42384.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return self__.delays;
 }));
 
-(shadow.animate.t_shadow$animate42188.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 8, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"transitions","transitions",-405684594,null),cljs.core.with_meta(new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tag","tag",-1290361223),new cljs.core.Symbol(null,"any","any",-948528346,null)], null)),cljs.core.with_meta(new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tag","tag",-1290361223),new cljs.core.Symbol(null,"any","any",-948528346,null)], null)),cljs.core.with_meta(new cljs.core.Symbol(null,"toggles","toggles",-1576526290,null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tag","tag",-1290361223),new cljs.core.Symbol(null,"any","any",-948528346,null)], null)),cljs.core.with_meta(new cljs.core.Symbol(null,"timings","timings",-569636600,null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tag","tag",-1290361223),new cljs.core.Symbol(null,"any","any",-948528346,null)], null)),cljs.core.with_meta(new cljs.core.Symbol(null,"delays","delays",-873843187,null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tag","tag",-1290361223),new cljs.core.Symbol(null,"any","any",-948528346,null)], null)),new cljs.core.Symbol(null,"temp__5821__auto__","temp__5821__auto__",-711172737,null),new cljs.core.Symbol(null,"meta42189","meta42189",1442161245,null)], null);
+(shadow.animate.t_shadow$animate42384.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 8, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"transitions","transitions",-405684594,null),cljs.core.with_meta(new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tag","tag",-1290361223),new cljs.core.Symbol(null,"any","any",-948528346,null)], null)),cljs.core.with_meta(new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tag","tag",-1290361223),new cljs.core.Symbol(null,"any","any",-948528346,null)], null)),cljs.core.with_meta(new cljs.core.Symbol(null,"toggles","toggles",-1576526290,null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tag","tag",-1290361223),new cljs.core.Symbol(null,"any","any",-948528346,null)], null)),cljs.core.with_meta(new cljs.core.Symbol(null,"timings","timings",-569636600,null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tag","tag",-1290361223),new cljs.core.Symbol(null,"any","any",-948528346,null)], null)),cljs.core.with_meta(new cljs.core.Symbol(null,"delays","delays",-873843187,null),new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"tag","tag",-1290361223),new cljs.core.Symbol(null,"any","any",-948528346,null)], null)),new cljs.core.Symbol(null,"temp__5821__auto__","temp__5821__auto__",-711172737,null),new cljs.core.Symbol(null,"meta42385","meta42385",-1674037059,null)], null);
 }));
 
-(shadow.animate.t_shadow$animate42188.cljs$lang$type = true);
+(shadow.animate.t_shadow$animate42384.cljs$lang$type = true);
 
-(shadow.animate.t_shadow$animate42188.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42188");
+(shadow.animate.t_shadow$animate42384.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42384");
 
-(shadow.animate.t_shadow$animate42188.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
-return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42188");
+(shadow.animate.t_shadow$animate42384.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
+return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42384");
 }));
 
 /**
- * Positional factory function for shadow.animate/t_shadow$animate42188.
+ * Positional factory function for shadow.animate/t_shadow$animate42384.
  */
-shadow.animate.__GT_t_shadow$animate42188 = (function shadow$animate$__GT_t_shadow$animate42188(transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42189){
-return (new shadow.animate.t_shadow$animate42188(transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42189));
+shadow.animate.__GT_t_shadow$animate42384 = (function shadow$animate$__GT_t_shadow$animate42384(transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42385){
+return (new shadow.animate.t_shadow$animate42384(transitions,to,from,toggles,timings,delays,temp__5821__auto__,meta42385));
 });
 
 
 shadow.animate.combine = (function shadow$animate$combine(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___42428 = arguments.length;
-var i__5727__auto___42429 = (0);
+var len__5726__auto___42469 = arguments.length;
+var i__5727__auto___42470 = (0);
 while(true){
-if((i__5727__auto___42429 < len__5726__auto___42428)){
-args__5732__auto__.push((arguments[i__5727__auto___42429]));
+if((i__5727__auto___42470 < len__5726__auto___42469)){
+args__5732__auto__.push((arguments[i__5727__auto___42470]));
 
-var G__42430 = (i__5727__auto___42429 + (1));
-i__5727__auto___42429 = G__42430;
+var G__42471 = (i__5727__auto___42470 + (1));
+i__5727__auto___42470 = G__42471;
 continue;
 } else {
 }
@@ -1383,21 +1383,21 @@ while(true){
 var temp__5821__auto__ = cljs.core.first(transitions__$1);
 if(cljs.core.truth_(temp__5821__auto__)){
 var adef = temp__5821__auto__;
-var G__42436 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([to,shadow.animate._animate_to(adef)], 0));
-var G__42437 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([from,shadow.animate._animate_from(adef)], 0));
-var G__42438 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([toggles,shadow.animate._animate_toggles(adef)], 0));
-var G__42439 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([timings,shadow.animate._animate_timings(adef)], 0));
-var G__42440 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([delays,shadow.animate._animate_delays(adef)], 0));
-var G__42441 = cljs.core.rest(transitions__$1);
-to = G__42436;
-from = G__42437;
-toggles = G__42438;
-timings = G__42439;
-delays = G__42440;
-transitions__$1 = G__42441;
+var G__42472 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([to,shadow.animate._animate_to(adef)], 0));
+var G__42473 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([from,shadow.animate._animate_from(adef)], 0));
+var G__42474 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([toggles,shadow.animate._animate_toggles(adef)], 0));
+var G__42475 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([timings,shadow.animate._animate_timings(adef)], 0));
+var G__42476 = cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([delays,shadow.animate._animate_delays(adef)], 0));
+var G__42477 = cljs.core.rest(transitions__$1);
+to = G__42472;
+from = G__42473;
+toggles = G__42474;
+timings = G__42475;
+delays = G__42476;
+transitions__$1 = G__42477;
 continue;
 } else {
-return (new shadow.animate.t_shadow$animate42188(transitions__$1,to,from,toggles,timings,delays,temp__5821__auto__,cljs.core.PersistentArrayMap.EMPTY));
+return (new shadow.animate.t_shadow$animate42384(transitions__$1,to,from,toggles,timings,delays,temp__5821__auto__,cljs.core.PersistentArrayMap.EMPTY));
 }
 break;
 }
@@ -1406,14 +1406,14 @@ break;
 (shadow.animate.combine.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(shadow.animate.combine.cljs$lang$applyTo = (function (seq42164){
+(shadow.animate.combine.cljs$lang$applyTo = (function (seq42378){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq42164));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq42378));
 }));
 
 shadow.animate.fade_in = (function shadow$animate$fade_in(var_args){
-var G__42197 = arguments.length;
-switch (G__42197) {
+var G__42403 = arguments.length;
+switch (G__42403) {
 case 0:
 return shadow.animate.fade_in.cljs$core$IFn$_invoke$arity$0();
 
@@ -1439,8 +1439,8 @@ return shadow.animate.transition.cljs$core$IFn$_invoke$arity$4(new cljs.core.Key
 (shadow.animate.fade_in.cljs$lang$maxFixedArity = 1);
 
 shadow.animate.fade_out = (function shadow$animate$fade_out(var_args){
-var G__42210 = arguments.length;
-switch (G__42210) {
+var G__42405 = arguments.length;
+switch (G__42405) {
 case 0:
 return shadow.animate.fade_out.cljs$core$IFn$_invoke$arity$0();
 
@@ -1474,82 +1474,82 @@ shadow.animate.vendor_transform = cljs.core.keyword.cljs$core$IFn$_invoke$arity$
  * @implements {cljs.core.IMeta}
  * @implements {cljs.core.IWithMeta}
 */
-shadow.animate.t_shadow$animate42221 = (function (from,to,timing,delay,meta42222){
+shadow.animate.t_shadow$animate42408 = (function (from,to,timing,delay,meta42409){
 this.from = from;
 this.to = to;
 this.timing = timing;
 this.delay = delay;
-this.meta42222 = meta42222;
+this.meta42409 = meta42409;
 this.cljs$lang$protocol_mask$partition0$ = 393216;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(shadow.animate.t_shadow$animate42221.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42223,meta42222__$1){
+(shadow.animate.t_shadow$animate42408.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42410,meta42409__$1){
 var self__ = this;
-var _42223__$1 = this;
-return (new shadow.animate.t_shadow$animate42221(self__.from,self__.to,self__.timing,self__.delay,meta42222__$1));
+var _42410__$1 = this;
+return (new shadow.animate.t_shadow$animate42408(self__.from,self__.to,self__.timing,self__.delay,meta42409__$1));
 }));
 
-(shadow.animate.t_shadow$animate42221.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42223){
+(shadow.animate.t_shadow$animate42408.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42410){
 var self__ = this;
-var _42223__$1 = this;
-return self__.meta42222;
+var _42410__$1 = this;
+return self__.meta42409;
 }));
 
-(shadow.animate.t_shadow$animate42221.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
+(shadow.animate.t_shadow$animate42408.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
 
-(shadow.animate.t_shadow$animate42221.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42408.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"transform","transform",1381301764),["translateY(",cljs.core.str.cljs$core$IFn$_invoke$arity$1(self__.from),")"].join('')], null);
 }));
 
-(shadow.animate.t_shadow$animate42221.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42408.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"transform","transform",1381301764),["translateY(",cljs.core.str.cljs$core$IFn$_invoke$arity$1(self__.to),")"].join('')], null);
 }));
 
-(shadow.animate.t_shadow$animate42221.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42408.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([shadow.animate.vendor_transform,self__.timing]);
 }));
 
-(shadow.animate.t_shadow$animate42221.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42408.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42221.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42408.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([shadow.animate.vendor_transform,self__.delay]);
 }));
 
-(shadow.animate.t_shadow$animate42221.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.Symbol(null,"timing","timing",-208693668,null),new cljs.core.Symbol(null,"delay","delay",1066306308,null),new cljs.core.Symbol(null,"meta42222","meta42222",286535634,null)], null);
+(shadow.animate.t_shadow$animate42408.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.Symbol(null,"timing","timing",-208693668,null),new cljs.core.Symbol(null,"delay","delay",1066306308,null),new cljs.core.Symbol(null,"meta42409","meta42409",-503199214,null)], null);
 }));
 
-(shadow.animate.t_shadow$animate42221.cljs$lang$type = true);
+(shadow.animate.t_shadow$animate42408.cljs$lang$type = true);
 
-(shadow.animate.t_shadow$animate42221.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42221");
+(shadow.animate.t_shadow$animate42408.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42408");
 
-(shadow.animate.t_shadow$animate42221.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
-return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42221");
+(shadow.animate.t_shadow$animate42408.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
+return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42408");
 }));
 
 /**
- * Positional factory function for shadow.animate/t_shadow$animate42221.
+ * Positional factory function for shadow.animate/t_shadow$animate42408.
  */
-shadow.animate.__GT_t_shadow$animate42221 = (function shadow$animate$__GT_t_shadow$animate42221(from,to,timing,delay,meta42222){
-return (new shadow.animate.t_shadow$animate42221(from,to,timing,delay,meta42222));
+shadow.animate.__GT_t_shadow$animate42408 = (function shadow$animate$__GT_t_shadow$animate42408(from,to,timing,delay,meta42409){
+return (new shadow.animate.t_shadow$animate42408(from,to,timing,delay,meta42409));
 });
 
 
 shadow.animate.translate_y = (function shadow$animate$translate_y(var_args){
-var G__42215 = arguments.length;
-switch (G__42215) {
+var G__42407 = arguments.length;
+switch (G__42407) {
 case 3:
 return shadow.animate.translate_y.cljs$core$IFn$_invoke$arity$3((arguments[(0)]),(arguments[(1)]),(arguments[(2)]));
 
@@ -1569,7 +1569,7 @@ return shadow.animate.translate_y.cljs$core$IFn$_invoke$arity$4(from,to,timing,(
 }));
 
 (shadow.animate.translate_y.cljs$core$IFn$_invoke$arity$4 = (function (from,to,timing,delay){
-return (new shadow.animate.t_shadow$animate42221(from,to,timing,delay,cljs.core.PersistentArrayMap.EMPTY));
+return (new shadow.animate.t_shadow$animate42408(from,to,timing,delay,cljs.core.PersistentArrayMap.EMPTY));
 }));
 
 (shadow.animate.translate_y.cljs$lang$maxFixedArity = 4);
@@ -1581,82 +1581,82 @@ return (new shadow.animate.t_shadow$animate42221(from,to,timing,delay,cljs.core.
  * @implements {cljs.core.IMeta}
  * @implements {cljs.core.IWithMeta}
 */
-shadow.animate.t_shadow$animate42247 = (function (from,to,timing,delay,meta42248){
+shadow.animate.t_shadow$animate42413 = (function (from,to,timing,delay,meta42414){
 this.from = from;
 this.to = to;
 this.timing = timing;
 this.delay = delay;
-this.meta42248 = meta42248;
+this.meta42414 = meta42414;
 this.cljs$lang$protocol_mask$partition0$ = 393216;
 this.cljs$lang$protocol_mask$partition1$ = 0;
 });
-(shadow.animate.t_shadow$animate42247.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42249,meta42248__$1){
+(shadow.animate.t_shadow$animate42413.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (_42415,meta42414__$1){
 var self__ = this;
-var _42249__$1 = this;
-return (new shadow.animate.t_shadow$animate42247(self__.from,self__.to,self__.timing,self__.delay,meta42248__$1));
+var _42415__$1 = this;
+return (new shadow.animate.t_shadow$animate42413(self__.from,self__.to,self__.timing,self__.delay,meta42414__$1));
 }));
 
-(shadow.animate.t_shadow$animate42247.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42249){
+(shadow.animate.t_shadow$animate42413.prototype.cljs$core$IMeta$_meta$arity$1 = (function (_42415){
 var self__ = this;
-var _42249__$1 = this;
-return self__.meta42248;
+var _42415__$1 = this;
+return self__.meta42414;
 }));
 
-(shadow.animate.t_shadow$animate42247.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
+(shadow.animate.t_shadow$animate42413.prototype.shadow$animate$Animation$ = cljs.core.PROTOCOL_SENTINEL);
 
-(shadow.animate.t_shadow$animate42247.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42413.prototype.shadow$animate$Animation$_animate_from$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"transform","transform",1381301764),["translateX(",cljs.core.str.cljs$core$IFn$_invoke$arity$1(self__.from),")"].join('')], null);
 }));
 
-(shadow.animate.t_shadow$animate42247.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42413.prototype.shadow$animate$Animation$_animate_to$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"transform","transform",1381301764),["translateX(",cljs.core.str.cljs$core$IFn$_invoke$arity$1(self__.to),")"].join('')], null);
 }));
 
-(shadow.animate.t_shadow$animate42247.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42413.prototype.shadow$animate$Animation$_animate_timings$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([shadow.animate.vendor_transform,self__.timing]);
 }));
 
-(shadow.animate.t_shadow$animate42247.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42413.prototype.shadow$animate$Animation$_animate_toggles$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.EMPTY;
 }));
 
-(shadow.animate.t_shadow$animate42247.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
+(shadow.animate.t_shadow$animate42413.prototype.shadow$animate$Animation$_animate_delays$arity$1 = (function (_){
 var self__ = this;
 var ___$1 = this;
 return cljs.core.PersistentArrayMap.createAsIfByAssoc([shadow.animate.vendor_transform,self__.delay]);
 }));
 
-(shadow.animate.t_shadow$animate42247.getBasis = (function (){
-return new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.Symbol(null,"timing","timing",-208693668,null),new cljs.core.Symbol(null,"delay","delay",1066306308,null),new cljs.core.Symbol(null,"meta42248","meta42248",-848321262,null)], null);
+(shadow.animate.t_shadow$animate42413.getBasis = (function (){
+return new cljs.core.PersistentVector(null, 5, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Symbol(null,"from","from",-839142725,null),new cljs.core.Symbol(null,"to","to",1832630534,null),new cljs.core.Symbol(null,"timing","timing",-208693668,null),new cljs.core.Symbol(null,"delay","delay",1066306308,null),new cljs.core.Symbol(null,"meta42414","meta42414",865417167,null)], null);
 }));
 
-(shadow.animate.t_shadow$animate42247.cljs$lang$type = true);
+(shadow.animate.t_shadow$animate42413.cljs$lang$type = true);
 
-(shadow.animate.t_shadow$animate42247.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42247");
+(shadow.animate.t_shadow$animate42413.cljs$lang$ctorStr = "shadow.animate/t_shadow$animate42413");
 
-(shadow.animate.t_shadow$animate42247.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
-return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42247");
+(shadow.animate.t_shadow$animate42413.cljs$lang$ctorPrWriter = (function (this__5287__auto__,writer__5288__auto__,opt__5289__auto__){
+return cljs.core._write(writer__5288__auto__,"shadow.animate/t_shadow$animate42413");
 }));
 
 /**
- * Positional factory function for shadow.animate/t_shadow$animate42247.
+ * Positional factory function for shadow.animate/t_shadow$animate42413.
  */
-shadow.animate.__GT_t_shadow$animate42247 = (function shadow$animate$__GT_t_shadow$animate42247(from,to,timing,delay,meta42248){
-return (new shadow.animate.t_shadow$animate42247(from,to,timing,delay,meta42248));
+shadow.animate.__GT_t_shadow$animate42413 = (function shadow$animate$__GT_t_shadow$animate42413(from,to,timing,delay,meta42414){
+return (new shadow.animate.t_shadow$animate42413(from,to,timing,delay,meta42414));
 });
 
 
 shadow.animate.translate_x = (function shadow$animate$translate_x(var_args){
-var G__42243 = arguments.length;
-switch (G__42243) {
+var G__42412 = arguments.length;
+switch (G__42412) {
 case 3:
 return shadow.animate.translate_x.cljs$core$IFn$_invoke$arity$3((arguments[(0)]),(arguments[(1)]),(arguments[(2)]));
 
@@ -1676,7 +1676,7 @@ return shadow.animate.translate_x.cljs$core$IFn$_invoke$arity$4(from,to,timing,(
 }));
 
 (shadow.animate.translate_x.cljs$core$IFn$_invoke$arity$4 = (function (from,to,timing,delay){
-return (new shadow.animate.t_shadow$animate42247(from,to,timing,delay,cljs.core.PersistentArrayMap.EMPTY));
+return (new shadow.animate.t_shadow$animate42413(from,to,timing,delay,cljs.core.PersistentArrayMap.EMPTY));
 }));
 
 (shadow.animate.translate_x.cljs$lang$maxFixedArity = 4);

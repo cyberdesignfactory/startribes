@@ -33,12 +33,12 @@ var this__5300__auto____$1 = this;
 return this__5300__auto____$1.cljs$core$ILookup$_lookup$arity$3(null, k__5301__auto__,null);
 }));
 
-(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$ILookup$_lookup$arity$3 = (function (this__5302__auto__,k41136,else__5303__auto__){
+(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$ILookup$_lookup$arity$3 = (function (this__5302__auto__,k41296,else__5303__auto__){
 var self__ = this;
 var this__5302__auto____$1 = this;
-var G__41175 = k41136;
-var G__41175__$1 = (((G__41175 instanceof cljs.core.Keyword))?G__41175.fqn:null);
-switch (G__41175__$1) {
+var G__41304 = k41296;
+var G__41304__$1 = (((G__41304 instanceof cljs.core.Keyword))?G__41304.fqn:null);
+switch (G__41304__$1) {
 case "obj":
 return self__.obj;
 
@@ -48,7 +48,7 @@ return self__.extra;
 
 break;
 default:
-return cljs.core.get.cljs$core$IFn$_invoke$arity$3(self__.__extmap,k41136,else__5303__auto__);
+return cljs.core.get.cljs$core$IFn$_invoke$arity$3(self__.__extmap,k41296,else__5303__auto__);
 
 }
 }));
@@ -56,10 +56,10 @@ return cljs.core.get.cljs$core$IFn$_invoke$arity$3(self__.__extmap,k41136,else__
 (shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IKVReduce$_kv_reduce$arity$3 = (function (this__5320__auto__,f__5321__auto__,init__5322__auto__){
 var self__ = this;
 var this__5320__auto____$1 = this;
-return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (ret__5323__auto__,p__41186){
-var vec__41191 = p__41186;
-var k__5324__auto__ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41191,(0),null);
-var v__5325__auto__ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41191,(1),null);
+return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (ret__5323__auto__,p__41311){
+var vec__41313 = p__41311;
+var k__5324__auto__ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41313,(0),null);
+var v__5325__auto__ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__41313,(1),null);
 return (f__5321__auto__.cljs$core$IFn$_invoke$arity$3 ? f__5321__auto__.cljs$core$IFn$_invoke$arity$3(ret__5323__auto__,k__5324__auto__,v__5325__auto__) : f__5321__auto__.call(null, ret__5323__auto__,k__5324__auto__,v__5325__auto__));
 }),init__5322__auto__,this__5320__auto____$1);
 }));
@@ -73,10 +73,10 @@ return cljs.core.pr_sequential_writer(writer__5316__auto__,cljs.core.pr_writer,"
 return cljs.core.pr_sequential_writer(writer__5316__auto__,pr_pair__5318__auto__,"#shadow.remote.runtime.obj-support.Reference{",", ","}",opts__5317__auto__,cljs.core.concat.cljs$core$IFn$_invoke$arity$2(new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [(new cljs.core.PersistentVector(null,2,(5),cljs.core.PersistentVector.EMPTY_NODE,[new cljs.core.Keyword(null,"obj","obj",981763962),self__.obj],null)),(new cljs.core.PersistentVector(null,2,(5),cljs.core.PersistentVector.EMPTY_NODE,[new cljs.core.Keyword(null,"extra","extra",1612569067),self__.extra],null))], null),self__.__extmap));
 }));
 
-(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IIterable$_iterator$arity$1 = (function (G__41135){
+(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IIterable$_iterator$arity$1 = (function (G__41295){
 var self__ = this;
-var G__41135__$1 = this;
-return (new cljs.core.RecordIter((0),G__41135__$1,2,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"obj","obj",981763962),new cljs.core.Keyword(null,"extra","extra",1612569067)], null),(cljs.core.truth_(self__.__extmap)?cljs.core._iterator(self__.__extmap):cljs.core.nil_iter())));
+var G__41295__$1 = this;
+return (new cljs.core.RecordIter((0),G__41295__$1,2,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"obj","obj",981763962),new cljs.core.Keyword(null,"extra","extra",1612569067)], null),(cljs.core.truth_(self__.__extmap)?cljs.core._iterator(self__.__extmap):cljs.core.nil_iter())));
 }));
 
 (shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IMeta$_meta$arity$1 = (function (this__5298__auto__){
@@ -113,10 +113,10 @@ return h__5111__auto____$1;
 }
 }));
 
-(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IEquiv$_equiv$arity$2 = (function (this41137,other41138){
+(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IEquiv$_equiv$arity$2 = (function (this41297,other41298){
 var self__ = this;
-var this41137__$1 = this;
-return (((!((other41138 == null)))) && ((((this41137__$1.constructor === other41138.constructor)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41137__$1.obj,other41138.obj)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41137__$1.extra,other41138.extra)) && (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41137__$1.__extmap,other41138.__extmap)))))))));
+var this41297__$1 = this;
+return (((!((other41298 == null)))) && ((((this41297__$1.constructor === other41298.constructor)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41297__$1.obj,other41298.obj)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41297__$1.extra,other41298.extra)) && (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(this41297__$1.__extmap,other41298.__extmap)))))))));
 }));
 
 (shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IMap$_dissoc$arity$2 = (function (this__5310__auto__,k__5311__auto__){
@@ -129,35 +129,35 @@ return (new shadow.remote.runtime.obj_support.Reference(self__.obj,self__.extra,
 }
 }));
 
-(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IAssociative$_contains_key_QMARK_$arity$2 = (function (this__5307__auto__,k41136){
+(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IAssociative$_contains_key_QMARK_$arity$2 = (function (this__5307__auto__,k41296){
 var self__ = this;
 var this__5307__auto____$1 = this;
-var G__41221 = k41136;
-var G__41221__$1 = (((G__41221 instanceof cljs.core.Keyword))?G__41221.fqn:null);
-switch (G__41221__$1) {
+var G__41344 = k41296;
+var G__41344__$1 = (((G__41344 instanceof cljs.core.Keyword))?G__41344.fqn:null);
+switch (G__41344__$1) {
 case "obj":
 case "extra":
 return true;
 
 break;
 default:
-return cljs.core.contains_QMARK_(self__.__extmap,k41136);
+return cljs.core.contains_QMARK_(self__.__extmap,k41296);
 
 }
 }));
 
-(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IAssociative$_assoc$arity$3 = (function (this__5308__auto__,k__5309__auto__,G__41135){
+(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IAssociative$_assoc$arity$3 = (function (this__5308__auto__,k__5309__auto__,G__41295){
 var self__ = this;
 var this__5308__auto____$1 = this;
-var pred__41225 = cljs.core.keyword_identical_QMARK_;
-var expr__41226 = k__5309__auto__;
-if(cljs.core.truth_((pred__41225.cljs$core$IFn$_invoke$arity$2 ? pred__41225.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"obj","obj",981763962),expr__41226) : pred__41225.call(null, new cljs.core.Keyword(null,"obj","obj",981763962),expr__41226)))){
-return (new shadow.remote.runtime.obj_support.Reference(G__41135,self__.extra,self__.__meta,self__.__extmap,null));
+var pred__41350 = cljs.core.keyword_identical_QMARK_;
+var expr__41351 = k__5309__auto__;
+if(cljs.core.truth_((pred__41350.cljs$core$IFn$_invoke$arity$2 ? pred__41350.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"obj","obj",981763962),expr__41351) : pred__41350.call(null, new cljs.core.Keyword(null,"obj","obj",981763962),expr__41351)))){
+return (new shadow.remote.runtime.obj_support.Reference(G__41295,self__.extra,self__.__meta,self__.__extmap,null));
 } else {
-if(cljs.core.truth_((pred__41225.cljs$core$IFn$_invoke$arity$2 ? pred__41225.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"extra","extra",1612569067),expr__41226) : pred__41225.call(null, new cljs.core.Keyword(null,"extra","extra",1612569067),expr__41226)))){
-return (new shadow.remote.runtime.obj_support.Reference(self__.obj,G__41135,self__.__meta,self__.__extmap,null));
+if(cljs.core.truth_((pred__41350.cljs$core$IFn$_invoke$arity$2 ? pred__41350.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"extra","extra",1612569067),expr__41351) : pred__41350.call(null, new cljs.core.Keyword(null,"extra","extra",1612569067),expr__41351)))){
+return (new shadow.remote.runtime.obj_support.Reference(self__.obj,G__41295,self__.__meta,self__.__extmap,null));
 } else {
-return (new shadow.remote.runtime.obj_support.Reference(self__.obj,self__.extra,self__.__meta,cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(self__.__extmap,k__5309__auto__,G__41135),null));
+return (new shadow.remote.runtime.obj_support.Reference(self__.obj,self__.extra,self__.__meta,cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(self__.__extmap,k__5309__auto__,G__41295),null));
 }
 }
 }));
@@ -168,10 +168,10 @@ var this__5313__auto____$1 = this;
 return cljs.core.seq(cljs.core.concat.cljs$core$IFn$_invoke$arity$2(new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [(new cljs.core.MapEntry(new cljs.core.Keyword(null,"obj","obj",981763962),self__.obj,null)),(new cljs.core.MapEntry(new cljs.core.Keyword(null,"extra","extra",1612569067),self__.extra,null))], null),self__.__extmap));
 }));
 
-(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (this__5299__auto__,G__41135){
+(shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$IWithMeta$_with_meta$arity$2 = (function (this__5299__auto__,G__41295){
 var self__ = this;
 var this__5299__auto____$1 = this;
-return (new shadow.remote.runtime.obj_support.Reference(self__.obj,self__.extra,G__41135,self__.__extmap,self__.__hash));
+return (new shadow.remote.runtime.obj_support.Reference(self__.obj,self__.extra,G__41295,self__.__extmap,self__.__hash));
 }));
 
 (shadow.remote.runtime.obj_support.Reference.prototype.cljs$core$ICollection$_conj$arity$2 = (function (this__5305__auto__,entry__5306__auto__){
@@ -208,20 +208,20 @@ return (new shadow.remote.runtime.obj_support.Reference(obj,extra,null,null,null
 /**
  * Factory function for shadow.remote.runtime.obj-support/Reference, taking a map of keywords to field values.
  */
-shadow.remote.runtime.obj_support.map__GT_Reference = (function shadow$remote$runtime$obj_support$map__GT_Reference(G__41146){
-var extmap__5342__auto__ = (function (){var G__41247 = cljs.core.dissoc.cljs$core$IFn$_invoke$arity$variadic(G__41146,new cljs.core.Keyword(null,"obj","obj",981763962),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"extra","extra",1612569067)], 0));
-if(cljs.core.record_QMARK_(G__41146)){
-return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,G__41247);
+shadow.remote.runtime.obj_support.map__GT_Reference = (function shadow$remote$runtime$obj_support$map__GT_Reference(G__41299){
+var extmap__5342__auto__ = (function (){var G__41378 = cljs.core.dissoc.cljs$core$IFn$_invoke$arity$variadic(G__41299,new cljs.core.Keyword(null,"obj","obj",981763962),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"extra","extra",1612569067)], 0));
+if(cljs.core.record_QMARK_(G__41299)){
+return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,G__41378);
 } else {
-return G__41247;
+return G__41378;
 }
 })();
-return (new shadow.remote.runtime.obj_support.Reference(new cljs.core.Keyword(null,"obj","obj",981763962).cljs$core$IFn$_invoke$arity$1(G__41146),new cljs.core.Keyword(null,"extra","extra",1612569067).cljs$core$IFn$_invoke$arity$1(G__41146),null,cljs.core.not_empty(extmap__5342__auto__),null));
+return (new shadow.remote.runtime.obj_support.Reference(new cljs.core.Keyword(null,"obj","obj",981763962).cljs$core$IFn$_invoke$arity$1(G__41299),new cljs.core.Keyword(null,"extra","extra",1612569067).cljs$core$IFn$_invoke$arity$1(G__41299),null,cljs.core.not_empty(extmap__5342__auto__),null));
 });
 
 shadow.remote.runtime.obj_support.obj_ref = (function shadow$remote$runtime$obj_support$obj_ref(var_args){
-var G__41250 = arguments.length;
-switch (G__41250) {
+var G__41391 = arguments.length;
+switch (G__41391) {
 case 1:
 return shadow.remote.runtime.obj_support.obj_ref.cljs$core$IFn$_invoke$arity$1((arguments[(0)]));
 
@@ -271,11 +271,11 @@ return "nil";
 return cljs.core.pr_str.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([cljs.core.type(obj)], 0));
 }
 });
-shadow.remote.runtime.obj_support.get_data_type = (function shadow$remote$runtime$obj_support$get_data_type(summary,p__41290){
-var map__41291 = p__41290;
-var map__41291__$1 = cljs.core.__destructure_map(map__41291);
-var entry = map__41291__$1;
-var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41291__$1,new cljs.core.Keyword(null,"data","data",-232669377));
+shadow.remote.runtime.obj_support.get_data_type = (function shadow$remote$runtime$obj_support$get_data_type(summary,p__41407){
+var map__41408 = p__41407;
+var map__41408__$1 = cljs.core.__destructure_map(map__41408);
+var entry = map__41408__$1;
+var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41408__$1,new cljs.core.Keyword(null,"data","data",-232669377));
 try{if((data == null)){
 return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(summary,new cljs.core.Keyword(null,"data-type","data-type",-326421468),new cljs.core.Keyword(null,"nil","nil",99600501));
 } else {
@@ -322,36 +322,36 @@ return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(summary,new cljs.core.Keywo
 }
 }
 }
-}catch (e41293){var e = e41293;
+}catch (e41409){var e = e41409;
 return cljs.core.assoc.cljs$core$IFn$_invoke$arity$variadic(summary,new cljs.core.Keyword(null,"data-type","data-type",-326421468),new cljs.core.Keyword(null,"unsupported","unsupported",-1045607016),cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"data-type-fail","data-type-fail",1917235450),true], 0));
 }});
-shadow.remote.runtime.obj_support.merge_source_info = (function shadow$remote$runtime$obj_support$merge_source_info(summary,p__41310){
-var map__41312 = p__41310;
-var map__41312__$1 = cljs.core.__destructure_map(map__41312);
-var obj_info = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41312__$1,new cljs.core.Keyword(null,"obj-info","obj-info",-373842651));
+shadow.remote.runtime.obj_support.merge_source_info = (function shadow$remote$runtime$obj_support$merge_source_info(summary,p__41414){
+var map__41415 = p__41414;
+var map__41415__$1 = cljs.core.__destructure_map(map__41415);
+var obj_info = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41415__$1,new cljs.core.Keyword(null,"obj-info","obj-info",-373842651));
 return cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([summary,cljs.core.select_keys(obj_info,new cljs.core.PersistentVector(null, 4, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"ns","ns",441598760),new cljs.core.Keyword(null,"line","line",212345235),new cljs.core.Keyword(null,"column","column",2078222095),new cljs.core.Keyword(null,"label","label",1718410804)], null))], 0));
 });
-shadow.remote.runtime.obj_support.inspect_entry_BANG_ = (function shadow$remote$runtime$obj_support$inspect_entry_BANG_(p__41313,p__41314){
-var map__41316 = p__41313;
-var map__41316__$1 = cljs.core.__destructure_map(map__41316);
-var this$ = map__41316__$1;
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41316__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
-var map__41317 = p__41314;
-var map__41317__$1 = cljs.core.__destructure_map(map__41317);
-var entry = map__41317__$1;
-var obj = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41317__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
-var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41317__$1,new cljs.core.Keyword(null,"data","data",-232669377));
-var added_at = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41317__$1,new cljs.core.Keyword(null,"added-at","added-at",-352499434));
+shadow.remote.runtime.obj_support.inspect_entry_BANG_ = (function shadow$remote$runtime$obj_support$inspect_entry_BANG_(p__41418,p__41419){
+var map__41420 = p__41418;
+var map__41420__$1 = cljs.core.__destructure_map(map__41420);
+var this$ = map__41420__$1;
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41420__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+var map__41421 = p__41419;
+var map__41421__$1 = cljs.core.__destructure_map(map__41421);
+var entry = map__41421__$1;
+var obj = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41421__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
+var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41421__$1,new cljs.core.Keyword(null,"data","data",-232669377));
+var added_at = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41421__$1,new cljs.core.Keyword(null,"added-at","added-at",-352499434));
 var $ = shadow.remote.runtime.obj_support.merge_source_info(shadow.remote.runtime.obj_support.get_data_type(new cljs.core.PersistentArrayMap(null, 5, [new cljs.core.Keyword(null,"added-at","added-at",-352499434),added_at,new cljs.core.Keyword(null,"datafied","datafied",2076148104),(!((data === obj))),new cljs.core.Keyword(null,"obj-type","obj-type",-1658555496),shadow.remote.runtime.obj_support.obj_type_string(obj),new cljs.core.Keyword(null,"preview","preview",451279890),shadow.remote.runtime.writer.pr_str_limit(obj,(250)),new cljs.core.Keyword(null,"supports","supports",1501242067),cljs.core.PersistentHashSet.EMPTY], null),entry),entry);
 return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (summary,inspect_fn){
 return (inspect_fn.cljs$core$IFn$_invoke$arity$2 ? inspect_fn.cljs$core$IFn$_invoke$arity$2(summary,entry) : inspect_fn.call(null, summary,entry));
 }),$,new cljs.core.Keyword(null,"inspectors","inspectors",-426448246).cljs$core$IFn$_invoke$arity$1(cljs.core.deref(state_ref)));
 });
-shadow.remote.runtime.obj_support.obj_describe_STAR_ = (function shadow$remote$runtime$obj_support$obj_describe_STAR_(p__41335,oid){
-var map__41336 = p__41335;
-var map__41336__$1 = cljs.core.__destructure_map(map__41336);
-var this$ = map__41336__$1;
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41336__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+shadow.remote.runtime.obj_support.obj_describe_STAR_ = (function shadow$remote$runtime$obj_support$obj_describe_STAR_(p__41423,oid){
+var map__41424 = p__41423;
+var map__41424__$1 = cljs.core.__destructure_map(map__41424);
+var this$ = map__41424__$1;
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41424__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
 var temp__5827__auto__ = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(state_ref),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"objects","objects",2099713734),oid], null));
 if((temp__5827__auto__ == null)){
 return null;
@@ -363,17 +363,17 @@ return shadow.remote.runtime.obj_support.inspect_entry_BANG_(this$,entry);
 }
 });
 shadow.remote.runtime.obj_support.handler_with_object = (function shadow$remote$runtime$obj_support$handler_with_object(handler_fn){
-return (function (p__41341,p__41342){
-var map__41344 = p__41341;
-var map__41344__$1 = cljs.core.__destructure_map(map__41344);
-var this$ = map__41344__$1;
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41344__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
-var runtime = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41344__$1,new cljs.core.Keyword(null,"runtime","runtime",-1331573996));
-var map__41345 = p__41342;
-var map__41345__$1 = cljs.core.__destructure_map(map__41345);
-var msg = map__41345__$1;
-var op = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41345__$1,new cljs.core.Keyword(null,"op","op",-1882987955));
-var oid = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41345__$1,new cljs.core.Keyword(null,"oid","oid",-768692334));
+return (function (p__41425,p__41426){
+var map__41427 = p__41425;
+var map__41427__$1 = cljs.core.__destructure_map(map__41427);
+var this$ = map__41427__$1;
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41427__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+var runtime = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41427__$1,new cljs.core.Keyword(null,"runtime","runtime",-1331573996));
+var map__41428 = p__41426;
+var map__41428__$1 = cljs.core.__destructure_map(map__41428);
+var msg = map__41428__$1;
+var op = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41428__$1,new cljs.core.Keyword(null,"op","op",-1882987955));
+var oid = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41428__$1,new cljs.core.Keyword(null,"oid","oid",-768692334));
 var entry = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(state_ref),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"objects","objects",2099713734),oid], null));
 if(cljs.core.not(entry)){
 return shadow.remote.runtime.shared.reply(runtime,msg,new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"op","op",-1882987955),new cljs.core.Keyword(null,"obj-not-found","obj-not-found",1577257696),new cljs.core.Keyword(null,"oid","oid",-768692334),oid], null));
@@ -384,37 +384,37 @@ var result = (handler_fn.cljs$core$IFn$_invoke$arity$3 ? handler_fn.cljs$core$IF
 if((!(shadow.remote.runtime.obj_support.obj_ref_QMARK_(result)))){
 return shadow.remote.runtime.shared.reply(runtime,msg,new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"op","op",-1882987955),new cljs.core.Keyword(null,"obj-result","obj-result",-486300152),new cljs.core.Keyword(null,"oid","oid",-768692334),oid,new cljs.core.Keyword(null,"result","result",1415092211),result], null));
 } else {
-var new_oid = (function (){var G__41360 = this$;
-var G__41361 = new cljs.core.Keyword(null,"obj","obj",981763962).cljs$core$IFn$_invoke$arity$1(result);
-var G__41362 = cljs.core.PersistentArrayMap.EMPTY;
-return (shadow.remote.runtime.obj_support.register.cljs$core$IFn$_invoke$arity$3 ? shadow.remote.runtime.obj_support.register.cljs$core$IFn$_invoke$arity$3(G__41360,G__41361,G__41362) : shadow.remote.runtime.obj_support.register.call(null, G__41360,G__41361,G__41362));
+var new_oid = (function (){var G__41435 = this$;
+var G__41436 = new cljs.core.Keyword(null,"obj","obj",981763962).cljs$core$IFn$_invoke$arity$1(result);
+var G__41437 = cljs.core.PersistentArrayMap.EMPTY;
+return (shadow.remote.runtime.obj_support.register.cljs$core$IFn$_invoke$arity$3 ? shadow.remote.runtime.obj_support.register.cljs$core$IFn$_invoke$arity$3(G__41435,G__41436,G__41437) : shadow.remote.runtime.obj_support.register.call(null, G__41435,G__41436,G__41437));
 })();
-var reply_msg = (function (){var G__41363 = new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"op","op",-1882987955),new cljs.core.Keyword(null,"obj-result-ref","obj-result-ref",1537374891),new cljs.core.Keyword(null,"oid","oid",-768692334),oid,new cljs.core.Keyword(null,"ref-oid","ref-oid",-526648644),new_oid], null);
-var G__41363__$1 = (cljs.core.truth_(new cljs.core.Keyword(null,"summary","summary",380847952).cljs$core$IFn$_invoke$arity$1(msg))?cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__41363,new cljs.core.Keyword(null,"summary","summary",380847952),shadow.remote.runtime.obj_support.obj_describe_STAR_(this$,new_oid)):G__41363);
+var reply_msg = (function (){var G__41439 = new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"op","op",-1882987955),new cljs.core.Keyword(null,"obj-result-ref","obj-result-ref",1537374891),new cljs.core.Keyword(null,"oid","oid",-768692334),oid,new cljs.core.Keyword(null,"ref-oid","ref-oid",-526648644),new_oid], null);
+var G__41439__$1 = (cljs.core.truth_(new cljs.core.Keyword(null,"summary","summary",380847952).cljs$core$IFn$_invoke$arity$1(msg))?cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__41439,new cljs.core.Keyword(null,"summary","summary",380847952),shadow.remote.runtime.obj_support.obj_describe_STAR_(this$,new_oid)):G__41439);
 if(cljs.core.truth_(new cljs.core.Keyword(null,"extra","extra",1612569067).cljs$core$IFn$_invoke$arity$1(result))){
-return cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([G__41363__$1,new cljs.core.Keyword(null,"extra","extra",1612569067).cljs$core$IFn$_invoke$arity$1(result)], 0));
+return cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([G__41439__$1,new cljs.core.Keyword(null,"extra","extra",1612569067).cljs$core$IFn$_invoke$arity$1(result)], 0));
 } else {
-return G__41363__$1;
+return G__41439__$1;
 }
 })();
 return shadow.remote.runtime.shared.reply(runtime,msg,reply_msg);
 }
-}catch (e41354){var e = e41354;
+}catch (e41429){var e = e41429;
 console.warn("action-request-action failed",new cljs.core.Keyword(null,"obj","obj",981763962).cljs$core$IFn$_invoke$arity$1(entry),e);
 
-return shadow.remote.runtime.shared.reply(runtime,msg,new cljs.core.PersistentArrayMap(null, 4, [new cljs.core.Keyword(null,"op","op",-1882987955),new cljs.core.Keyword(null,"obj-request-failed","obj-request-failed",-1782005406),new cljs.core.Keyword(null,"oid","oid",-768692334),oid,new cljs.core.Keyword(null,"msg","msg",-1386103444),msg,new cljs.core.Keyword(null,"ex-oid","ex-oid",-650256737),(function (){var G__41357 = this$;
-var G__41358 = e;
-var G__41359 = new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"msg","msg",-1386103444),msg], null);
-return (shadow.remote.runtime.obj_support.register.cljs$core$IFn$_invoke$arity$3 ? shadow.remote.runtime.obj_support.register.cljs$core$IFn$_invoke$arity$3(G__41357,G__41358,G__41359) : shadow.remote.runtime.obj_support.register.call(null, G__41357,G__41358,G__41359));
+return shadow.remote.runtime.shared.reply(runtime,msg,new cljs.core.PersistentArrayMap(null, 4, [new cljs.core.Keyword(null,"op","op",-1882987955),new cljs.core.Keyword(null,"obj-request-failed","obj-request-failed",-1782005406),new cljs.core.Keyword(null,"oid","oid",-768692334),oid,new cljs.core.Keyword(null,"msg","msg",-1386103444),msg,new cljs.core.Keyword(null,"ex-oid","ex-oid",-650256737),(function (){var G__41430 = this$;
+var G__41431 = e;
+var G__41432 = new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"msg","msg",-1386103444),msg], null);
+return (shadow.remote.runtime.obj_support.register.cljs$core$IFn$_invoke$arity$3 ? shadow.remote.runtime.obj_support.register.cljs$core$IFn$_invoke$arity$3(G__41430,G__41431,G__41432) : shadow.remote.runtime.obj_support.register.call(null, G__41430,G__41431,G__41432));
 })()], null));
 }}
 });
 });
-shadow.remote.runtime.obj_support.obj_get_value = shadow.remote.runtime.obj_support.handler_with_object((function (this$,p__41369,msg){
-var map__41370 = p__41369;
-var map__41370__$1 = cljs.core.__destructure_map(map__41370);
-var entry = map__41370__$1;
-var obj = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41370__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
+shadow.remote.runtime.obj_support.obj_get_value = shadow.remote.runtime.obj_support.handler_with_object((function (this$,p__41445,msg){
+var map__41447 = p__41445;
+var map__41447__$1 = cljs.core.__destructure_map(map__41447);
+var entry = map__41447__$1;
+var obj = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41447__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
 return obj;
 }));
 shadow.remote.runtime.obj_support.default_max_print_size = (((1) * (1024)) * (1024));
@@ -425,47 +425,47 @@ return new cljs.core.Keyword(null,"obj","obj",981763962).cljs$core$IFn$_invoke$a
 return new cljs.core.Keyword(null,"data","data",-232669377).cljs$core$IFn$_invoke$arity$1(entry);
 }
 });
-shadow.remote.runtime.obj_support.obj_edn = shadow.remote.runtime.obj_support.handler_with_object((function (this$,entry,p__41372){
-var map__41373 = p__41372;
-var map__41373__$1 = cljs.core.__destructure_map(map__41373);
-var msg = map__41373__$1;
-var limit = cljs.core.get.cljs$core$IFn$_invoke$arity$3(map__41373__$1,new cljs.core.Keyword(null,"limit","limit",-1355822363),shadow.remote.runtime.obj_support.default_max_print_size);
+shadow.remote.runtime.obj_support.obj_edn = shadow.remote.runtime.obj_support.handler_with_object((function (this$,entry,p__41452){
+var map__41453 = p__41452;
+var map__41453__$1 = cljs.core.__destructure_map(map__41453);
+var msg = map__41453__$1;
+var limit = cljs.core.get.cljs$core$IFn$_invoke$arity$3(map__41453__$1,new cljs.core.Keyword(null,"limit","limit",-1355822363),shadow.remote.runtime.obj_support.default_max_print_size);
 var target = shadow.remote.runtime.obj_support.pick_target(entry,msg);
 var lw = shadow.remote.runtime.writer.limit_writer(limit);
 cljs.core.pr_writer(target,lw,cljs.core.pr_opts());
 
 return shadow.remote.runtime.writer.get_string(lw);
 }));
-shadow.remote.runtime.obj_support.obj_pprint = shadow.remote.runtime.obj_support.handler_with_object((function (this$,entry,p__41382){
-var map__41383 = p__41382;
-var map__41383__$1 = cljs.core.__destructure_map(map__41383);
-var msg = map__41383__$1;
-var limit = cljs.core.get.cljs$core$IFn$_invoke$arity$3(map__41383__$1,new cljs.core.Keyword(null,"limit","limit",-1355822363),shadow.remote.runtime.obj_support.default_max_print_size);
+shadow.remote.runtime.obj_support.obj_pprint = shadow.remote.runtime.obj_support.handler_with_object((function (this$,entry,p__41454){
+var map__41455 = p__41454;
+var map__41455__$1 = cljs.core.__destructure_map(map__41455);
+var msg = map__41455__$1;
+var limit = cljs.core.get.cljs$core$IFn$_invoke$arity$3(map__41455__$1,new cljs.core.Keyword(null,"limit","limit",-1355822363),shadow.remote.runtime.obj_support.default_max_print_size);
 var target = shadow.remote.runtime.obj_support.pick_target(entry,msg);
 var lw = shadow.remote.runtime.writer.limit_writer(limit);
 cljs.pprint.pprint.cljs$core$IFn$_invoke$arity$2(target,lw);
 
 return shadow.remote.runtime.writer.get_string(lw);
 }));
-shadow.remote.runtime.obj_support.obj_edn_limit = shadow.remote.runtime.obj_support.handler_with_object((function (this$,entry,p__41384){
-var map__41385 = p__41384;
-var map__41385__$1 = cljs.core.__destructure_map(map__41385);
-var msg = map__41385__$1;
-var limit = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41385__$1,new cljs.core.Keyword(null,"limit","limit",-1355822363));
+shadow.remote.runtime.obj_support.obj_edn_limit = shadow.remote.runtime.obj_support.handler_with_object((function (this$,entry,p__41456){
+var map__41457 = p__41456;
+var map__41457__$1 = cljs.core.__destructure_map(map__41457);
+var msg = map__41457__$1;
+var limit = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41457__$1,new cljs.core.Keyword(null,"limit","limit",-1355822363));
 return shadow.remote.runtime.writer.pr_str_limit(shadow.remote.runtime.obj_support.pick_target(entry,msg),limit);
 }));
-shadow.remote.runtime.obj_support.obj_str = shadow.remote.runtime.obj_support.handler_with_object((function (this$,p__41387,msg){
-var map__41388 = p__41387;
-var map__41388__$1 = cljs.core.__destructure_map(map__41388);
-var entry = map__41388__$1;
-var obj = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41388__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
+shadow.remote.runtime.obj_support.obj_str = shadow.remote.runtime.obj_support.handler_with_object((function (this$,p__41459,msg){
+var map__41460 = p__41459;
+var map__41460__$1 = cljs.core.__destructure_map(map__41460);
+var entry = map__41460__$1;
+var obj = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41460__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
 return cljs.core.str.cljs$core$IFn$_invoke$arity$1(obj);
 }));
-shadow.remote.runtime.obj_support.obj_ex_str = shadow.remote.runtime.obj_support.handler_with_object((function (this$,p__41393,msg){
-var map__41394 = p__41393;
-var map__41394__$1 = cljs.core.__destructure_map(map__41394);
-var entry = map__41394__$1;
-var ex = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41394__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
+shadow.remote.runtime.obj_support.obj_ex_str = shadow.remote.runtime.obj_support.handler_with_object((function (this$,p__41464,msg){
+var map__41465 = p__41464;
+var map__41465__$1 = cljs.core.__destructure_map(map__41465);
+var entry = map__41465__$1;
+var ex = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41465__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
 if((ex instanceof Error)){
 return cljs.repl.error__GT_str(ex);
 } else {
@@ -490,27 +490,27 @@ return res;
 });
 shadow.remote.runtime.obj_support.smart_comp = (function shadow$remote$runtime$obj_support$smart_comp(a,b){
 try{return cljs.core.compare(a,b);
-}catch (e41426){if((e41426 instanceof Error)){
-var e = e41426;
+}catch (e41468){if((e41468 instanceof Error)){
+var e = e41468;
 var ar = shadow.remote.runtime.obj_support.rank_val(a);
 var br = shadow.remote.runtime.obj_support.rank_val(b);
 return cljs.core.compare(ar,br);
 } else {
-throw e41426;
+throw e41468;
 
 }
 }});
 shadow.remote.runtime.obj_support.attempt_to_sort = (function shadow$remote$runtime$obj_support$attempt_to_sort(coll){
 return cljs.core.vec((function (){try{return cljs.core.sort.cljs$core$IFn$_invoke$arity$2(shadow.remote.runtime.obj_support.smart_comp,coll);
-}catch (e41430){var e = e41430;
+}catch (e41469){var e = e41469;
 return coll;
 }})());
 });
-shadow.remote.runtime.obj_support.cache_view_order = (function shadow$remote$runtime$obj_support$cache_view_order(state_ref,p__41433,coll){
-var map__41435 = p__41433;
-var map__41435__$1 = cljs.core.__destructure_map(map__41435);
-var oid = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41435__$1,new cljs.core.Keyword(null,"oid","oid",-768692334));
-var view_order = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41435__$1,new cljs.core.Keyword(null,"view-order","view-order",566761574));
+shadow.remote.runtime.obj_support.cache_view_order = (function shadow$remote$runtime$obj_support$cache_view_order(state_ref,p__41470,coll){
+var map__41471 = p__41470;
+var map__41471__$1 = cljs.core.__destructure_map(map__41471);
+var oid = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41471__$1,new cljs.core.Keyword(null,"oid","oid",-768692334));
+var view_order = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41471__$1,new cljs.core.Keyword(null,"view-order","view-order",566761574));
 var or__5002__auto__ = view_order;
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
@@ -521,18 +521,18 @@ cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(state_ref,cljs.core.assoc_in,
 return view_order__$1;
 }
 });
-shadow.remote.runtime.obj_support.obj_nav = shadow.remote.runtime.obj_support.handler_with_object((function (p__41444,p__41445,p__41446){
-var map__41447 = p__41444;
-var map__41447__$1 = cljs.core.__destructure_map(map__41447);
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41447__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
-var map__41448 = p__41445;
-var map__41448__$1 = cljs.core.__destructure_map(map__41448);
-var entry = map__41448__$1;
-var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41448__$1,new cljs.core.Keyword(null,"data","data",-232669377));
-var map__41449 = p__41446;
-var map__41449__$1 = cljs.core.__destructure_map(map__41449);
-var msg = map__41449__$1;
-var idx = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41449__$1,new cljs.core.Keyword(null,"idx","idx",1053688473));
+shadow.remote.runtime.obj_support.obj_nav = shadow.remote.runtime.obj_support.handler_with_object((function (p__41472,p__41473,p__41474){
+var map__41475 = p__41472;
+var map__41475__$1 = cljs.core.__destructure_map(map__41475);
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41475__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+var map__41476 = p__41473;
+var map__41476__$1 = cljs.core.__destructure_map(map__41476);
+var entry = map__41476__$1;
+var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41476__$1,new cljs.core.Keyword(null,"data","data",-232669377));
+var map__41477 = p__41474;
+var map__41477__$1 = cljs.core.__destructure_map(map__41477);
+var msg = map__41477__$1;
+var idx = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41477__$1,new cljs.core.Keyword(null,"idx","idx",1053688473));
 if(((cljs.core.vector_QMARK_(data)) || (cljs.core.list_QMARK_(data)))){
 var val = cljs.core.nth.cljs$core$IFn$_invoke$arity$2(data,idx);
 var nav = clojure.datafy.nav(data,idx,val);
@@ -557,24 +557,24 @@ throw cljs.core.ex_info.cljs$core$IFn$_invoke$arity$2("nav not supported?",entry
 }
 }
 }));
-shadow.remote.runtime.obj_support.obj_fragment = shadow.remote.runtime.obj_support.handler_with_object((function (p__41482,p__41483,p__41484){
-var map__41486 = p__41482;
-var map__41486__$1 = cljs.core.__destructure_map(map__41486);
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41486__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
-var map__41487 = p__41483;
-var map__41487__$1 = cljs.core.__destructure_map(map__41487);
-var entry = map__41487__$1;
-var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41487__$1,new cljs.core.Keyword(null,"data","data",-232669377));
-var map__41488 = p__41484;
-var map__41488__$1 = cljs.core.__destructure_map(map__41488);
-var msg = map__41488__$1;
-var start = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41488__$1,new cljs.core.Keyword(null,"start","start",-355208981));
-var num = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41488__$1,new cljs.core.Keyword(null,"num","num",1985240673));
-var val_limit = cljs.core.get.cljs$core$IFn$_invoke$arity$3(map__41488__$1,new cljs.core.Keyword(null,"val-limit","val-limit",1428666181),(100));
+shadow.remote.runtime.obj_support.obj_fragment = shadow.remote.runtime.obj_support.handler_with_object((function (p__41478,p__41479,p__41480){
+var map__41481 = p__41478;
+var map__41481__$1 = cljs.core.__destructure_map(map__41481);
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41481__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+var map__41482 = p__41479;
+var map__41482__$1 = cljs.core.__destructure_map(map__41482);
+var entry = map__41482__$1;
+var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41482__$1,new cljs.core.Keyword(null,"data","data",-232669377));
+var map__41483 = p__41480;
+var map__41483__$1 = cljs.core.__destructure_map(map__41483);
+var msg = map__41483__$1;
+var start = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41483__$1,new cljs.core.Keyword(null,"start","start",-355208981));
+var num = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41483__$1,new cljs.core.Keyword(null,"num","num",1985240673));
+var val_limit = cljs.core.get.cljs$core$IFn$_invoke$arity$3(map__41483__$1,new cljs.core.Keyword(null,"val-limit","val-limit",1428666181),(100));
 if(cljs.core.map_QMARK_(data)){
-var map__41494 = msg;
-var map__41494__$1 = cljs.core.__destructure_map(map__41494);
-var key_limit = cljs.core.get.cljs$core$IFn$_invoke$arity$3(map__41494__$1,new cljs.core.Keyword(null,"key-limit","key-limit",259239169),(100));
+var map__41484 = msg;
+var map__41484__$1 = cljs.core.__destructure_map(map__41484);
+var key_limit = cljs.core.get.cljs$core$IFn$_invoke$arity$3(map__41484__$1,new cljs.core.Keyword(null,"key-limit","key-limit",259239169),(100));
 var view_order = shadow.remote.runtime.obj_support.cache_view_order(state_ref,entry,cljs.core.keys(data));
 var end = (function (){var x__5090__auto__ = cljs.core.count(view_order);
 var y__5091__auto__ = (start + num);
@@ -585,10 +585,10 @@ var fragment = cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (m,idx){
 var key = cljs.core.nth.cljs$core$IFn$_invoke$arity$2(view_order,idx);
 var val = cljs.core.get.cljs$core$IFn$_invoke$arity$2(data,key);
 return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(m,idx,new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"key","key",-1516042587),(function (){try{return shadow.remote.runtime.writer.pr_str_limit(key,key_limit);
-}catch (e41509){var e = e41509;
+}catch (e41485){var e = e41485;
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [true,"... print failed ..."], null);
 }})(),new cljs.core.Keyword(null,"val","val",128701612),(function (){try{return shadow.remote.runtime.writer.pr_str_limit(val,val_limit);
-}catch (e41511){var e = e41511;
+}catch (e41486){var e = e41486;
 return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [true,"... print failed ..."], null);
 }})()], null));
 }),cljs.core.PersistentArrayMap.EMPTY,idxs);
@@ -637,14 +637,14 @@ return null;
 }
 }
 }));
-shadow.remote.runtime.obj_support.obj_request = (function shadow$remote$runtime$obj_support$obj_request(this$,p__41538){
-var map__41540 = p__41538;
-var map__41540__$1 = cljs.core.__destructure_map(map__41540);
-var msg = map__41540__$1;
-var request_op = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41540__$1,new cljs.core.Keyword(null,"request-op","request-op",1472997246));
-var real_handler = (function (){var G__41541 = request_op;
-var G__41541__$1 = (((G__41541 instanceof cljs.core.Keyword))?G__41541.fqn:null);
-switch (G__41541__$1) {
+shadow.remote.runtime.obj_support.obj_request = (function shadow$remote$runtime$obj_support$obj_request(this$,p__41487){
+var map__41488 = p__41487;
+var map__41488__$1 = cljs.core.__destructure_map(map__41488);
+var msg = map__41488__$1;
+var request_op = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41488__$1,new cljs.core.Keyword(null,"request-op","request-op",1472997246));
+var real_handler = (function (){var G__41489 = request_op;
+var G__41489__$1 = (((G__41489 instanceof cljs.core.Keyword))?G__41489.fqn:null);
+switch (G__41489__$1) {
 case "str":
 return shadow.remote.runtime.obj_support.obj_str;
 
@@ -674,21 +674,21 @@ return shadow.remote.runtime.obj_support.obj_fragment;
 
 break;
 default:
-throw (new Error(["No matching clause: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__41541__$1)].join('')));
+throw (new Error(["No matching clause: ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(G__41489__$1)].join('')));
 
 }
 })();
 return (real_handler.cljs$core$IFn$_invoke$arity$2 ? real_handler.cljs$core$IFn$_invoke$arity$2(this$,msg) : real_handler.call(null, this$,msg));
 });
-shadow.remote.runtime.obj_support.obj_describe = (function shadow$remote$runtime$obj_support$obj_describe(p__41568,p__41569){
-var map__41570 = p__41568;
-var map__41570__$1 = cljs.core.__destructure_map(map__41570);
-var this$ = map__41570__$1;
-var runtime = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41570__$1,new cljs.core.Keyword(null,"runtime","runtime",-1331573996));
-var map__41571 = p__41569;
-var map__41571__$1 = cljs.core.__destructure_map(map__41571);
-var msg = map__41571__$1;
-var oid = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41571__$1,new cljs.core.Keyword(null,"oid","oid",-768692334));
+shadow.remote.runtime.obj_support.obj_describe = (function shadow$remote$runtime$obj_support$obj_describe(p__41490,p__41491){
+var map__41492 = p__41490;
+var map__41492__$1 = cljs.core.__destructure_map(map__41492);
+var this$ = map__41492__$1;
+var runtime = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41492__$1,new cljs.core.Keyword(null,"runtime","runtime",-1331573996));
+var map__41493 = p__41491;
+var map__41493__$1 = cljs.core.__destructure_map(map__41493);
+var msg = map__41493__$1;
+var oid = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41493__$1,new cljs.core.Keyword(null,"oid","oid",-768692334));
 var temp__5821__auto__ = shadow.remote.runtime.obj_support.obj_describe_STAR_(this$,oid);
 if(cljs.core.truth_(temp__5821__auto__)){
 var summary = temp__5821__auto__;
@@ -697,22 +697,22 @@ return shadow.remote.runtime.shared.reply(runtime,msg,new cljs.core.PersistentAr
 return shadow.remote.runtime.shared.reply(runtime,msg,new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"op","op",-1882987955),new cljs.core.Keyword(null,"obj-not-found","obj-not-found",1577257696),new cljs.core.Keyword(null,"oid","oid",-768692334),oid], null));
 }
 });
-shadow.remote.runtime.obj_support.obj_forget = (function shadow$remote$runtime$obj_support$obj_forget(p__41576,p__41577){
-var map__41578 = p__41576;
-var map__41578__$1 = cljs.core.__destructure_map(map__41578);
-var svc = map__41578__$1;
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41578__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
-var map__41579 = p__41577;
-var map__41579__$1 = cljs.core.__destructure_map(map__41579);
-var msg = map__41579__$1;
-var oid = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41579__$1,new cljs.core.Keyword(null,"oid","oid",-768692334));
+shadow.remote.runtime.obj_support.obj_forget = (function shadow$remote$runtime$obj_support$obj_forget(p__41494,p__41495){
+var map__41496 = p__41494;
+var map__41496__$1 = cljs.core.__destructure_map(map__41496);
+var svc = map__41496__$1;
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41496__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+var map__41497 = p__41495;
+var map__41497__$1 = cljs.core.__destructure_map(map__41497);
+var msg = map__41497__$1;
+var oid = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41497__$1,new cljs.core.Keyword(null,"oid","oid",-768692334));
 return cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(state_ref,cljs.core.update,new cljs.core.Keyword(null,"objects","objects",2099713734),cljs.core.dissoc,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([oid], 0));
 });
-shadow.remote.runtime.obj_support.obj_forget_all = (function shadow$remote$runtime$obj_support$obj_forget_all(p__41587,msg){
-var map__41588 = p__41587;
-var map__41588__$1 = cljs.core.__destructure_map(map__41588);
-var svc = map__41588__$1;
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41588__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+shadow.remote.runtime.obj_support.obj_forget_all = (function shadow$remote$runtime$obj_support$obj_forget_all(p__41498,msg){
+var map__41503 = p__41498;
+var map__41503__$1 = cljs.core.__destructure_map(map__41503);
+var svc = map__41503__$1;
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41503__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
 return cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$4(state_ref,cljs.core.assoc,new cljs.core.Keyword(null,"objects","objects",2099713734),cljs.core.PersistentArrayMap.EMPTY);
 });
 shadow.remote.runtime.obj_support.basic_gc_BANG_ = (function shadow$remote$runtime$obj_support$basic_gc_BANG_(state){
@@ -721,11 +721,11 @@ return cljs.core.reduce.cljs$core$IFn$_invoke$arity$3((function (state__$1,oid){
 return cljs.core.update.cljs$core$IFn$_invoke$arity$4(state__$1,new cljs.core.Keyword(null,"objects","objects",2099713734),cljs.core.dissoc,oid);
 }),state,objs_to_drop);
 });
-shadow.remote.runtime.obj_support.add_inspector = (function shadow$remote$runtime$obj_support$add_inspector(p__41594,inspect_fn){
-var map__41596 = p__41594;
-var map__41596__$1 = cljs.core.__destructure_map(map__41596);
-var this$ = map__41596__$1;
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41596__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+shadow.remote.runtime.obj_support.add_inspector = (function shadow$remote$runtime$obj_support$add_inspector(p__41505,inspect_fn){
+var map__41506 = p__41505;
+var map__41506__$1 = cljs.core.__destructure_map(map__41506);
+var this$ = map__41506__$1;
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41506__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
 if(cljs.core.fn_QMARK_(inspect_fn)){
 } else {
 throw (new Error("Assert failed: (fn? inspect-fn)"));
@@ -737,11 +737,11 @@ return this$;
 });
 shadow.remote.runtime.obj_support.start = (function shadow$remote$runtime$obj_support$start(runtime){
 var state_ref = cljs.core.atom.cljs$core$IFn$_invoke$arity$1(new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"objects","objects",2099713734),cljs.core.PersistentArrayMap.EMPTY,new cljs.core.Keyword(null,"inspectors","inspectors",-426448246),cljs.core.PersistentHashSet.EMPTY,new cljs.core.Keyword(null,"id-seq-ref","id-seq-ref",-98357047),(0)], null));
-var svc = shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"runtime","runtime",-1331573996),runtime,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952),state_ref], null),(function (summary,p__41658){
-var map__41659 = p__41658;
-var map__41659__$1 = cljs.core.__destructure_map(map__41659);
-var entry = map__41659__$1;
-var obj = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41659__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
+var svc = shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(shadow.remote.runtime.obj_support.add_inspector(new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"runtime","runtime",-1331573996),runtime,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952),state_ref], null),(function (summary,p__41520){
+var map__41521 = p__41520;
+var map__41521__$1 = cljs.core.__destructure_map(map__41521);
+var entry = map__41521__$1;
+var obj = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41521__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
 if((!(shadow.remote.runtime.obj_support.simple_value_QMARK_(obj)))){
 return summary;
 } else {
@@ -749,11 +749,11 @@ return cljs.core.update.cljs$core$IFn$_invoke$arity$4(summary,new cljs.core.Keyw
 }
 })),(function (summary,entry){
 return cljs.core.update.cljs$core$IFn$_invoke$arity$4(summary,new cljs.core.Keyword(null,"supports","supports",1501242067),cljs.core.conj,new cljs.core.Keyword(null,"obj-str","obj-str",1815115325));
-})),(function (summary,p__41661){
-var map__41663 = p__41661;
-var map__41663__$1 = cljs.core.__destructure_map(map__41663);
-var entry = map__41663__$1;
-var obj = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41663__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
+})),(function (summary,p__41522){
+var map__41523 = p__41522;
+var map__41523__$1 = cljs.core.__destructure_map(map__41523);
+var entry = map__41523__$1;
+var obj = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41523__$1,new cljs.core.Keyword(null,"obj","obj",981763962));
 if(shadow.remote.runtime.obj_support.exception_QMARK_(obj)){
 return cljs.core.update.cljs$core$IFn$_invoke$arity$4(summary,new cljs.core.Keyword(null,"supports","supports",1501242067),cljs.core.conj,new cljs.core.Keyword(null,"obj-ex-str","obj-ex-str",-639656467));
 } else {
@@ -763,81 +763,81 @@ return summary;
 return cljs.core.update.cljs$core$IFn$_invoke$arity$4(summary,new cljs.core.Keyword(null,"supports","supports",1501242067),cljs.core.conj,new cljs.core.Keyword(null,"obj-edn","obj-edn",809365133));
 })),(function (summary,entry){
 return cljs.core.update.cljs$core$IFn$_invoke$arity$4(summary,new cljs.core.Keyword(null,"supports","supports",1501242067),cljs.core.conj,new cljs.core.Keyword(null,"obj-edn-limit","obj-edn-limit",-1550136004));
-})),(function (summary,p__41677){
-var map__41678 = p__41677;
-var map__41678__$1 = cljs.core.__destructure_map(map__41678);
-var entry = map__41678__$1;
-var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41678__$1,new cljs.core.Keyword(null,"data","data",-232669377));
+})),(function (summary,p__41525){
+var map__41526 = p__41525;
+var map__41526__$1 = cljs.core.__destructure_map(map__41526);
+var entry = map__41526__$1;
+var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41526__$1,new cljs.core.Keyword(null,"data","data",-232669377));
 if(((cljs.core.coll_QMARK_(data)) || (cljs.core.seq_QMARK_(data)))){
 return cljs.core.update.cljs$core$IFn$_invoke$arity$4(summary,new cljs.core.Keyword(null,"supports","supports",1501242067),cljs.core.conj,new cljs.core.Keyword(null,"obj-pprint","obj-pprint",-1831226802));
 } else {
 return summary;
 }
-})),(function (summary,p__41679){
-var map__41680 = p__41679;
-var map__41680__$1 = cljs.core.__destructure_map(map__41680);
-var entry = map__41680__$1;
-var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41680__$1,new cljs.core.Keyword(null,"data","data",-232669377));
+})),(function (summary,p__41527){
+var map__41528 = p__41527;
+var map__41528__$1 = cljs.core.__destructure_map(map__41528);
+var entry = map__41528__$1;
+var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41528__$1,new cljs.core.Keyword(null,"data","data",-232669377));
 if(((((cljs.core.map_QMARK_(data)) || (((cljs.core.vector_QMARK_(data)) || (((cljs.core.set_QMARK_(data)) || (cljs.core.list_QMARK_(data)))))))) && (cljs.core.seq(data)))){
 return cljs.core.update.cljs$core$IFn$_invoke$arity$4(summary,new cljs.core.Keyword(null,"supports","supports",1501242067),cljs.core.conj,new cljs.core.Keyword(null,"obj-nav","obj-nav",1248750622));
 } else {
 return summary;
 }
-})),(function (summary,p__41681){
-var map__41682 = p__41681;
-var map__41682__$1 = cljs.core.__destructure_map(map__41682);
-var entry = map__41682__$1;
-var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41682__$1,new cljs.core.Keyword(null,"data","data",-232669377));
+})),(function (summary,p__41529){
+var map__41531 = p__41529;
+var map__41531__$1 = cljs.core.__destructure_map(map__41531);
+var entry = map__41531__$1;
+var data = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41531__$1,new cljs.core.Keyword(null,"data","data",-232669377));
 if(((((cljs.core.map_QMARK_(data)) || (((cljs.core.vector_QMARK_(data)) || (((cljs.core.set_QMARK_(data)) || (cljs.core.list_QMARK_(data)))))))) && (cljs.core.seq(data)))){
 return cljs.core.update.cljs$core$IFn$_invoke$arity$4(summary,new cljs.core.Keyword(null,"supports","supports",1501242067),cljs.core.conj,new cljs.core.Keyword(null,"obj-fragment","obj-fragment",1857463161));
 } else {
 return summary;
 }
 }));
-shadow.remote.runtime.api.add_extension(runtime,new cljs.core.Keyword("shadow.remote.runtime.obj-support","ext","shadow.remote.runtime.obj-support/ext",-1896569346),new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"ops","ops",1237330063),cljs.core.PersistentHashMap.fromArrays([new cljs.core.Keyword(null,"obj-forget","obj-forget",2003566115),new cljs.core.Keyword(null,"obj-describe","obj-describe",-34922904),new cljs.core.Keyword(null,"obj-ex-str","obj-ex-str",-639656467),new cljs.core.Keyword(null,"obj-request","obj-request",-1709325811),new cljs.core.Keyword(null,"obj-edn","obj-edn",809365133),new cljs.core.Keyword(null,"obj-pprint","obj-pprint",-1831226802),new cljs.core.Keyword(null,"obj-get-value","obj-get-value",281897170),new cljs.core.Keyword(null,"obj-forget-all","obj-forget-all",1418682131),new cljs.core.Keyword(null,"obj-fragment","obj-fragment",1857463161),new cljs.core.Keyword(null,"obj-edn-limit","obj-edn-limit",-1550136004),new cljs.core.Keyword(null,"obj-str","obj-str",1815115325),new cljs.core.Keyword(null,"obj-nav","obj-nav",1248750622)],[(function (p1__41645_SHARP_){
-return shadow.remote.runtime.obj_support.obj_forget(svc,p1__41645_SHARP_);
-}),(function (p1__41624_SHARP_){
-return shadow.remote.runtime.obj_support.obj_describe(svc,p1__41624_SHARP_);
-}),(function (p1__41636_SHARP_){
-return shadow.remote.runtime.obj_support.obj_ex_str(svc,p1__41636_SHARP_);
-}),(function (p1__41625_SHARP_){
-return shadow.remote.runtime.obj_support.obj_request(svc,p1__41625_SHARP_);
-}),(function (p1__41626_SHARP_){
-return shadow.remote.runtime.obj_support.obj_edn(svc,p1__41626_SHARP_);
-}),(function (p1__41637_SHARP_){
-return shadow.remote.runtime.obj_support.obj_pprint(svc,p1__41637_SHARP_);
-}),(function (p1__41631_SHARP_){
-return shadow.remote.runtime.obj_support.obj_get_value(svc,p1__41631_SHARP_);
-}),(function (p1__41648_SHARP_){
-return shadow.remote.runtime.obj_support.obj_forget_all(svc,p1__41648_SHARP_);
-}),(function (p1__41644_SHARP_){
-return shadow.remote.runtime.obj_support.obj_fragment(svc,p1__41644_SHARP_);
-}),(function (p1__41632_SHARP_){
-return shadow.remote.runtime.obj_support.obj_edn_limit(svc,p1__41632_SHARP_);
-}),(function (p1__41634_SHARP_){
-return shadow.remote.runtime.obj_support.obj_str(svc,p1__41634_SHARP_);
-}),(function (p1__41639_SHARP_){
-return shadow.remote.runtime.obj_support.obj_nav(svc,p1__41639_SHARP_);
+shadow.remote.runtime.api.add_extension(runtime,new cljs.core.Keyword("shadow.remote.runtime.obj-support","ext","shadow.remote.runtime.obj-support/ext",-1896569346),new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"ops","ops",1237330063),cljs.core.PersistentHashMap.fromArrays([new cljs.core.Keyword(null,"obj-forget","obj-forget",2003566115),new cljs.core.Keyword(null,"obj-describe","obj-describe",-34922904),new cljs.core.Keyword(null,"obj-ex-str","obj-ex-str",-639656467),new cljs.core.Keyword(null,"obj-request","obj-request",-1709325811),new cljs.core.Keyword(null,"obj-edn","obj-edn",809365133),new cljs.core.Keyword(null,"obj-pprint","obj-pprint",-1831226802),new cljs.core.Keyword(null,"obj-get-value","obj-get-value",281897170),new cljs.core.Keyword(null,"obj-forget-all","obj-forget-all",1418682131),new cljs.core.Keyword(null,"obj-fragment","obj-fragment",1857463161),new cljs.core.Keyword(null,"obj-edn-limit","obj-edn-limit",-1550136004),new cljs.core.Keyword(null,"obj-str","obj-str",1815115325),new cljs.core.Keyword(null,"obj-nav","obj-nav",1248750622)],[(function (p1__41518_SHARP_){
+return shadow.remote.runtime.obj_support.obj_forget(svc,p1__41518_SHARP_);
+}),(function (p1__41507_SHARP_){
+return shadow.remote.runtime.obj_support.obj_describe(svc,p1__41507_SHARP_);
+}),(function (p1__41513_SHARP_){
+return shadow.remote.runtime.obj_support.obj_ex_str(svc,p1__41513_SHARP_);
+}),(function (p1__41508_SHARP_){
+return shadow.remote.runtime.obj_support.obj_request(svc,p1__41508_SHARP_);
+}),(function (p1__41509_SHARP_){
+return shadow.remote.runtime.obj_support.obj_edn(svc,p1__41509_SHARP_);
+}),(function (p1__41515_SHARP_){
+return shadow.remote.runtime.obj_support.obj_pprint(svc,p1__41515_SHARP_);
+}),(function (p1__41510_SHARP_){
+return shadow.remote.runtime.obj_support.obj_get_value(svc,p1__41510_SHARP_);
+}),(function (p1__41519_SHARP_){
+return shadow.remote.runtime.obj_support.obj_forget_all(svc,p1__41519_SHARP_);
+}),(function (p1__41517_SHARP_){
+return shadow.remote.runtime.obj_support.obj_fragment(svc,p1__41517_SHARP_);
+}),(function (p1__41511_SHARP_){
+return shadow.remote.runtime.obj_support.obj_edn_limit(svc,p1__41511_SHARP_);
+}),(function (p1__41512_SHARP_){
+return shadow.remote.runtime.obj_support.obj_str(svc,p1__41512_SHARP_);
+}),(function (p1__41516_SHARP_){
+return shadow.remote.runtime.obj_support.obj_nav(svc,p1__41516_SHARP_);
 })]),new cljs.core.Keyword(null,"on-idle","on-idle",2044706602),(function (){
 return cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$2(state_ref,shadow.remote.runtime.obj_support.basic_gc_BANG_);
 })], null));
 
 return svc;
 });
-shadow.remote.runtime.obj_support.get_tap_history = (function shadow$remote$runtime$obj_support$get_tap_history(p__41703,num){
-var map__41704 = p__41703;
-var map__41704__$1 = cljs.core.__destructure_map(map__41704);
-var svc = map__41704__$1;
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41704__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
-return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentVector.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"oid","oid",-768692334),cljs.core.take.cljs$core$IFn$_invoke$arity$2(num,cljs.core.reverse(cljs.core.sort_by.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"added-at","added-at",-352499434),cljs.core.filter.cljs$core$IFn$_invoke$arity$2((function (p1__41702_SHARP_){
-return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"tap","tap",-1086702463),cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(p1__41702_SHARP_,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"obj-info","obj-info",-373842651),new cljs.core.Keyword(null,"from","from",1815293044)], null)));
+shadow.remote.runtime.obj_support.get_tap_history = (function shadow$remote$runtime$obj_support$get_tap_history(p__41537,num){
+var map__41538 = p__41537;
+var map__41538__$1 = cljs.core.__destructure_map(map__41538);
+var svc = map__41538__$1;
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41538__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+return cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentVector.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"oid","oid",-768692334),cljs.core.take.cljs$core$IFn$_invoke$arity$2(num,cljs.core.reverse(cljs.core.sort_by.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"added-at","added-at",-352499434),cljs.core.filter.cljs$core$IFn$_invoke$arity$2((function (p1__41532_SHARP_){
+return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"tap","tap",-1086702463),cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(p1__41532_SHARP_,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"obj-info","obj-info",-373842651),new cljs.core.Keyword(null,"from","from",1815293044)], null)));
 }),cljs.core.vals(new cljs.core.Keyword(null,"objects","objects",2099713734).cljs$core$IFn$_invoke$arity$1(cljs.core.deref(state_ref)))))))));
 });
-shadow.remote.runtime.obj_support.register = (function shadow$remote$runtime$obj_support$register(p__41708,obj,obj_info){
-var map__41709 = p__41708;
-var map__41709__$1 = cljs.core.__destructure_map(map__41709);
-var svc = map__41709__$1;
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41709__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+shadow.remote.runtime.obj_support.register = (function shadow$remote$runtime$obj_support$register(p__41539,obj,obj_info){
+var map__41540 = p__41539;
+var map__41540__$1 = cljs.core.__destructure_map(map__41540);
+var svc = map__41540__$1;
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41540__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
 var oid = shadow.remote.runtime.obj_support.next_oid();
 if((!(((cljs.core.vector_QMARK_(obj)) && (((cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword("shadow.remote","wrap","shadow.remote/wrap",996267199),cljs.core.first(obj))) && (cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(cljs.core.count(obj),(3))))))))){
 cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(state_ref,shadow.remote.runtime.obj_support.register_STAR_,oid,obj,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([obj_info], 0));
@@ -847,16 +847,16 @@ cljs.core.swap_BANG_.cljs$core$IFn$_invoke$arity$variadic(state_ref,shadow.remot
 
 return oid;
 });
-shadow.remote.runtime.obj_support.get_ref = (function shadow$remote$runtime$obj_support$get_ref(p__41710,obj_id){
-var map__41711 = p__41710;
-var map__41711__$1 = cljs.core.__destructure_map(map__41711);
-var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41711__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
+shadow.remote.runtime.obj_support.get_ref = (function shadow$remote$runtime$obj_support$get_ref(p__41541,obj_id){
+var map__41542 = p__41541;
+var map__41542__$1 = cljs.core.__destructure_map(map__41542);
+var state_ref = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41542__$1,new cljs.core.Keyword(null,"state-ref","state-ref",2127874952));
 return cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(cljs.core.deref(state_ref),new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"objects","objects",2099713734),obj_id], null));
 });
-shadow.remote.runtime.obj_support.stop = (function shadow$remote$runtime$obj_support$stop(p__41714){
-var map__41716 = p__41714;
-var map__41716__$1 = cljs.core.__destructure_map(map__41716);
-var runtime = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41716__$1,new cljs.core.Keyword(null,"runtime","runtime",-1331573996));
+shadow.remote.runtime.obj_support.stop = (function shadow$remote$runtime$obj_support$stop(p__41543){
+var map__41544 = p__41543;
+var map__41544__$1 = cljs.core.__destructure_map(map__41544);
+var runtime = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__41544__$1,new cljs.core.Keyword(null,"runtime","runtime",-1331573996));
 return shadow.remote.runtime.api.del_extension(runtime,new cljs.core.Keyword("shadow.remote.runtime.obj-support","ext","shadow.remote.runtime.obj-support/ext",-1896569346));
 });
 

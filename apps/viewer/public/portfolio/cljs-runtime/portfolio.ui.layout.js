@@ -4,8 +4,8 @@ return cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(nul
 });
 portfolio.ui.layout.assign_pane_ids = (function portfolio$ui$layout$assign_pane_ids(layout){
 if(cljs.core.truth_(new cljs.core.Keyword(null,"kind","kind",-717265803).cljs$core$IFn$_invoke$arity$1(layout))){
-return cljs.core.update.cljs$core$IFn$_invoke$arity$3(layout,new cljs.core.Keyword(null,"xs","xs",649443341),(function (p1__45140_SHARP_){
-return cljs.core.mapv.cljs$core$IFn$_invoke$arity$2(portfolio.ui.layout.assign_pane_ids,p1__45140_SHARP_);
+return cljs.core.update.cljs$core$IFn$_invoke$arity$3(layout,new cljs.core.Keyword(null,"xs","xs",649443341),(function (p1__45659_SHARP_){
+return cljs.core.mapv.cljs$core$IFn$_invoke$arity$2(portfolio.ui.layout.assign_pane_ids,p1__45659_SHARP_);
 }));
 } else {
 return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(layout,new cljs.core.Keyword("portfolio.ui.layout","pane-id","portfolio.ui.layout/pane-id",792660767),cljs.core.str.cljs$core$IFn$_invoke$arity$1(cljs.core.random_uuid()));
@@ -87,19 +87,19 @@ portfolio.ui.layout.get_current_layout = (function portfolio$ui$layout$get_curre
 return cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(state,cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(state,portfolio.ui.layout.get_current_layout_path()));
 });
 portfolio.ui.layout.get_panes = (function portfolio$ui$layout$get_panes(layout){
-if(cljs.core.truth_((function (){var G__45156 = new cljs.core.Keyword(null,"kind","kind",-717265803).cljs$core$IFn$_invoke$arity$1(layout);
-var fexpr__45155 = new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"rows","rows",850049680),null,new cljs.core.Keyword(null,"cols","cols",-1914801295),null], null), null);
-return (fexpr__45155.cljs$core$IFn$_invoke$arity$1 ? fexpr__45155.cljs$core$IFn$_invoke$arity$1(G__45156) : fexpr__45155.call(null, G__45156));
+if(cljs.core.truth_((function (){var G__45664 = new cljs.core.Keyword(null,"kind","kind",-717265803).cljs$core$IFn$_invoke$arity$1(layout);
+var fexpr__45663 = new cljs.core.PersistentHashSet(null, new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"rows","rows",850049680),null,new cljs.core.Keyword(null,"cols","cols",-1914801295),null], null), null);
+return (fexpr__45663.cljs$core$IFn$_invoke$arity$1 ? fexpr__45663.cljs$core$IFn$_invoke$arity$1(G__45664) : fexpr__45663.call(null, G__45664));
 })())){
 return cljs.core.mapcat.cljs$core$IFn$_invoke$arity$variadic(portfolio.ui.layout.get_panes,cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([new cljs.core.Keyword(null,"xs","xs",649443341).cljs$core$IFn$_invoke$arity$1(layout)], 0));
 } else {
 return new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [layout], null);
 }
 });
-portfolio.ui.layout.get_layout_panes = (function portfolio$ui$layout$get_layout_panes(p__45160){
-var map__45161 = p__45160;
-var map__45161__$1 = cljs.core.__destructure_map(map__45161);
-var layout = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45161__$1,new cljs.core.Keyword(null,"layout","layout",-2120940921));
+portfolio.ui.layout.get_layout_panes = (function portfolio$ui$layout$get_layout_panes(p__45665){
+var map__45666 = p__45665;
+var map__45666__$1 = cljs.core.__destructure_map(map__45666);
+var layout = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__45666__$1,new cljs.core.Keyword(null,"layout","layout",-2120940921));
 return portfolio.ui.layout.get_panes(layout);
 });
 portfolio.ui.layout.split_screen_QMARK_ = (function portfolio$ui$layout$split_screen_QMARK_(state){

@@ -1,7 +1,7 @@
 goog.provide('portfolio.ui.collection');
 portfolio.ui.collection.by_parent_id = (function portfolio$ui$collection$by_parent_id(parent_id){
-return (function (p1__42333_SHARP_){
-return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(parent_id,new cljs.core.Keyword(null,"collection","collection",-683361892).cljs$core$IFn$_invoke$arity$1(p1__42333_SHARP_));
+return (function (p1__42892_SHARP_){
+return cljs.core._EQ_.cljs$core$IFn$_invoke$arity$2(parent_id,new cljs.core.Keyword(null,"collection","collection",-683361892).cljs$core$IFn$_invoke$arity$1(p1__42892_SHARP_));
 });
 });
 portfolio.ui.collection.ns__GT_path = (function portfolio$ui$collection$ns__GT_path(ns){
@@ -11,70 +11,70 @@ portfolio.ui.collection.path__GT_id = (function portfolio$ui$collection$path__GT
 return cljs.core.keyword.cljs$core$IFn$_invoke$arity$1(clojure.string.join.cljs$core$IFn$_invoke$arity$2(".",path));
 });
 portfolio.ui.collection.get_collection_title = (function portfolio$ui$collection$get_collection_title(s){
-var G__42339 = (((s instanceof cljs.core.Keyword))?cljs.core.name(s):s);
-var G__42339__$1 = (((G__42339 == null))?null:clojure.string.split.cljs$core$IFn$_invoke$arity$2(G__42339,/\./));
-var G__42339__$2 = (((G__42339__$1 == null))?null:cljs.core.last(G__42339__$1));
-if((G__42339__$2 == null)){
+var G__42896 = (((s instanceof cljs.core.Keyword))?cljs.core.name(s):s);
+var G__42896__$1 = (((G__42896 == null))?null:clojure.string.split.cljs$core$IFn$_invoke$arity$2(G__42896,/\./));
+var G__42896__$2 = (((G__42896__$1 == null))?null:cljs.core.last(G__42896__$1));
+if((G__42896__$2 == null)){
 return null;
 } else {
-return portfolio.homeless.title_case(G__42339__$2);
+return portfolio.homeless.title_case(G__42896__$2);
 }
 });
 portfolio.ui.collection.suggest_packages = (function portfolio$ui$collection$suggest_packages(scenes){
 return cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (path){
 var id = portfolio.ui.collection.path__GT_id(path);
-var G__42347 = new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"id","id",-1388402092),id,new cljs.core.Keyword(null,"title","title",636505583),portfolio.ui.collection.get_collection_title(cljs.core.last(path)),new cljs.core.Keyword(null,"kind","kind",-717265803),new cljs.core.Keyword(null,"package","package",1189062786)], null);
+var G__42908 = new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"id","id",-1388402092),id,new cljs.core.Keyword(null,"title","title",636505583),portfolio.ui.collection.get_collection_title(cljs.core.last(path)),new cljs.core.Keyword(null,"kind","kind",-717265803),new cljs.core.Keyword(null,"package","package",1189062786)], null);
 if(((1) < cljs.core.count(path))){
-return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42347,new cljs.core.Keyword(null,"collection","collection",-683361892),portfolio.ui.collection.path__GT_id(cljs.core.drop_last.cljs$core$IFn$_invoke$arity$2((1),path)));
+return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42908,new cljs.core.Keyword(null,"collection","collection",-683361892),portfolio.ui.collection.path__GT_id(cljs.core.drop_last.cljs$core$IFn$_invoke$arity$2((1),path)));
 } else {
-return G__42347;
+return G__42908;
 }
-}),cljs.core.map.cljs$core$IFn$_invoke$arity$2(portfolio.ui.collection.ns__GT_path,cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__42341_SHARP_){
-var or__5002__auto__ = (function (){var G__42349 = p1__42341_SHARP_;
-var G__42349__$1 = (((G__42349 == null))?null:new cljs.core.Keyword(null,"collection","collection",-683361892).cljs$core$IFn$_invoke$arity$1(G__42349));
-if((G__42349__$1 == null)){
+}),cljs.core.map.cljs$core$IFn$_invoke$arity$2(portfolio.ui.collection.ns__GT_path,cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__42905_SHARP_){
+var or__5002__auto__ = (function (){var G__42910 = p1__42905_SHARP_;
+var G__42910__$1 = (((G__42910 == null))?null:new cljs.core.Keyword(null,"collection","collection",-683361892).cljs$core$IFn$_invoke$arity$1(G__42910));
+if((G__42910__$1 == null)){
 return null;
 } else {
-return cljs.core.name(G__42349__$1);
+return cljs.core.name(G__42910__$1);
 }
 })();
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
 } else {
-return cljs.core.namespace(new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(p1__42341_SHARP_));
+return cljs.core.namespace(new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(p1__42905_SHARP_));
 }
 }),scenes)));
 });
 portfolio.ui.collection.ensure_defaults = (function portfolio$ui$collection$ensure_defaults(collection,scenes){
-var G__42366 = collection;
-var G__42366__$1 = ((cljs.core.empty_QMARK_(new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(collection)))?cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42366,new cljs.core.Keyword(null,"title","title",636505583),portfolio.ui.collection.get_collection_title(new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(collection))):G__42366);
+var G__42911 = collection;
+var G__42911__$1 = ((cljs.core.empty_QMARK_(new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(collection)))?cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42911,new cljs.core.Keyword(null,"title","title",636505583),portfolio.ui.collection.get_collection_title(new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(collection))):G__42911);
 if((new cljs.core.Keyword(null,"kind","kind",-717265803).cljs$core$IFn$_invoke$arity$1(collection) == null)){
-return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42366__$1,new cljs.core.Keyword(null,"kind","kind",-717265803),(cljs.core.truth_(cljs.core.some(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentHashSet.createAsIfByAssoc([new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(collection)]),new cljs.core.Keyword(null,"collection","collection",-683361892)),scenes))?new cljs.core.Keyword(null,"package","package",1189062786):new cljs.core.Keyword(null,"folder","folder",1515881736)));
+return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42911__$1,new cljs.core.Keyword(null,"kind","kind",-717265803),(cljs.core.truth_(cljs.core.some(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentHashSet.createAsIfByAssoc([new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(collection)]),new cljs.core.Keyword(null,"collection","collection",-683361892)),scenes))?new cljs.core.Keyword(null,"package","package",1189062786):new cljs.core.Keyword(null,"folder","folder",1515881736)));
 } else {
-return G__42366__$1;
+return G__42911__$1;
 }
 });
 portfolio.ui.collection.get_default_organization = (function portfolio$ui$collection$get_default_organization(scenes,collections){
 var existing = cljs.core.into.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentArrayMap.EMPTY,cljs.core.map.cljs$core$IFn$_invoke$arity$2(cljs.core.juxt.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"id","id",-1388402092),cljs.core.identity),collections));
-var packages = (function (){var iter__5480__auto__ = (function portfolio$ui$collection$get_default_organization_$_iter__42374(s__42375){
+var packages = (function (){var iter__5480__auto__ = (function portfolio$ui$collection$get_default_organization_$_iter__42923(s__42924){
 return (new cljs.core.LazySeq(null,(function (){
-var s__42375__$1 = s__42375;
+var s__42924__$1 = s__42924;
 while(true){
-var temp__5823__auto__ = cljs.core.seq(s__42375__$1);
+var temp__5823__auto__ = cljs.core.seq(s__42924__$1);
 if(temp__5823__auto__){
-var s__42375__$2 = temp__5823__auto__;
-if(cljs.core.chunked_seq_QMARK_(s__42375__$2)){
-var c__5478__auto__ = cljs.core.chunk_first(s__42375__$2);
+var s__42924__$2 = temp__5823__auto__;
+if(cljs.core.chunked_seq_QMARK_(s__42924__$2)){
+var c__5478__auto__ = cljs.core.chunk_first(s__42924__$2);
 var size__5479__auto__ = cljs.core.count(c__5478__auto__);
-var b__42377 = cljs.core.chunk_buffer(size__5479__auto__);
-if((function (){var i__42376 = (0);
+var b__42926 = cljs.core.chunk_buffer(size__5479__auto__);
+if((function (){var i__42925 = (0);
 while(true){
-if((i__42376 < size__5479__auto__)){
-var pkg = cljs.core._nth(c__5478__auto__,i__42376);
-cljs.core.chunk_append(b__42377,cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([pkg,cljs.core.get.cljs$core$IFn$_invoke$arity$2(existing,new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(pkg))], 0)));
+if((i__42925 < size__5479__auto__)){
+var pkg = cljs.core._nth(c__5478__auto__,i__42925);
+cljs.core.chunk_append(b__42926,cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([pkg,cljs.core.get.cljs$core$IFn$_invoke$arity$2(existing,new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(pkg))], 0)));
 
-var G__42588 = (i__42376 + (1));
-i__42376 = G__42588;
+var G__43134 = (i__42925 + (1));
+i__42925 = G__43134;
 continue;
 } else {
 return true;
@@ -82,13 +82,13 @@ return true;
 break;
 }
 })()){
-return cljs.core.chunk_cons(cljs.core.chunk(b__42377),portfolio$ui$collection$get_default_organization_$_iter__42374(cljs.core.chunk_rest(s__42375__$2)));
+return cljs.core.chunk_cons(cljs.core.chunk(b__42926),portfolio$ui$collection$get_default_organization_$_iter__42923(cljs.core.chunk_rest(s__42924__$2)));
 } else {
-return cljs.core.chunk_cons(cljs.core.chunk(b__42377),null);
+return cljs.core.chunk_cons(cljs.core.chunk(b__42926),null);
 }
 } else {
-var pkg = cljs.core.first(s__42375__$2);
-return cljs.core.cons(cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([pkg,cljs.core.get.cljs$core$IFn$_invoke$arity$2(existing,new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(pkg))], 0)),portfolio$ui$collection$get_default_organization_$_iter__42374(cljs.core.rest(s__42375__$2)));
+var pkg = cljs.core.first(s__42924__$2);
+return cljs.core.cons(cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([pkg,cljs.core.get.cljs$core$IFn$_invoke$arity$2(existing,new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(pkg))], 0)),portfolio$ui$collection$get_default_organization_$_iter__42923(cljs.core.rest(s__42924__$2)));
 }
 } else {
 return null;
@@ -104,19 +104,19 @@ return new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"id
 }),cljs.core.set(cljs.core.keep.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"collection","collection",-683361892),packages)));
 var configured_folders = cljs.core.filter.cljs$core$IFn$_invoke$arity$2(existing,cljs.core.keep.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"collection","collection",-683361892),packages));
 var folder_n = cljs.core.count(cljs.core.set(cljs.core.concat.cljs$core$IFn$_invoke$arity$2(cljs.core.map.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"id","id",-1388402092),folders),configured_folders)));
-return cljs.core.set(cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__42369_SHARP_){
-return portfolio.ui.collection.ensure_defaults(p1__42369_SHARP_,scenes);
-}),cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__42368_SHARP_){
-return cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([p1__42368_SHARP_,cljs.core.get.cljs$core$IFn$_invoke$arity$2(existing,new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(p1__42368_SHARP_))], 0));
-}),((((((1) < folder_n)) || (cljs.core.seq(configured_folders))))?cljs.core.concat.cljs$core$IFn$_invoke$arity$2(packages,folders):cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__42367_SHARP_){
-return cljs.core.dissoc.cljs$core$IFn$_invoke$arity$2(p1__42367_SHARP_,new cljs.core.Keyword(null,"collection","collection",-683361892));
+return cljs.core.set(cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__42921_SHARP_){
+return portfolio.ui.collection.ensure_defaults(p1__42921_SHARP_,scenes);
+}),cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__42920_SHARP_){
+return cljs.core.merge.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([p1__42920_SHARP_,cljs.core.get.cljs$core$IFn$_invoke$arity$2(existing,new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(p1__42920_SHARP_))], 0));
+}),((((((1) < folder_n)) || (cljs.core.seq(configured_folders))))?cljs.core.concat.cljs$core$IFn$_invoke$arity$2(packages,folders):cljs.core.map.cljs$core$IFn$_invoke$arity$2((function (p1__42919_SHARP_){
+return cljs.core.dissoc.cljs$core$IFn$_invoke$arity$2(p1__42919_SHARP_,new cljs.core.Keyword(null,"collection","collection",-683361892));
 }),packages)))));
 });
-portfolio.ui.collection.get_collection_path = (function portfolio$ui$collection$get_collection_path(p__42394,id){
-var map__42395 = p__42394;
-var map__42395__$1 = cljs.core.__destructure_map(map__42395);
-var scenes = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42395__$1,new cljs.core.Keyword(null,"scenes","scenes",-425219404));
-var collections = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42395__$1,new cljs.core.Keyword(null,"collections","collections",-2114643505));
+portfolio.ui.collection.get_collection_path = (function portfolio$ui$collection$get_collection_path(p__42930,id){
+var map__42931 = p__42930;
+var map__42931__$1 = cljs.core.__destructure_map(map__42931);
+var scenes = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42931__$1,new cljs.core.Keyword(null,"scenes","scenes",-425219404));
+var collections = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42931__$1,new cljs.core.Keyword(null,"collections","collections",-2114643505));
 var target = (function (){var or__5002__auto__ = cljs.core.first(cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentHashSet.createAsIfByAssoc([id]),new cljs.core.Keyword(null,"id","id",-1388402092)),cljs.core.vals(scenes)));
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
@@ -134,8 +134,8 @@ return cljs.core.not(cljs.core.some(cljs.core.comp.cljs$core$IFn$_invoke$arity$2
 return and__5000__auto__;
 }
 })())){
-var G__42599 = cljs.core.conj.cljs$core$IFn$_invoke$arity$2(res,cljs.core.first(cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentHashSet.createAsIfByAssoc([parent_id]),new cljs.core.Keyword(null,"id","id",-1388402092)),cljs.core.vals(collections))));
-res = G__42599;
+var G__43159 = cljs.core.conj.cljs$core$IFn$_invoke$arity$2(res,cljs.core.first(cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentHashSet.createAsIfByAssoc([parent_id]),new cljs.core.Keyword(null,"id","id",-1388402092)),cljs.core.vals(collections))));
+res = G__43159;
 continue;
 } else {
 return res;
@@ -143,19 +143,19 @@ return res;
 break;
 }
 });
-portfolio.ui.collection.get_collection_scenes = (function portfolio$ui$collection$get_collection_scenes(p__42411,ids){
-var map__42412 = p__42411;
-var map__42412__$1 = cljs.core.__destructure_map(map__42412);
-var collections = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42412__$1,new cljs.core.Keyword(null,"collections","collections",-2114643505));
-var scenes = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42412__$1,new cljs.core.Keyword(null,"scenes","scenes",-425219404));
+portfolio.ui.collection.get_collection_scenes = (function portfolio$ui$collection$get_collection_scenes(p__42942,ids){
+var map__42943 = p__42942;
+var map__42943__$1 = cljs.core.__destructure_map(map__42943);
+var collections = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42943__$1,new cljs.core.Keyword(null,"collections","collections",-2114643505));
+var scenes = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42943__$1,new cljs.core.Keyword(null,"scenes","scenes",-425219404));
 var res = cljs.core.PersistentVector.EMPTY;
 var ids__$1 = cljs.core.set(ids);
 while(true){
 if(cljs.core.seq(ids__$1)){
-var G__42602 = cljs.core.concat.cljs$core$IFn$_invoke$arity$2(res,cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(ids__$1,new cljs.core.Keyword(null,"collection","collection",-683361892)),cljs.core.vals(scenes)));
-var G__42603 = cljs.core.set(cljs.core.map.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"id","id",-1388402092),cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(ids__$1,new cljs.core.Keyword(null,"collection","collection",-683361892)),cljs.core.vals(collections))));
-res = G__42602;
-ids__$1 = G__42603;
+var G__43165 = cljs.core.concat.cljs$core$IFn$_invoke$arity$2(res,cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(ids__$1,new cljs.core.Keyword(null,"collection","collection",-683361892)),cljs.core.vals(scenes)));
+var G__43166 = cljs.core.set(cljs.core.map.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"id","id",-1388402092),cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(ids__$1,new cljs.core.Keyword(null,"collection","collection",-683361892)),cljs.core.vals(collections))));
+res = G__43165;
+ids__$1 = G__43166;
 continue;
 } else {
 return res;
@@ -163,11 +163,11 @@ return res;
 break;
 }
 });
-portfolio.ui.collection.get_selected_scenes = (function portfolio$ui$collection$get_selected_scenes(p__42422,id){
-var map__42423 = p__42422;
-var map__42423__$1 = cljs.core.__destructure_map(map__42423);
-var state = map__42423__$1;
-var scenes = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42423__$1,new cljs.core.Keyword(null,"scenes","scenes",-425219404));
+portfolio.ui.collection.get_selected_scenes = (function portfolio$ui$collection$get_selected_scenes(p__42945,id){
+var map__42946 = p__42945;
+var map__42946__$1 = cljs.core.__destructure_map(map__42946);
+var state = map__42946__$1;
+var scenes = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42946__$1,new cljs.core.Keyword(null,"scenes","scenes",-425219404));
 var or__5002__auto__ = cljs.core.seq(cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.comp.cljs$core$IFn$_invoke$arity$2(cljs.core.PersistentHashSet.createAsIfByAssoc([id]),new cljs.core.Keyword(null,"id","id",-1388402092)),cljs.core.vals(scenes)));
 if(or__5002__auto__){
 return or__5002__auto__;
@@ -199,23 +199,23 @@ return cljs.core.first(cljs.core.filter.cljs$core$IFn$_invoke$arity$2(cljs.core.
 }
 });
 portfolio.ui.collection.get_sort_key = (function portfolio$ui$collection$get_sort_key(collection){
-return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"idx","idx",1053688473).cljs$core$IFn$_invoke$arity$2(collection,(999999999)),(function (){var or__5002__auto__ = (function (){var G__42471 = collection;
-var G__42471__$1 = (((G__42471 == null))?null:new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(G__42471));
-if((G__42471__$1 == null)){
+return new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"idx","idx",1053688473).cljs$core$IFn$_invoke$arity$2(collection,(999999999)),(function (){var or__5002__auto__ = (function (){var G__42949 = collection;
+var G__42949__$1 = (((G__42949 == null))?null:new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(G__42949));
+if((G__42949__$1 == null)){
 return null;
 } else {
-return clojure.string.lower_case(G__42471__$1);
+return clojure.string.lower_case(G__42949__$1);
 }
 })();
 if(cljs.core.truth_(or__5002__auto__)){
 return or__5002__auto__;
 } else {
-var G__42472 = collection;
-var G__42472__$1 = (((G__42472 == null))?null:new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(G__42472));
-if((G__42472__$1 == null)){
+var G__42950 = collection;
+var G__42950__$1 = (((G__42950 == null))?null:new cljs.core.Keyword(null,"id","id",-1388402092).cljs$core$IFn$_invoke$arity$1(G__42950));
+if((G__42950__$1 == null)){
 return null;
 } else {
-return cljs.core.name(G__42472__$1);
+return cljs.core.name(G__42950__$1);
 }
 }
 })()], null);
@@ -235,8 +235,8 @@ return or__5002__auto__;
 var temp__5821__auto__ = new cljs.core.Keyword(null,"collection","collection",-683361892).cljs$core$IFn$_invoke$arity$1(m__$1);
 if(cljs.core.truth_(temp__5821__auto__)){
 var id = temp__5821__auto__;
-var G__42639 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(state,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"collections","collections",-2114643505),id], null));
-m__$1 = G__42639;
+var G__43192 = cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(state,new cljs.core.PersistentVector(null, 2, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"collections","collections",-2114643505),id], null));
+m__$1 = G__43192;
 continue;
 } else {
 return cljs.core.get.cljs$core$IFn$_invoke$arity$2(state,k);
@@ -368,14 +368,14 @@ return "var(--browser-unit-icon-color)";
 });
 portfolio.ui.collection.get_illustration = (function portfolio$ui$collection$get_illustration(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___42697 = arguments.length;
-var i__5727__auto___42698 = (0);
+var len__5726__auto___43226 = arguments.length;
+var i__5727__auto___43227 = (0);
 while(true){
-if((i__5727__auto___42698 < len__5726__auto___42697)){
-args__5732__auto__.push((arguments[i__5727__auto___42698]));
+if((i__5727__auto___43227 < len__5726__auto___43226)){
+args__5732__auto__.push((arguments[i__5727__auto___43227]));
 
-var G__42699 = (i__5727__auto___42698 + (1));
-i__5727__auto___42698 = G__42699;
+var G__43228 = (i__5727__auto___43227 + (1));
+i__5727__auto___43227 = G__43228;
 continue;
 } else {
 }
@@ -386,12 +386,12 @@ var argseq__5733__auto__ = ((((2) < args__5732__auto__.length))?(new cljs.core.I
 return portfolio.ui.collection.get_illustration.cljs$core$IFn$_invoke$arity$variadic((arguments[(0)]),(arguments[(1)]),argseq__5733__auto__);
 });
 
-(portfolio.ui.collection.get_illustration.cljs$core$IFn$_invoke$arity$variadic = (function (item,state,p__42505){
-var vec__42511 = p__42505;
-var current_QMARK_ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__42511,(0),null);
-var G__42515 = new cljs.core.Keyword(null,"kind","kind",-717265803).cljs$core$IFn$_invoke$arity$1(item);
-var G__42515__$1 = (((G__42515 instanceof cljs.core.Keyword))?G__42515.fqn:null);
-switch (G__42515__$1) {
+(portfolio.ui.collection.get_illustration.cljs$core$IFn$_invoke$arity$variadic = (function (item,state,p__43055){
+var vec__43056 = p__43055;
+var current_QMARK_ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__43056,(0),null);
+var G__43059 = new cljs.core.Keyword(null,"kind","kind",-717265803).cljs$core$IFn$_invoke$arity$1(item);
+var G__43059__$1 = (((G__43059 instanceof cljs.core.Keyword))?G__43059.fqn:null);
+switch (G__43059__$1) {
 case "folder":
 return portfolio.ui.collection.get_folder_illustration(state,item,current_QMARK_);
 
@@ -409,37 +409,37 @@ return portfolio.ui.collection.get_scene_illustration(state,item,current_QMARK_)
 (portfolio.ui.collection.get_illustration.cljs$lang$maxFixedArity = (2));
 
 /** @this {Function} */
-(portfolio.ui.collection.get_illustration.cljs$lang$applyTo = (function (seq42496){
-var G__42497 = cljs.core.first(seq42496);
-var seq42496__$1 = cljs.core.next(seq42496);
-var G__42498 = cljs.core.first(seq42496__$1);
-var seq42496__$2 = cljs.core.next(seq42496__$1);
+(portfolio.ui.collection.get_illustration.cljs$lang$applyTo = (function (seq43049){
+var G__43050 = cljs.core.first(seq43049);
+var seq43049__$1 = cljs.core.next(seq43049);
+var G__43051 = cljs.core.first(seq43049__$1);
+var seq43049__$2 = cljs.core.next(seq43049__$1);
 var self__5711__auto__ = this;
-return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__42497,G__42498,seq42496__$2);
+return self__5711__auto__.cljs$core$IFn$_invoke$arity$variadic(G__43050,G__43051,seq43049__$2);
 }));
 
-portfolio.ui.collection.prepare_selection_menu_bar = (function portfolio$ui$collection$prepare_selection_menu_bar(state,selection,p__42545){
-var map__42546 = p__42545;
-var map__42546__$1 = cljs.core.__destructure_map(map__42546);
-var expand_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42546__$1,new cljs.core.Keyword(null,"expand-path","expand-path",-436455836));
-var location__$1 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42546__$1,new cljs.core.Keyword(null,"location","location",1815599388));
-var tight_QMARK_ = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__42546__$1,new cljs.core.Keyword(null,"tight?","tight?",1625746895));
-return new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"title","title",636505583),(cljs.core.truth_(tight_QMARK_)?new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"text","text",-1790561697),new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(new cljs.core.Keyword(null,"target","target",253001721).cljs$core$IFn$_invoke$arity$1(selection))], null)], null):(function (){var iter__5480__auto__ = (function portfolio$ui$collection$prepare_selection_menu_bar_$_iter__42547(s__42548){
+portfolio.ui.collection.prepare_selection_menu_bar = (function portfolio$ui$collection$prepare_selection_menu_bar(state,selection,p__43061){
+var map__43062 = p__43061;
+var map__43062__$1 = cljs.core.__destructure_map(map__43062);
+var expand_path = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__43062__$1,new cljs.core.Keyword(null,"expand-path","expand-path",-436455836));
+var location__$1 = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__43062__$1,new cljs.core.Keyword(null,"location","location",1815599388));
+var tight_QMARK_ = cljs.core.get.cljs$core$IFn$_invoke$arity$2(map__43062__$1,new cljs.core.Keyword(null,"tight?","tight?",1625746895));
+return new cljs.core.PersistentArrayMap(null, 3, [new cljs.core.Keyword(null,"title","title",636505583),(cljs.core.truth_(tight_QMARK_)?new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"text","text",-1790561697),new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(new cljs.core.Keyword(null,"target","target",253001721).cljs$core$IFn$_invoke$arity$1(selection))], null)], null):(function (){var iter__5480__auto__ = (function portfolio$ui$collection$prepare_selection_menu_bar_$_iter__43063(s__43064){
 return (new cljs.core.LazySeq(null,(function (){
-var s__42548__$1 = s__42548;
+var s__43064__$1 = s__43064;
 while(true){
-var temp__5823__auto__ = cljs.core.seq(s__42548__$1);
+var temp__5823__auto__ = cljs.core.seq(s__43064__$1);
 if(temp__5823__auto__){
-var s__42548__$2 = temp__5823__auto__;
-if(cljs.core.chunked_seq_QMARK_(s__42548__$2)){
-var c__5478__auto__ = cljs.core.chunk_first(s__42548__$2);
+var s__43064__$2 = temp__5823__auto__;
+if(cljs.core.chunked_seq_QMARK_(s__43064__$2)){
+var c__5478__auto__ = cljs.core.chunk_first(s__43064__$2);
 var size__5479__auto__ = cljs.core.count(c__5478__auto__);
-var b__42550 = cljs.core.chunk_buffer(size__5479__auto__);
-if((function (){var i__42549 = (0);
+var b__43066 = cljs.core.chunk_buffer(size__5479__auto__);
+if((function (){var i__43065 = (0);
 while(true){
-if((i__42549 < size__5479__auto__)){
-var item = cljs.core._nth(c__5478__auto__,i__42549);
-cljs.core.chunk_append(b__42550,(function (){var G__42554 = new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"text","text",-1790561697),new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(item)], null);
+if((i__43065 < size__5479__auto__)){
+var item = cljs.core._nth(c__5478__auto__,i__43065);
+cljs.core.chunk_append(b__43066,(function (){var G__43071 = new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"text","text",-1790561697),new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(item)], null);
 if(cljs.core.truth_((function (){var and__5000__auto__ = cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"target","target",253001721).cljs$core$IFn$_invoke$arity$1(selection),item);
 if(and__5000__auto__){
 return location__$1;
@@ -447,14 +447,14 @@ return location__$1;
 return and__5000__auto__;
 }
 })())){
-return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42554,new cljs.core.Keyword(null,"url","url",276297046),portfolio.ui.routes.get_url.cljs$core$IFn$_invoke$arity$2(location__$1,item));
+return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__43071,new cljs.core.Keyword(null,"url","url",276297046),portfolio.ui.routes.get_url.cljs$core$IFn$_invoke$arity$2(location__$1,item));
 } else {
-return G__42554;
+return G__43071;
 }
 })());
 
-var G__42745 = (i__42549 + (1));
-i__42549 = G__42745;
+var G__43252 = (i__43065 + (1));
+i__43065 = G__43252;
 continue;
 } else {
 return true;
@@ -462,13 +462,13 @@ return true;
 break;
 }
 })()){
-return cljs.core.chunk_cons(cljs.core.chunk(b__42550),portfolio$ui$collection$prepare_selection_menu_bar_$_iter__42547(cljs.core.chunk_rest(s__42548__$2)));
+return cljs.core.chunk_cons(cljs.core.chunk(b__43066),portfolio$ui$collection$prepare_selection_menu_bar_$_iter__43063(cljs.core.chunk_rest(s__43064__$2)));
 } else {
-return cljs.core.chunk_cons(cljs.core.chunk(b__42550),null);
+return cljs.core.chunk_cons(cljs.core.chunk(b__43066),null);
 }
 } else {
-var item = cljs.core.first(s__42548__$2);
-return cljs.core.cons((function (){var G__42560 = new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"text","text",-1790561697),new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(item)], null);
+var item = cljs.core.first(s__43064__$2);
+return cljs.core.cons((function (){var G__43074 = new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"text","text",-1790561697),new cljs.core.Keyword(null,"title","title",636505583).cljs$core$IFn$_invoke$arity$1(item)], null);
 if(cljs.core.truth_((function (){var and__5000__auto__ = cljs.core.not_EQ_.cljs$core$IFn$_invoke$arity$2(new cljs.core.Keyword(null,"target","target",253001721).cljs$core$IFn$_invoke$arity$1(selection),item);
 if(and__5000__auto__){
 return location__$1;
@@ -476,11 +476,11 @@ return location__$1;
 return and__5000__auto__;
 }
 })())){
-return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__42560,new cljs.core.Keyword(null,"url","url",276297046),portfolio.ui.routes.get_url.cljs$core$IFn$_invoke$arity$2(location__$1,item));
+return cljs.core.assoc.cljs$core$IFn$_invoke$arity$3(G__43074,new cljs.core.Keyword(null,"url","url",276297046),portfolio.ui.routes.get_url.cljs$core$IFn$_invoke$arity$2(location__$1,item));
 } else {
-return G__42560;
+return G__43074;
 }
-})(),portfolio$ui$collection$prepare_selection_menu_bar_$_iter__42547(cljs.core.rest(s__42548__$2)));
+})(),portfolio$ui$collection$prepare_selection_menu_bar_$_iter__43063(cljs.core.rest(s__43064__$2)));
 }
 } else {
 return null;
@@ -500,11 +500,11 @@ phosphor.icons.load_icon_BANG_(new cljs.core.Keyword("phosphor.regular","caret-d
 
 return new cljs.core.Keyword("phosphor.regular","caret-down","phosphor.regular/caret-down",-1607045536);
 })()
-),new cljs.core.Keyword(null,"actions","actions",-812656882),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"assoc-in","assoc-in",-1754117270),expand_path,cljs.core.not(cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(state,expand_path))], null)], null)], null),new cljs.core.Keyword(null,"illustration","illustration",-48860973),(function (){var G__42567 = new cljs.core.Keyword(null,"target","target",253001721).cljs$core$IFn$_invoke$arity$1(selection);
-if((G__42567 == null)){
+),new cljs.core.Keyword(null,"actions","actions",-812656882),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.PersistentVector(null, 3, 5, cljs.core.PersistentVector.EMPTY_NODE, [new cljs.core.Keyword(null,"assoc-in","assoc-in",-1754117270),expand_path,cljs.core.not(cljs.core.get_in.cljs$core$IFn$_invoke$arity$2(state,expand_path))], null)], null)], null),new cljs.core.Keyword(null,"illustration","illustration",-48860973),(function (){var G__43087 = new cljs.core.Keyword(null,"target","target",253001721).cljs$core$IFn$_invoke$arity$1(selection);
+if((G__43087 == null)){
 return null;
 } else {
-return portfolio.ui.collection.get_illustration(G__42567,state);
+return portfolio.ui.collection.get_illustration(G__43087,state);
 }
 })()], null);
 });

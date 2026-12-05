@@ -29,9 +29,9 @@ portfolio.ui.docs.prepare_doc = (function portfolio$ui$docs$prepare_doc(doc){
 var lines = clojure.string.split_lines(clojure.string.trim(doc));
 var temp__5821__auto__ = cljs.core.re_find(/^#[^#](.*)/,cljs.core.first(lines));
 if(cljs.core.truth_(temp__5821__auto__)){
-var vec__44999 = temp__5821__auto__;
-var _ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__44999,(0),null);
-var title = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__44999,(1),null);
+var vec__45593 = temp__5821__auto__;
+var _ = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45593,(0),null);
+var title = cljs.core.nth.cljs$core$IFn$_invoke$arity$3(vec__45593,(1),null);
 return new cljs.core.PersistentArrayMap(null, 2, [new cljs.core.Keyword(null,"title","title",636505583),title,new cljs.core.Keyword(null,"sections","sections",-886710106),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [portfolio.ui.docs.__GT_markdown(cljs.core.next(lines))], null)], null);
 } else {
 return new cljs.core.PersistentArrayMap(null, 1, [new cljs.core.Keyword(null,"sections","sections",-886710106),new cljs.core.PersistentVector(null, 1, 5, cljs.core.PersistentVector.EMPTY_NODE, [portfolio.ui.docs.__GT_markdown(lines)], null)], null);

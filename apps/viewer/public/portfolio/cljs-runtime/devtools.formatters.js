@@ -47,7 +47,7 @@ return (new devtools.formatters.CLJSDevtoolsFormatter());
 
 devtools.formatters.find_fn_in_debug_ns = (function devtools$formatters$find_fn_in_debug_ns(fn_name){
 try{return (devtools.context.get_root.call(null, )["devtools"]["debug"][fn_name]);
-}catch (e35683){var _ = e35683;
+}catch (e35413){var _ = e35413;
 return null;
 }});
 devtools.formatters.monitor_api_call_if_avail = (function devtools$formatters$monitor_api_call_if_avail(name,api_call,args){
@@ -61,14 +61,14 @@ return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(api_call,args);
 });
 devtools.formatters.log_exception_if_avail = (function devtools$formatters$log_exception_if_avail(var_args){
 var args__5732__auto__ = [];
-var len__5726__auto___35694 = arguments.length;
-var i__5727__auto___35695 = (0);
+var len__5726__auto___35426 = arguments.length;
+var i__5727__auto___35427 = (0);
 while(true){
-if((i__5727__auto___35695 < len__5726__auto___35694)){
-args__5732__auto__.push((arguments[i__5727__auto___35695]));
+if((i__5727__auto___35427 < len__5726__auto___35426)){
+args__5732__auto__.push((arguments[i__5727__auto___35427]));
 
-var G__35696 = (i__5727__auto___35695 + (1));
-i__5727__auto___35695 = G__35696;
+var G__35428 = (i__5727__auto___35427 + (1));
+i__5727__auto___35427 = G__35428;
 continue;
 } else {
 }
@@ -92,66 +92,66 @@ return null;
 (devtools.formatters.log_exception_if_avail.cljs$lang$maxFixedArity = (0));
 
 /** @this {Function} */
-(devtools.formatters.log_exception_if_avail.cljs$lang$applyTo = (function (seq35684){
+(devtools.formatters.log_exception_if_avail.cljs$lang$applyTo = (function (seq35415){
 var self__5712__auto__ = this;
-return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq35684));
+return self__5712__auto__.cljs$core$IFn$_invoke$arity$variadic(cljs.core.seq(seq35415));
 }));
 
 devtools.formatters.monitor_api_calls = (function devtools$formatters$monitor_api_calls(name,api_call){
 return (function() { 
-var G__35697__delegate = function (args){
+var G__35430__delegate = function (args){
 if(cljs.core.not(devtools.formatters._STAR_monitor_enabled_STAR_)){
 return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(api_call,args);
 } else {
 return devtools.formatters.monitor_api_call_if_avail(name,api_call,args);
 }
 };
-var G__35697 = function (var_args){
+var G__35430 = function (var_args){
 var args = null;
 if (arguments.length > 0) {
-var G__35701__i = 0, G__35701__a = new Array(arguments.length -  0);
-while (G__35701__i < G__35701__a.length) {G__35701__a[G__35701__i] = arguments[G__35701__i + 0]; ++G__35701__i;}
-  args = new cljs.core.IndexedSeq(G__35701__a,0,null);
+var G__35433__i = 0, G__35433__a = new Array(arguments.length -  0);
+while (G__35433__i < G__35433__a.length) {G__35433__a[G__35433__i] = arguments[G__35433__i + 0]; ++G__35433__i;}
+  args = new cljs.core.IndexedSeq(G__35433__a,0,null);
 } 
-return G__35697__delegate.call(this,args);};
-G__35697.cljs$lang$maxFixedArity = 0;
-G__35697.cljs$lang$applyTo = (function (arglist__35702){
-var args = cljs.core.seq(arglist__35702);
-return G__35697__delegate(args);
+return G__35430__delegate.call(this,args);};
+G__35430.cljs$lang$maxFixedArity = 0;
+G__35430.cljs$lang$applyTo = (function (arglist__35435){
+var args = cljs.core.seq(arglist__35435);
+return G__35430__delegate(args);
 });
-G__35697.cljs$core$IFn$_invoke$arity$variadic = G__35697__delegate;
-return G__35697;
+G__35430.cljs$core$IFn$_invoke$arity$variadic = G__35430__delegate;
+return G__35430;
 })()
 ;
 });
 devtools.formatters.sanitize = (function devtools$formatters$sanitize(name,api_call){
 return (function() { 
-var G__35709__delegate = function (args){
+var G__35438__delegate = function (args){
 if(cljs.core.not(devtools.formatters._STAR_sanitizer_enabled_STAR_)){
 return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(api_call,args);
 } else {
 try{return cljs.core.apply.cljs$core$IFn$_invoke$arity$2(api_call,args);
-}catch (e35685){var e = e35685;
+}catch (e35417){var e = e35417;
 devtools.formatters.log_exception_if_avail.cljs$core$IFn$_invoke$arity$variadic(cljs.core.prim_seq.cljs$core$IFn$_invoke$arity$2([[cljs.core.str.cljs$core$IFn$_invoke$arity$1(name),": ",cljs.core.str.cljs$core$IFn$_invoke$arity$1(e)].join('')], 0));
 
 return null;
 }}
 };
-var G__35709 = function (var_args){
+var G__35438 = function (var_args){
 var args = null;
 if (arguments.length > 0) {
-var G__35711__i = 0, G__35711__a = new Array(arguments.length -  0);
-while (G__35711__i < G__35711__a.length) {G__35711__a[G__35711__i] = arguments[G__35711__i + 0]; ++G__35711__i;}
-  args = new cljs.core.IndexedSeq(G__35711__a,0,null);
+var G__35439__i = 0, G__35439__a = new Array(arguments.length -  0);
+while (G__35439__i < G__35439__a.length) {G__35439__a[G__35439__i] = arguments[G__35439__i + 0]; ++G__35439__i;}
+  args = new cljs.core.IndexedSeq(G__35439__a,0,null);
 } 
-return G__35709__delegate.call(this,args);};
-G__35709.cljs$lang$maxFixedArity = 0;
-G__35709.cljs$lang$applyTo = (function (arglist__35712){
-var args = cljs.core.seq(arglist__35712);
-return G__35709__delegate(args);
+return G__35438__delegate.call(this,args);};
+G__35438.cljs$lang$maxFixedArity = 0;
+G__35438.cljs$lang$applyTo = (function (arglist__35440){
+var args = cljs.core.seq(arglist__35440);
+return G__35438__delegate(args);
 });
-G__35709.cljs$core$IFn$_invoke$arity$variadic = G__35709__delegate;
-return G__35709;
+G__35438.cljs$core$IFn$_invoke$arity$variadic = G__35438__delegate;
+return G__35438;
 })()
 ;
 });
