@@ -6,6 +6,27 @@
             [components.pixi.universe :refer [pixi-universe]]
             ))
 
+(defn game [world {:keys [thrust rudder]} dt]
+  (-> world
+
+      (update-in [:tribes :y :ships :y-1 :pos :y]
+                 #(- % (* 10.0 thrust)))
+
+      (update-in [:tribes :y :ships :y-1 :pos :x]
+                 #(+ % (* 10.0 rudder)))
+
+      #_(assoc-in [:universe :tribes :y :ships :y-1 :pos :x]
+                (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :x])
+                  (contains? held "ArrowLeft")  (- dist)
+                  (contains? held "ArrowRight") (+ dist)))
+      #_(assoc-in [:universe :tribes :y :ships :y-1 :pos :y]
+                (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :y])
+                  (contains? held "ArrowUp")    (- dist)
+                  (contains? held "ArrowDown")  (+ dist)))
+
+      )
+  )
+
 (let [speed 300.0 ;; pixels per second
       ;; game-state (r/atom {:x 100.0 :y 100.0 :fps 0})
       initial-game-state
@@ -33,16 +54,46 @@
           (swap!
            game-state
            (fn [{:keys [x y] :as state}]
-             (-> state
-                 (assoc :fps (if (pos? dt) (Math/round (/ 1.0 dt)) 0))
-                 (assoc-in [:universe :tribes :y :ships :y-1 :pos :x]
-                           (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :x])
-                             (contains? held "ArrowLeft")  (- dist)
-                             (contains? held "ArrowRight") (+ dist)))
-                 (assoc-in [:universe :tribes :y :ships :y-1 :pos :y]
-                           (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :y])
-                             (contains? held "ArrowUp")    (- dist)
-                             (contains? held "ArrowDown")  (+ dist))))))))]
+             (let [controls
+
+                   {:thrust
+                    (cond-> 0.0
+                      (contains? held "ArrowUp")
+                      (+ 1.0)
+
+                      (contains? held "ArrowDown")
+                      (- 1.0)
+
+                      )
+
+                    :rudder
+                    (cond-> 0.0
+                      (contains? held "ArrowLeft")
+                      (- 1.0)
+
+                      (contains? held "ArrowRight")
+                      (+ 1.0)
+
+                      )}
+
+                   ]
+               (-> state
+                   (assoc :fps (if (pos? dt) (Math/round (/ 1.0 dt)) 0))
+
+                   (update :universe game controls dt)
+
+
+                   #_(assoc-in [:universe :tribes :y :ships :y-1 :pos :x]
+                               (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :x])
+                                 (contains? held "ArrowLeft")  (- dist)
+                                 (contains? held "ArrowRight") (+ dist)))
+                   #_(assoc-in [:universe :tribes :y :ships :y-1 :pos :y]
+                               (cond-> (get-in state [:universe :tribes :y :ships :y-1 :pos :y])
+                                 (contains? held "ArrowUp")    (- dist)
+                                 (contains? held "ArrowDown")  (+ dist)))
+
+
+                   ))))))]
 
   (defscene ship-movement
     :params game-state
